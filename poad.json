@@ -1,7 +1,7 @@
 {
   "engine": {
-    "stable": "0.83.0",
-    "cloud": "0.83.0"
+    "stable": "0.85.0",
+    "cloud": "0.85.0"
   },
   "ai": {
     "schema": 1,
@@ -256,6 +256,12 @@
         "commit": "c05dbe6ecd7aebcd76f187a82bf739878b91a722",
         "sha256": "93f48da61cdd643ee6950738664261f511388a618b3cae3c32c1873b27647e5e",
         "min_engine": "0.81.1"
+      },
+      {
+        "schema": 4,
+        "commit": "dea79ceea09992a436d420f1a10e438d4933171f",
+        "sha256": "0cda032e24c181e8f4cfcd385ff9135b37961bfa068b7e1e958925d9112e48dc",
+        "min_engine": "0.84.0"
       }
     ]
   }
