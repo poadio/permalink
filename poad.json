@@ -243,6 +243,14 @@
       "commit": "1ebe7bfbdea6445e1e2bbb053fbcdbfb427401b3",
       "sha256": "a6cf8c7babb3b06bb2ed13d46784f8103ae7685a9ef3306baa00589329de246a",
       "min_engine": "0.76.0"
-    }
+    },
+    "connections_next": [
+      {
+        "schema": 3,
+        "commit": "cbac364c65e1347f32015cd675bd783ac3cdb25a",
+        "sha256": "60b8e9fb5aabeb8fdab2b0d2d9b0577fc5a9852404426f417a172a6655aca8c5",
+        "min_engine": "0.79.1"
+      }
+    ]
   }
 }
