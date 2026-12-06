@@ -1,6 +1,6 @@
 {
   "engine": {
-    "stable": "0.77.0"
+    "stable": "0.78.0"
   },
   "ai": {
     "schema": 1,
@@ -232,10 +232,10 @@
   },
   "catalogs": {
     "connections": {
-      "schema": 2,
-      "commit": "cf23ba60e9699f8b32de687ddd9856a23a9da73a",
-      "sha256": "0728f5f1958640601589762325dc60b84af98b84690630cfcc23b08d33ba8db8",
-      "min_engine": "0.77.0"
+      "schema": 3,
+      "commit": "05608c7c4d7719d279956ed4d48e017f40de96c6",
+      "sha256": "c388f3f15df0247ac439886dc822fb0a82fed912a0cdfe9f2917514b0bbb0874",
+      "min_engine": "0.78.0"
     },
     "flows": {
       "schema": 1,
