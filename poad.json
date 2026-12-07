@@ -1,7 +1,7 @@
 {
   "engine": {
-    "stable": "0.91.1",
-    "cloud": "0.91.1"
+    "stable": "0.91.3",
+    "cloud": "0.91.3"
   },
   "ai": {
     "schema": 1,
