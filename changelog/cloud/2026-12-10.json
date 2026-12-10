@@ -98,6 +98,36 @@
         "en": "Once secured, a project’s database can no longer be put back on an older version that would not understand it."
       },
       "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Les instances d’une application sont servies",
+        "en": "Application instances are served"
+      },
+      "text": {
+        "fr": "Une adresse <instance>--<application>.poad.app arrive maintenant à votre application, qui sait quelle instance est demandée. Les anciennes adresses à trois tirets redirigent vers la nouvelle forme.",
+        "en": "An <instance>--<application>.poad.app address now reaches your application, which knows which instance is requested. Old three-dash addresses redirect to the new form."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Plusieurs mises à jour en même temps",
+        "en": "Several updates at once"
+      },
+      "text": {
+        "fr": "Plusieurs projets peuvent se mettre à jour en parallèle ; au-delà, la demande attend son tour avec sa position affichée.",
+        "en": "Several projects can update in parallel; beyond that, the request waits its turn with its position shown."
+      },
+      "scope": "cloud"
     }
   ]
 }
