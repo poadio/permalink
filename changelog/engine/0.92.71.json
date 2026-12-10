@@ -1,0 +1,25 @@
+{
+  "version": "0.92.71",
+  "since": "0.92.71",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Un test qui surveille ce que votre API expose",
+    "en": "A test that watches what your API exposes"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Surface de l’API",
+        "en": "API surface"
+      },
+      "text": {
+        "fr": "Une photo de ce que l’API sert aux visiteurs et aux utilisateurs connectés (tables et opérations, fonctions SQL, tables sans RLS, fonctions HTTP publiques, buckets publics) est gardée dans le projet. Le test échoue dès qu’une migration ouvre quelque chose de nouveau ; on accepte le changement d’un clic, depuis la console, le CLI ou l’assistant.",
+        "en": "A snapshot of what the API serves to visitors and signed-in users (tables and operations, SQL functions, tables without RLS, public HTTP functions, public buckets) is kept in the project. The test fails as soon as a migration opens something new; accept the change in one click, from the console, the CLI or the assistant."
+      }
+    }
+  ]
+}
