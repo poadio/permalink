@@ -1,0 +1,53 @@
+{
+  "version": "0.92.83",
+  "since": "0.92.83",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Événements pour tous les composants, la page et l’application",
+    "en": "Events for every component, the page and the application"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Événements communs à tous les composants",
+        "en": "Events common to every component"
+      },
+      "text": {
+        "fr": "Chargement, survol, double-clic, clic droit, focus, apparition à l’écran, affichage et masquage, et raccourcis clavier filtrés (Ctrl+S dans une fiche).",
+        "en": "Load, hover, double-click, right-click, focus, scrolled into view, show and hide, and filtered keyboard shortcuts (Ctrl+S in a form)."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Quitter une page : beforeLeave",
+        "en": "Leaving a page: beforeLeave"
+      },
+      "text": {
+        "fr": "Retenez le visiteur quand la fiche a des modifications non enregistrées.",
+        "en": "Hold the visitor back when the form has unsaved changes."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Événements de l’application",
+        "en": "Application events"
+      },
+      "text": {
+        "fr": "start, authChange, online, offline et error (erreurs non rattrapées) se règlent en haut de l’écran Événements.",
+        "en": "start, authChange, online, offline and error (uncaught errors) are set at the top of the Events screen."
+      }
+    }
+  ]
+}
