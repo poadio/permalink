@@ -68,6 +68,36 @@
         "en": "Projects only answer traffic that went through our network protection."
       },
       "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Un projet en pause s’explique",
+        "en": "A paused project explains itself"
+      },
+      "text": {
+        "fr": "Ouvrir la console d’un projet en pause montre depuis quand et pourquoi il est en pause, et un bouton Relancer : la relance est suivie étape par étape, puis la console s’ouvre d’elle-même.",
+        "en": "Opening the console of a paused project shows since when and why it is paused, with a Restart button: the restart is followed step by step, then the console opens by itself."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "security",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Pas de retour vers une version moins sûre",
+        "en": "No going back to a less secure version"
+      },
+      "text": {
+        "fr": "Une fois sécurisée, la base d’un projet ne peut plus être remise sur une version plus ancienne qui ne la comprendrait pas.",
+        "en": "Once secured, a project’s database can no longer be put back on an older version that would not understand it."
+      },
+      "scope": "cloud"
     }
   ]
 }
