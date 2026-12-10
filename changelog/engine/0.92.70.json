@@ -1,0 +1,109 @@
+{
+  "version": "0.92.70",
+  "since": "0.92.64",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Champs du formulaire, connexion plus sûre et Nouveautés dans la console",
+    "en": "Form fields, safer sign-in and What’s new in the console"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Les champs d’un formulaire se règlent dans le formulaire",
+        "en": "Form fields are set in the form"
+      },
+      "text": {
+        "fr": "Ordre, libellé, composant (parmi les compatibles), champ caché, valeur par défaut, obligatoire et champs calculés, directement dans la section Données du Formulaire.",
+        "en": "Order, label, component (among compatible ones), hidden field, default value, required and computed fields, right in the Form’s Data section."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Inscription fermée par défaut sur les nouveaux projets",
+        "en": "Sign-up locked down by default on new projects"
+      },
+      "text": {
+        "fr": "Un nouveau projet naît sans connexion anonyme et avec confirmation de l’adresse e-mail ; ces réglages tiennent après redémarrage. Les projets existants ne changent pas : la console signale un réglage ouvert qui n’a jamais été choisi.",
+        "en": "A new project starts without anonymous sign-in and with e-mail confirmation; these settings survive restarts. Existing projects are unchanged: the console flags an open setting that was never chosen."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Une invitation reprend un compte jamais confirmé",
+        "en": "An invitation reclaims a never-confirmed account"
+      },
+      "text": {
+        "fr": "Inviter une adresse dont le compte n’a jamais prouvé son e-mail reprend ce compte au lieu de refuser.",
+        "en": "Inviting an address whose account never proved its e-mail now reclaims that account instead of refusing."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Nouveautés dans la console",
+        "en": "What’s new in the console"
+      },
+      "text": {
+        "fr": "Une pastille signale les nouveautés depuis votre dernière visite, et le panneau montre ce qui change entre votre version et la version proposée, ruptures et actions en tête.",
+        "en": "A badge flags what’s new since your last visit, and the panel shows what changes between your version and the offered one, breaking changes and actions first."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "functions"
+      ],
+      "title": {
+        "fr": "Tests des fonctions",
+        "en": "Function tests"
+      },
+      "text": {
+        "fr": "Les fonctions du projet se testent aussi, à côté des tests de la base, depuis la console, le CLI et l’assistant.",
+        "en": "Project functions can now be tested too, next to database tests, from the console, the CLI and the assistant."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Gabarits et exemples publics",
+        "en": "Public templates and examples"
+      },
+      "text": {
+        "fr": "Les gabarits proposés au départ d’une application viennent d’un dépôt public d’exemples, enrichi sans attendre une nouvelle version.",
+        "en": "The templates offered when starting an application come from a public examples repository, extended without waiting for a new version."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Navigateur d’enregistrements : retours corrigés",
+        "en": "Record navigator: feedback fixed"
+      },
+      "text": {
+        "fr": "Corrections issues de son essai réel dans des applications publiées.",
+        "en": "Fixes from its real-world trial in published applications."
+      }
+    }
+  ]
+}
