@@ -1,24 +1,52 @@
 {
   "version": "0.92.86",
-  "since": "0.92.86",
+  "since": "0.92.85",
   "date": "2026-12-10",
   "title": {
-    "fr": "Une console plus neutre",
-    "en": "A more neutral console"
+    "fr": "Le designer vous prévient quand une liaison ne donne rien",
+    "en": "The designer warns you when a binding gives nothing"
   },
   "entries": [
     {
       "type": "improved",
       "areas": [
-        "console"
+        "designer"
       ],
       "title": {
-        "fr": "Mise en page de la console renommée",
-        "en": "Console layout renamed"
+        "fr": "Une liaison vide n’efface plus la propriété",
+        "en": "An empty binding no longer erases the property"
       },
       "text": {
-        "fr": "La mise en page de la console porte désormais un nom poad ; rien ne change à l’écran. Le réglage du menu latéral (épinglé, largeur) revient une fois à sa valeur par défaut.",
-        "en": "The console layout now carries a poad name; nothing changes on screen. The side menu setting (pinned, width) goes back to its default once."
+        "fr": "Quand le champ lié est vide, le composant reprend sa propre valeur (fichier vidéo, image, texte…) et l’inspecteur l’indique.",
+        "en": "When the bound field is empty, the component falls back to its own value (video file, image, text…) and the inspector says so."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Store sans données signalé",
+        "en": "Store without data flagged"
+      },
+      "text": {
+        "fr": "Un store qui n’a ni table ni valeur est marqué en rouge dans le designer, les Calques et le MCP ; un composant lié sans champ est marqué en ambre.",
+        "en": "A store with neither a table nor a value is marked red in the designer, Layers and the MCP; a component bound without a field is marked amber."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Commande impossible expliquée",
+        "en": "Impossible command explained"
+      },
+      "text": {
+        "fr": "ui.video1.play() sans fichier écrit une erreur lisible dans la console du navigateur et une ligne dans les journaux, avec le composant et la raison.",
+        "en": "ui.video1.play() without a file writes a readable error to the browser console and a log line with the component and the reason."
       }
     }
   ]
