@@ -1,0 +1,83 @@
+{
+  "version": "0.92.91",
+  "since": "0.92.87",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Tout ton projet passe par git",
+    "en": "Your whole project goes through git"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": ["flows"],
+      "title": {
+        "fr": "L’interrupteur d’un flow vit dans son fichier",
+        "en": "A flow’s on/off switch lives in its file"
+      },
+      "text": {
+        "fr": "Activer ou couper un flow s’écrit dans son fichier : le choix suit git, d’un poste à l’autre et jusqu’à poad.io.",
+        "en": "Turning a flow on or off is written to its file: the choice follows git, from one machine to another and up to poad.io."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["data", "hosting", "cli"],
+      "title": {
+        "fr": "Ontologie, flux temps réel, tests et manifeste déployés",
+        "en": "Ontology, real-time streams, tests and manifest deployed"
+      },
+      "text": {
+        "fr": "Ton ontologie, tes flux temps réel, tes tests et le manifeste de tes identifiants partent avec un déploiement et reviennent avec poad pull.",
+        "en": "Your ontology, real-time streams, tests and credentials manifest go out with a deployment and come back with poad pull."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["api", "ai", "console"],
+      "title": {
+        "fr": "Réglages de l’API, de l’IA et des identifiants en fichiers",
+        "en": "API, AI and credentials settings as files"
+      },
+      "text": {
+        "fr": "Les consommateurs de l’API, l’IA par défaut et les valeurs non secrètes de tes identifiants sont écrits dans ton projet : tu les versionnes comme le reste. Les secrets n’y sont jamais écrits.",
+        "en": "API consumers, the default AI and the non-secret values of your credentials are written into your project: you version them like everything else. Secrets are never written there."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["designer", "cli"],
+      "title": {
+        "fr": "Tes applications dans le dossier du projet",
+        "en": "Your applications in the project folder"
+      },
+      "text": {
+        "fr": "Chaque application est un dossier de fichiers lisibles dans poad/fronts : un git pull ou un changement de branche la met à jour, et un conflit avec ton brouillon t’est montré sans rien écraser.",
+        "en": "Each application is a folder of readable files in poad/fronts: a git pull or a branch switch updates it, and a conflict with your draft is shown to you without overwriting anything."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["database", "console"],
+      "title": {
+        "fr": "Migrations écrites d’office, rien n’échappe à l’historique",
+        "en": "Migrations written for you, nothing escapes the history"
+      },
+      "text": {
+        "fr": "Une politique, un déclencheur, un type ou un rôle créé depuis la console devient aussitôt une migration. Ce que tu fais en SQL libre et que la base ne signale pas (rôles, politiques du stockage et du temps réel, déclencheurs sur les utilisateurs) est rattrapé dans « À enregistrer ».",
+        "en": "A policy, trigger, type or role created from the console immediately becomes a migration. What you do in free SQL that the database does not report (roles, storage and real-time policies, triggers on users) is caught in “To save”."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["console", "designer"],
+      "title": {
+        "fr": "Interface reconstruite, rendu identique",
+        "en": "Interface rebuilt, same look"
+      },
+      "text": {
+        "fr": "Les composants de la console et de tes applications ont été réécrits de zéro. Rien ne change à l’écran ni dans tes applications.",
+        "en": "The components of the console and of your applications have been rewritten from scratch. Nothing changes on screen or in your applications."
+      }
+    }
+  ]
+}
