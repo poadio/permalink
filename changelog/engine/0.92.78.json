@@ -1,0 +1,109 @@
+{
+  "version": "0.92.78",
+  "since": "0.92.72",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Tests suivis en direct, e-mails d’inscription envoyés, designer plus lisible",
+    "en": "Tests followed live, sign-up e-mails sent, a clearer designer"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "functions"
+      ],
+      "title": {
+        "fr": "Les tests se suivent en direct",
+        "en": "Tests followed live"
+      },
+      "text": {
+        "fr": "Une étape par fichier avec son état (en cours, réussi, échoué), un compteur et une barre de progression ; chaque résultat s’affiche dès qu’il est prêt, et un bouton Arrêter interrompt l’exécution. Même chose dans le CLI.",
+        "en": "One step per file with its state (running, passed, failed), a counter and a progress bar; each result shows as soon as it is ready, and a Stop button interrupts the run. Same in the CLI."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Fenêtres de code repliables",
+        "en": "Collapsible code windows"
+      },
+      "text": {
+        "fr": "L’éditeur d’un test ou d’une fonction se replie et se ferme ; la page reprend la place.",
+        "en": "A test or function editor can be collapsed and closed; the page reclaims the space."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "E-mails d’inscription envoyés pour les projets hébergés",
+        "en": "Sign-up e-mails sent for hosted projects"
+      },
+      "text": {
+        "fr": "Sans serveur SMTP configuré, les e-mails de l’authentification (confirmation, invitation, mot de passe oublié) partent maintenant par poad.io, sous quota. Votre propre SMTP reste prioritaire.",
+        "en": "Without a configured SMTP server, authentication e-mails (confirmation, invitation, password reset) are now sent by poad.io, within a quota. Your own SMTP still takes priority."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Connexions anonymes : c’est vous qui choisissez",
+        "en": "Anonymous sign-in: your choice"
+      },
+      "text": {
+        "fr": "Une phrase d’attention sous l’interrupteur au lieu d’un bandeau ; le bandeau ne reste que pour un réglage jamais choisi.",
+        "en": "A short notice under the switch instead of a banner; the banner only remains for a setting that was never chosen."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Calques lisibles et boîte à outils détachable",
+        "en": "Readable layers and detachable toolbox"
+      },
+      "text": {
+        "fr": "Les calques montrent d’abord le nom de chaque composant ; le panneau de gauche se replie et s’ouvre par-dessus le canevas, comme l’inspecteur.",
+        "en": "Layers show each component’s name first; the left panel collapses and opens over the canvas, like the inspector."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Partir d’un exemple ou d’un modèle",
+        "en": "Start from an example or a template"
+      },
+      "text": {
+        "fr": "Des exemples SQL dans l’éditeur et des modèles de flows, venus de la collection publique d’exemples.",
+        "en": "SQL examples in the editor and flow templates, from the public examples collection."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Version de l’engine toujours lisible",
+        "en": "Engine version always readable"
+      },
+      "text": {
+        "fr": "La carte de version ne montre plus « illisible » pendant qu’un autre projet se met à jour.",
+        "en": "The version card no longer shows “unreadable” while another project is updating."
+      }
+    }
+  ]
+}
