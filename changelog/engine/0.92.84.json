@@ -1,0 +1,25 @@
+{
+  "version": "0.92.84",
+  "since": "0.92.84",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Des événements lisibles",
+    "en": "Readable events"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Chaque événement dit ce qu’il fait",
+        "en": "Every event says what it does"
+      },
+      "text": {
+        "fr": "Les événements d’un store s’affichent avec un libellé clair avant leur nom technique, comme « Avant suppression · beforeDelete » ; une infobulle dit quand il part, ce qu’il reçoit et s’il peut annuler. Le MCP donne les mêmes libellés.",
+        "en": "Store events show a clear label before their technical name, such as “Before delete · beforeDelete”; a tooltip says when it fires, what it receives and whether it can cancel. The MCP gives the same labels."
+      }
+    }
+  ]
+}
