@@ -1,0 +1,75 @@
+{
+  "version": "0.92.59",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Navigateur d’enregistrements",
+    "en": "Record navigator"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Navigateur d’enregistrements",
+        "en": "Record navigator"
+      },
+      "text": {
+        "fr": "Premier, précédent, suivant, dernier : parcours une fiche à la fois, au clavier aussi, avec la position (« 3 / 248 ») et un numéro à taper. Quatre styles, boutons d’édition en option.",
+        "en": "First, previous, next, last: browse one record at a time, by keyboard too, with the position (“3 / 248”) and a number you can type. Four styles, edit buttons optional."
+      },
+      "slug": "navigateur-d-enregistrements",
+      "page": {
+        "what": {
+          "fr": "Un nouveau composant de la palette (Données), lié à un store comme le Formulaire. Il déplace la fiche courante, grise ses boutons au début et à la fin, et peut ajouter, supprimer, enregistrer ou abandonner une fiche. Si la fiche a été modifiée, il demande d’enregistrer, d’abandonner ou de rester.",
+          "en": "A new palette component (Data), bound to a store like the Form. It moves the current record, greys its buttons at the start and end, and can add, delete, save or discard a record. If the record was changed, it asks you to save, discard or stay."
+        },
+        "how": {
+          "fr": [
+            "Pose un Formulaire lié à un store sur une table.",
+            "Pose un Navigateur d’enregistrements lié au même store.",
+            "Choisis son style et active les boutons d’édition si tu veux saisir depuis la fiche."
+          ],
+          "en": [
+            "Place a Form bound to a store on a table.",
+            "Place a Record navigator bound to the same store.",
+            "Pick its style and turn on edit buttons if you want to edit from the record."
+          ]
+        },
+        "why": {
+          "fr": "Pour les écrans de saisie, une fiche à la fois est souvent plus claire qu’un grand tableau.",
+          "en": "For data-entry screens, one record at a time is often clearer than a big table."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Évènement « Enregistrement changé »",
+        "en": "“Record changed” event"
+      },
+      "text": {
+        "fr": "Réagis au changement de fiche : l’évènement donne sa position et la ligne.",
+        "en": "React when the record changes: the event gives its position and the row."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Le navigateur, piloté par l’assistant",
+        "en": "The navigator, driven by the assistant"
+      },
+      "text": {
+        "fr": "L’assistant connaît le composant et peut le faire avancer lors du rendu réel d’une page, pour vérifier une fiche précise.",
+        "en": "The assistant knows the component and can move it during a page’s real rendering, to check a given record."
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "title": {
+    "fr": "poad push, poad pull et environnements",
+    "en": "poad push, poad pull and environments"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "cli",
+        "hosting"
+      ],
+      "title": {
+        "fr": "poad push et poad pull",
+        "en": "poad push and poad pull"
+      },
+      "text": {
+        "fr": "Envoie tout ton projet local sur poad.io, ou rapatrie-le : code, base, authentification, stockage, références.",
+        "en": "Send your whole local project to poad.io, or bring it back: code, database, authentication, storage, references."
+      },
+      "scope": "both",
+      "slug": "poad-push-pull",
+      "page": {
+        "what": {
+          "fr": "poad push compare ton projet local à un environnement de poad.io, montre ce qui va changer, sauvegarde, puis envoie. poad pull fait l’inverse. Les secrets ne voyagent que si tu ajoutes --with-secrets.",
+          "en": "poad push compares your local project with a poad.io environment, shows what will change, backs up, then sends. poad pull does the reverse. Secrets travel only if you add --with-secrets."
+        },
+        "how": {
+          "fr": [
+            "Relie ton dossier à ton projet poad.io (poad login puis poad link).",
+            "Lance poad push et lis le plan.",
+            "Confirme : la sauvegarde est faite avant l’envoi."
+          ],
+          "en": [
+            "Link your folder to your poad.io project (poad login then poad link).",
+            "Run poad push and read the plan.",
+            "Confirm: the backup is made before sending."
+          ]
+        },
+        "example": {
+          "fr": "poad push --env recette",
+          "en": "poad push --env staging"
+        },
+        "doc": "demarrer",
+        "why": {
+          "fr": "Passer du local au cloud, et retour, sans recette manuelle.",
+          "en": "Move from local to cloud and back, without a manual recipe."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "cli",
+        "database",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Migrations destructrices annoncées",
+        "en": "Destructive migrations announced"
+      },
+      "text": {
+        "fr": "Avant de déployer, poad compte les lignes qu’une migration supprimerait ; en production il faut le confirmer.",
+        "en": "Before deploying, poad counts the rows a migration would delete; in production you must confirm."
+      },
+      "scope": "cloud",
+      "action": {
+        "fr": "En production, ajoute --allow-destructive à poad deploy quand la perte est voulue.",
+        "en": "In production, add --allow-destructive to poad deploy when the loss is intended."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting",
+        "storage"
+      ],
+      "title": {
+        "fr": "Stockage des environnements",
+        "en": "Environment storage"
+      },
+      "text": {
+        "fr": "Un environnement hérite du stockage de la production, ou a son propre espace, remis à zéro depuis la production à la demande.",
+        "en": "An environment inherits production’s storage, or has its own space, reset from production on demand."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting",
+        "api"
+      ],
+      "title": {
+        "fr": "Avertissement avant déploiement",
+        "en": "Warning before deployment"
+      },
+      "text": {
+        "fr": "Avant un déploiement ou une mise à jour, poad.io liste ce que l’API cessera de servir.",
+        "en": "Before a deployment or update, poad.io lists what the API will stop serving."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

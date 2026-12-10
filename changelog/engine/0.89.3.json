@@ -1,0 +1,40 @@
+{
+  "version": "0.89.3",
+  "since": "0.89.0",
+  "date": "2026-12-07",
+  "title": {
+    "fr": "Mes médias",
+    "en": "My media"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "storage",
+        "designer"
+      ],
+      "title": {
+        "fr": "Galerie de médias",
+        "en": "Media gallery"
+      },
+      "text": {
+        "fr": "Tes images rangées dans une galerie, avec variantes WebP, et insérables dans le texte riche et l’éditeur de blocs.",
+        "en": "Your images in a gallery, with WebP variants, and insertable in rich text and the block editor."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Aperçu qui ne charge pas",
+        "en": "Preview that won’t load"
+      },
+      "text": {
+        "fr": "Un bandeau explique le problème au lieu d’une page vide.",
+        "en": "A banner explains the problem instead of a blank page."
+      }
+    }
+  ]
+}

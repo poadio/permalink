@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "title": {
+    "fr": "Applications en ligne et magasin de références",
+    "en": "Applications online and reference store"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "designer"
+      ],
+      "title": {
+        "fr": "Applications publiées à leur adresse",
+        "en": "Applications published at their address"
+      },
+      "text": {
+        "fr": "Une application dessinée est servie à sa propre adresse, dans chaque environnement du projet.",
+        "en": "A designed application is served at its own address, in each project environment."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "File d’attente propre à chaque projet",
+        "en": "Queue of its own for each project"
+      },
+      "text": {
+        "fr": "Chaque engine hébergé (production et environnements) a sa file d’attente pour les flows.",
+        "en": "Each hosted engine (production and environments) has its own queue for flows."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "database"
+      ],
+      "title": {
+        "fr": "Magasin des références",
+        "en": "Reference store"
+      },
+      "text": {
+        "fr": "Les grosses tables de référence sont gardées hors du dépôt et du disque du projet, chargées quand il le faut.",
+        "en": "Large reference tables are kept outside the repository and the project disk, loaded when needed."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Nouvelle version proposée sans attente",
+        "en": "New version offered without delay"
+      },
+      "text": {
+        "fr": "Une version d’engine publiée est proposée à tes projets tout de suite.",
+        "en": "A published engine version is offered to your projects right away."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

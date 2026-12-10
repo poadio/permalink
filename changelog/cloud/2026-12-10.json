@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Vos projets, plus clairs",
+    "en": "Your projects, clearer"
+  },
+  "intro": {
+    "fr": "Côté hébergement, sans mise à jour à faire.",
+    "en": "On the hosting side, with no update to make."
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Mise à jour suivie pas à pas",
+        "en": "Update followed step by step"
+      },
+      "text": {
+        "fr": "Une barre de progression et le détail des étapes, dans la carte et dans la console.",
+        "en": "A progress bar and step details, in the card and in the console."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Projets allumés et en pause",
+        "en": "Running and paused projects"
+      },
+      "text": {
+        "fr": "Deux projets actifs à la fois (la pause ne compte pas), dix en tout, rangés en deux groupes.",
+        "en": "Two active projects at a time (paused ones don’t count), ten in total, in two groups."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Pause confirmée",
+        "en": "Pause confirmed"
+      },
+      "text": {
+        "fr": "Mettre un projet en pause demande une confirmation.",
+        "en": "Pausing a project asks for confirmation."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "security",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Trafic filtré en amont",
+        "en": "Traffic filtered upstream"
+      },
+      "text": {
+        "fr": "Les projets ne répondent qu’au trafic passé par notre protection réseau.",
+        "en": "Projects only answer traffic that went through our network protection."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

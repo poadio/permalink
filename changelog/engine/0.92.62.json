@@ -1,0 +1,55 @@
+{
+  "version": "0.92.62",
+  "since": "0.92.60",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Fiche d’une ligne plus nette, gabarits par l’assistant",
+    "en": "Cleaner row panel, templates through the assistant"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "database",
+        "console"
+      ],
+      "title": {
+        "fr": "Fiche d’une ligne plus nette",
+        "en": "Cleaner row panel"
+      },
+      "text": {
+        "fr": "Dans le panneau d’une ligne, chaque champ est centré dans sa case, tous ont la même hauteur, et chacun n’a plus qu’un seul cadre.",
+        "en": "In a row’s panel, each field is centred in its box, all have the same height, and each has a single frame."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "« Partir d’un gabarit » simplifié",
+        "en": "“Start from a template” simplified"
+      },
+      "text": {
+        "fr": "Dans « Nouvelle page », le bouton garde son icône et son libellé, sans texte tronqué.",
+        "en": "In “New page”, the button keeps its icon and label, with no truncated text."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "mcp",
+        "logs"
+      ],
+      "title": {
+        "fr": "Pages créées par l’assistant bien signées",
+        "en": "Pages created by the assistant properly attributed"
+      },
+      "text": {
+        "fr": "Une page créée depuis un gabarit par l’assistant est notée comme venant du MCP dans les journaux.",
+        "en": "A page created from a template by the assistant is logged as coming from MCP."
+      }
+    }
+  ]
+}

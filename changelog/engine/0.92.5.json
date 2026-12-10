@@ -1,0 +1,112 @@
+{
+  "version": "0.92.5",
+  "since": "0.92.0",
+  "date": "2026-12-08",
+  "milestone": true,
+  "title": {
+    "fr": "Flux temps réel et menu Data",
+    "en": "Real-time streams and the Data menu"
+  },
+  "intro": {
+    "fr": "Des données qui arrivent en continu, rangées dans un menu à part.",
+    "en": "Continuously arriving data, in a menu of its own."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "data",
+        "realtime"
+      ],
+      "title": {
+        "fr": "Flux temps réel",
+        "en": "Real-time streams"
+      },
+      "text": {
+        "fr": "Branche un flux continu (positions, capteurs…) : ses messages arrivent dans une table « En direct ».",
+        "en": "Connect a continuous stream (positions, sensors…): its messages arrive in a “Live” table."
+      },
+      "maturity": "preview",
+      "slug": "flux-temps-reel",
+      "page": {
+        "what": {
+          "fr": "Une connexion de type flux décrit d’où viennent les messages. L’engine les reçoit, les range dans une table marquée En direct, et les diffuse en temps réel à tes applications.",
+          "en": "A stream connection describes where messages come from. The engine receives them, stores them in a table marked Live, and broadcasts them in real time to your applications."
+        },
+        "how": {
+          "fr": [
+            "Dans Data › Flux temps réel, crée un flux à partir d’une connexion.",
+            "Choisis la table qui reçoit les messages.",
+            "Dans une application, pose une carte liée à cette table : elle bouge toute seule."
+          ],
+          "en": [
+            "In Data › Real-time streams, create a stream from a connection.",
+            "Choose the table that receives messages.",
+            "In an application, place a map bound to that table: it moves by itself."
+          ]
+        },
+        "why": {
+          "fr": "Suivre des véhicules, des capteurs ou des cours ne demande plus de serveur à part.",
+          "en": "Tracking vehicles, sensors or prices no longer needs a separate server."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "realtime"
+      ],
+      "title": {
+        "fr": "Temps réel par Postgres",
+        "en": "Realtime through Postgres"
+      },
+      "text": {
+        "fr": "La diffusion des changements passe par Postgres, plus simple et plus sûre.",
+        "en": "Change broadcasting goes through Postgres, simpler and safer."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Menu Data",
+        "en": "Data menu"
+      },
+      "text": {
+        "fr": "Sources, Flux temps réel, Transformations et Références sont rangés à part de Base de données.",
+        "en": "Sources, Real-time streams, Transformations and References sit apart from Database."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Palette décrite au MCP",
+        "en": "Palette described to MCP"
+      },
+      "text": {
+        "fr": "L’assistant connaît la palette des applications.",
+        "en": "The assistant knows the application palette."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Sélecteur de projet",
+        "en": "Project picker"
+      },
+      "text": {
+        "fr": "Dans la console d’un environnement, chaque projet n’apparaît qu’une fois.",
+        "en": "In an environment’s console, each project appears only once."
+      }
+    }
+  ]
+}

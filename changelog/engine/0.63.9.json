@@ -1,0 +1,128 @@
+{
+  "version": "0.63.9",
+  "since": "0.60.0",
+  "date": "2026-12-02",
+  "title": {
+    "fr": "Stockage branché ailleurs, e-mails, défauts sûrs",
+    "en": "Storage elsewhere, e-mails, safe defaults"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "storage"
+      ],
+      "title": {
+        "fr": "Plugins de stockage",
+        "en": "Storage plugins"
+      },
+      "text": {
+        "fr": "Range les fichiers d’un bucket sur un S3 de ton choix ou sur 1fichier.",
+        "en": "Store a bucket’s files on an S3 of your choice or on 1fichier."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "auth",
+        "api"
+      ],
+      "title": {
+        "fr": "Défauts sûrs pour l’authentification et l’API",
+        "en": "Safe defaults for authentication and the API"
+      },
+      "text": {
+        "fr": "Les réglages par défaut d’un nouveau projet sont les plus prudents ; tu ouvres ce dont tu as besoin.",
+        "en": "A new project’s default settings are the most careful ones; you open what you need."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "auth",
+        "functions",
+        "flows"
+      ],
+      "title": {
+        "fr": "E-mails",
+        "en": "E-mails"
+      },
+      "text": {
+        "fr": "Un écran E-mails, l’envoi depuis une fonction et une étape de flow « Envoyer un e-mail ».",
+        "en": "An E-mails screen, sending from a function, and a “Send an e-mail” flow step."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Liens d’e-mail plus fiables",
+        "en": "More reliable e-mail links"
+      },
+      "text": {
+        "fr": "Un lien n’est plus consommé par un simple aperçu de la messagerie ; une invitation vaut 7 jours.",
+        "en": "A link is no longer used up by a mail client’s preview; an invitation lasts 7 days."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Réglages par flow",
+        "en": "Per-flow settings"
+      },
+      "text": {
+        "fr": "Durée de conservation des fichiers et disque de travail se règlent flow par flow ; la place prise est affichée.",
+        "en": "File retention and work disk are set per flow; the space used is shown."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "flows",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Étapes en conteneurs sur poad.io",
+        "en": "Container steps on poad.io"
+      },
+      "text": {
+        "fr": "Les étapes de flow en conteneur tournent aussi sur les projets hébergés.",
+        "en": "Container flow steps also run on hosted projects."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Postgres 17.12",
+        "en": "Postgres 17.12"
+      },
+      "text": {
+        "fr": "Nouvelle image Postgres ; PostGIS lit directement le GeoJSON.",
+        "en": "New Postgres image; PostGIS reads GeoJSON directly."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Appels de fonctions SQL vérifiés plus strictement",
+        "en": "SQL function calls checked more strictly"
+      },
+      "text": {
+        "fr": "Le droit d’exécuter une fonction est vérifié à chaque appel ; en cas de doute, l’appel est refusé.",
+        "en": "The right to run a function is checked on every call; when in doubt, the call is refused."
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "version": "0.71.0",
+  "since": "0.69.0",
+  "date": "2026-12-04",
+  "milestone": true,
+  "title": {
+    "fr": "Fichiers distants en tables, connexions sortantes",
+    "en": "Remote files as tables, outgoing connections"
+  },
+  "intro": {
+    "fr": "Lire des fichiers où qu’ils soient, et sortir sur internet par une seule porte.",
+    "en": "Read files wherever they are, and reach the internet through a single door."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Fichiers distants lus comme des tables",
+        "en": "Remote files read as tables"
+      },
+      "text": {
+        "fr": "Un CSV, un JSON, un GeoJSON ou un JSON-L, chez toi ou sur le web, s’interroge en SQL comme une table, en lecture seule.",
+        "en": "A CSV, JSON, GeoJSON or JSON-L file, yours or on the web, is queried in SQL like a table, read-only."
+      },
+      "slug": "fichiers-distants-en-tables",
+      "page": {
+        "what": {
+          "fr": "poad crée une table distante pour un fichier : la requête lit le fichier au moment où elle s’exécute. Séparateur, encodage, décimale à virgule et dates françaises sont détectés tout seuls. Pour l’intégrité (clés, déclencheurs), fais-en une copie synchronisée.",
+          "en": "poad creates a remote table for a file: the query reads the file when it runs. Separator, encoding, decimal comma and French dates are detected automatically. For integrity (keys, triggers), make a synced copy."
+        },
+        "how": {
+          "fr": [
+            "Dans Data › Sources, ajoute un fichier (adresse ou fichier du Stockage).",
+            "Vérifie l’aperçu des colonnes détectées.",
+            "Interroge la table en SQL, ou sers-t’en dans une transformation."
+          ],
+          "en": [
+            "In Data › Sources, add a file (address or Storage file).",
+            "Check the preview of detected columns.",
+            "Query the table in SQL, or use it in a transformation."
+          ]
+        },
+        "doc": "connecteurs",
+        "why": {
+          "fr": "Beaucoup de données publiques ne sont que des fichiers. Plus besoin d’un script d’import pour les consulter.",
+          "en": "A lot of public data is just files. No import script needed to look at it anymore."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Connexions sortantes nommées",
+        "en": "Named outgoing connections"
+      },
+      "text": {
+        "fr": "Une connexion porte l’adresse et l’authentification d’un service (dont les signatures OVH et les comptes de service Google) ; flows, sources et fonctions s’en servent par son nom.",
+        "en": "A connection holds a service’s address and authentication (including OVH signatures and Google service accounts); flows, sources and functions use it by name."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "flows",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Une seule porte vers internet",
+        "en": "A single door to the internet"
+      },
+      "text": {
+        "fr": "Sur poad.io, les étapes de flow n’ont plus d’accès direct à internet : elles sortent par un point contrôlé et journalisé.",
+        "en": "On poad.io, flow steps no longer have direct internet access: they go out through a controlled, logged point."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Montée depuis les anciennes versions",
+        "en": "Upgrade from older versions"
+      },
+      "text": {
+        "fr": "Un projet né dans une version plus ancienne se met à jour sans erreur.",
+        "en": "A project born in an older version updates without error."
+      }
+    }
+  ]
+}

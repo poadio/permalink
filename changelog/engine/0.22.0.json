@@ -1,0 +1,112 @@
+{
+  "version": "0.22.0",
+  "since": "0.18.0",
+  "date": "2026-11-22",
+  "milestone": true,
+  "title": {
+    "fr": "Les flows",
+    "en": "Flows"
+  },
+  "intro": {
+    "fr": "Automatise : des étapes qui s’enchaînent, déclenchées par un appel, une heure ou ton application.",
+    "en": "Automate: chained steps, triggered by a call, a schedule or your application."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Flows",
+        "en": "Flows"
+      },
+      "text": {
+        "fr": "Enchaîne des étapes : logique en mémoire, fonctions du projet ou conteneurs indépendants, avec un éditeur dans la console.",
+        "en": "Chain steps: in-memory logic, project functions or independent containers, with an editor in the console."
+      },
+      "slug": "flows",
+      "page": {
+        "what": {
+          "fr": "Un flow est une suite d’étapes décrite dans poad/flows. Une étape peut être une petite logique, une fonction du projet ou un conteneur. Il se lance par webhook, à heure fixe ou depuis ton application, avec des entrées déclarées et vérifiées.",
+          "en": "A flow is a sequence of steps described in poad/flows. A step can be a bit of logic, a project function or a container. It starts from a webhook, on a schedule or from your application, with declared and checked inputs."
+        },
+        "how": {
+          "fr": [
+            "Dans la console, ouvre Flows et crée un flow.",
+            "Ajoute des étapes, et passe des valeurs de l’une à l’autre avec {{ }}.",
+            "Choisis un déclencheur (webhook, planification, application) et active le flow.",
+            "Suis chaque exécution, étape par étape, dans les journaux."
+          ],
+          "en": [
+            "In the console, open Flows and create a flow.",
+            "Add steps and pass values from one to the next with {{ }}.",
+            "Choose a trigger (webhook, schedule, application) and enable the flow.",
+            "Follow each run, step by step, in the logs."
+          ]
+        },
+        "doc": "flows",
+        "why": {
+          "fr": "Les tâches de fond (import, envoi, nettoyage) ont leur place dans le projet, versionnées avec lui, sans service à part.",
+          "en": "Background jobs (import, sending, cleanup) live in the project, versioned with it, without a separate service."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Déclencheurs et entrées",
+        "en": "Triggers and inputs"
+      },
+      "text": {
+        "fr": "Webhook, planification ou appel de l’application ; les entrées déclarées sont contrôlées au démarrage.",
+        "en": "Webhook, schedule or application call; declared inputs are checked at start."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Fichiers, annulation, limites",
+        "en": "Files, cancellation, limits"
+      },
+      "text": {
+        "fr": "Des fichiers passent d’une étape à l’autre ; une exécution s’annule ; le débit se limite ; les vieilles exécutions sont purgées.",
+        "en": "Files pass between steps; a run can be cancelled; rate can be limited; old runs are purged."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "functions"
+      ],
+      "title": {
+        "fr": "Plusieurs fichiers par fonction",
+        "en": "Several files per function"
+      },
+      "text": {
+        "fr": "Une fonction peut se découper en modules et se décrire dans son propre fichier de réglages.",
+        "en": "A function can be split into modules and described in its own settings file."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Journaux filtrés par flow",
+        "en": "Logs filtered by flow"
+      },
+      "text": {
+        "fr": "Filtre par flow, exécution, étape ou fonction, avec un histogramme des lignes.",
+        "en": "Filter by flow, run, step or function, with a histogram of lines."
+      }
+    }
+  ]
+}

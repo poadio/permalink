@@ -1,0 +1,110 @@
+{
+  "version": "0.75.0",
+  "since": "0.72.0",
+  "date": "2026-12-05",
+  "milestone": true,
+  "title": {
+    "fr": "Transformations",
+    "en": "Transformations"
+  },
+  "intro": {
+    "fr": "Des tables calculées à partir de tes sources, recalculées quand il le faut.",
+    "en": "Tables computed from your sources, recomputed when needed."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Transformations",
+        "en": "Transformations"
+      },
+      "text": {
+        "fr": "Décris une table calculée à partir de tes sources ; elle se recalcule après chaque passage d’une source ou à heure fixe.",
+        "en": "Describe a table computed from your sources; it is recomputed after each source pass or on a schedule."
+      },
+      "maturity": "beta",
+      "slug": "transformations",
+      "page": {
+        "what": {
+          "fr": "Une transformation part d’une ou plusieurs tables (sources, tables du projet) et produit une table de résultat. Elle se déclare dans le projet, donc se versionne, et se relance d’elle-même.",
+          "en": "A transformation starts from one or more tables (sources, project tables) and produces a result table. It is declared in the project, so it is versioned, and it reruns by itself."
+        },
+        "how": {
+          "fr": [
+            "Dans Data › Transformations, crée une transformation.",
+            "Choisis ses tables d’entrée et écris le calcul.",
+            "Choisis quand la recalculer : après une source ou à heure fixe."
+          ],
+          "en": [
+            "In Data › Transformations, create a transformation.",
+            "Pick its input tables and write the computation.",
+            "Choose when to recompute it: after a source or on a schedule."
+          ]
+        },
+        "why": {
+          "fr": "Les données brutes restent intactes, et les tables prêtes à afficher sont toujours à jour.",
+          "en": "Raw data stays intact, and display-ready tables are always up to date."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Transformer une colonne",
+        "en": "Transform a column"
+      },
+      "text": {
+        "fr": "Nettoie une colonne d’une source par étapes de valeurs (découper, convertir, remplacer).",
+        "en": "Clean a source column with value steps (split, convert, replace)."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Éditeur de tables",
+        "en": "Table editor"
+      },
+      "text": {
+        "fr": "Un éditeur dédié pour créer et modifier la structure d’une table.",
+        "en": "A dedicated editor to create and change a table’s structure."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Fonctions non servies signalées",
+        "en": "Unserved functions flagged"
+      },
+      "text": {
+        "fr": "Une fonction accordée à anon ou authenticated mais refusée par l’API est signalée partout où elle apparaît.",
+        "en": "A function granted to anon or authenticated but refused by the API is flagged wherever it appears."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "CSV et liens corrigés",
+        "en": "CSV and links fixed"
+      },
+      "text": {
+        "fr": "Décimales à virgule et lignes terminées par un séparateur bien lues ; liens de redirection suivis jusqu’au fichier.",
+        "en": "Decimal commas and lines ending with a separator read correctly; redirect links followed to the file."
+      }
+    }
+  ]
+}

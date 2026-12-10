@@ -1,0 +1,99 @@
+{
+  "version": "0.47.3",
+  "since": "0.45.0",
+  "date": "2026-11-30",
+  "milestone": true,
+  "title": {
+    "fr": "Applications dessinées : le designer",
+    "en": "Designed applications: the designer"
+  },
+  "intro": {
+    "fr": "Dessine les écrans de ton application dans poad, publiés à leur propre adresse.",
+    "en": "Draw your application’s screens in poad, published at their own address."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Designer d’applications",
+        "en": "Application designer"
+      },
+      "text": {
+        "fr": "Pose des composants @poadio/ui sur une grille, relis le brouillon, publie : l’application est servie avec ton backend.",
+        "en": "Place @poadio/ui components on a grid, review the draft, publish: the application is served with your backend."
+      },
+      "maturity": "preview",
+      "slug": "designer-d-applications",
+      "page": {
+        "what": {
+          "fr": "Le designer est dans la console, onglet Applications. Une application a des pages, un brouillon et des versions publiées. Son accès est public ou protégé par un lien d’aperçu.",
+          "en": "The designer lives in the console, under Applications. An application has pages, a draft and published versions. Its access is public or protected by a preview link."
+        },
+        "how": {
+          "fr": [
+            "Dans la console, ouvre Applications et crée une application.",
+            "Glisse des composants depuis la boîte à outils.",
+            "Relis en mode Lecture, puis publie.",
+            "Partage l’adresse, ou le lien d’aperçu si l’accès est protégé."
+          ],
+          "en": [
+            "In the console, open Applications and create an application.",
+            "Drag components from the toolbox.",
+            "Review in Read mode, then publish.",
+            "Share the address, or the preview link if access is protected."
+          ]
+        },
+        "doc": "demarrer",
+        "why": {
+          "fr": "Les écrans d’administration et les petits outils internes se construisent en minutes, sur les mêmes composants que tes applications codées.",
+          "en": "Admin screens and small internal tools are built in minutes, on the same components as your coded applications."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Palette complète",
+        "en": "Full palette"
+      },
+      "text": {
+        "fr": "Carte, éditeurs de code, JSON et blocs, et composants non visuels.",
+        "en": "Map, code, JSON and block editors, and non-visual components."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "ai"
+      ],
+      "title": {
+        "fr": "Assistant contextuel",
+        "en": "Contextual assistant"
+      },
+      "text": {
+        "fr": "L’assistant sait sur quel écran tu es et t’aide sur ce que tu regardes.",
+        "en": "The assistant knows which screen you are on and helps with what you are looking at."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Supprimer une application",
+        "en": "Delete an application"
+      },
+      "text": {
+        "fr": "Depuis la liste, en retapant son nom pour confirmer.",
+        "en": "From the list, retyping its name to confirm."
+      }
+    }
+  ]
+}

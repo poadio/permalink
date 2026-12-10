@@ -1,0 +1,164 @@
+{
+  "version": "0.92.42",
+  "since": "0.92.30",
+  "date": "2026-12-09",
+  "milestone": true,
+  "title": {
+    "fr": "Tests de la base, rendu réel, store unique",
+    "en": "Database tests, real rendering, single store"
+  },
+  "intro": {
+    "fr": "Tester ta base, laisser l’assistant voir tes écrans, et une seule façon de tenir des données dans une page.",
+    "en": "Test your database, let the assistant see your screens, and one way to hold data in a page."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "database",
+        "cli",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Tests de la base",
+        "en": "Database tests"
+      },
+      "text": {
+        "fr": "Écris des tests SQL (pgTAP) et lance-les par poad test, depuis la console ou par ton assistant.",
+        "en": "Write SQL tests (pgTAP) and run them with poad test, from the console or through your assistant."
+      },
+      "maturity": "beta",
+      "slug": "tests-de-la-base",
+      "page": {
+        "what": {
+          "fr": "Les tests vivent dans poad/tests, un fichier SQL par sujet. Chaque fichier s’exécute dans une transaction annulée à la fin : ta base n’est jamais modifiée. On peut créer des utilisateurs de test pour vérifier tes politiques RLS.",
+          "en": "Tests live in poad/tests, one SQL file per topic. Each file runs in a transaction rolled back at the end: your database is never changed. You can create test users to check your RLS policies."
+        },
+        "how": {
+          "fr": [
+            "Crée un fichier de test dans poad/tests, avec quelques assertions.",
+            "Lance poad test (ou Tests dans la console).",
+            "Demande à ton assistant d’ajouter les cas manquants."
+          ],
+          "en": [
+            "Create a test file in poad/tests, with a few assertions.",
+            "Run poad test (or Tests in the console).",
+            "Ask your assistant to add the missing cases."
+          ]
+        },
+        "example": {
+          "fr": "select plan(1);\nselect ok((select count(*) from commandes) = 0, 'un anonyme ne voit aucune commande');\nselect * from finish();",
+          "en": "select plan(1);\nselect ok((select count(*) from orders) = 0, 'anonymous sees no order');\nselect * from finish();"
+        },
+        "why": {
+          "fr": "Tes politiques RLS sont ta sécurité : un test qui les vérifie vaut mieux qu’une relecture.",
+          "en": "Your RLS policies are your security: a test that checks them beats a review."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "mcp",
+        "designer"
+      ],
+      "title": {
+        "fr": "Rendu réel des applications",
+        "en": "Real application rendering"
+      },
+      "text": {
+        "fr": "Ton assistant voit une vraie capture de la page, aussi comme un utilisateur donné.",
+        "en": "Your assistant sees a real screenshot of the page, also as a given user."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Un seul store, façon Delphi",
+        "en": "A single store, Delphi-style"
+      },
+      "text": {
+        "fr": "Plus de « Variable » à part : un store Local à champs déclarés ; tes variables sont converties automatiquement.",
+        "en": "No more separate “Variable”: a Local store with declared fields; your variables are converted automatically."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Accueil d’une application",
+        "en": "Application home"
+      },
+      "text": {
+        "fr": "Version publiée face au brouillon, et les chiffres de l’application tirés des journaux.",
+        "en": "Published version against the draft, and the application’s figures drawn from the logs."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Adresses et instances",
+        "en": "Addresses and instances"
+      },
+      "text": {
+        "fr": "Routage simple, panneau Adresses, instance dans le sous-domaine ; en local, toute adresse en .localhost est servie.",
+        "en": "Simple routing, Addresses panel, instance in the subdomain; locally, any .localhost address is served."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database",
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Adresses écrites en dur signalées",
+        "en": "Hard-coded addresses flagged"
+      },
+      "text": {
+        "fr": "Une adresse de projet écrite en dur dans une migration ou une application est signalée : préfère un chemin relatif.",
+        "en": "A project address hard-coded in a migration or an application is flagged: prefer a relative path."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api",
+        "auth",
+        "storage"
+      ],
+      "title": {
+        "fr": "Correctifs d’un audit de sécurité",
+        "en": "Security audit fixes"
+      },
+      "text": {
+        "fr": "Une revue de sécurité de tous les services a donné une série de correctifs, tous livrés.",
+        "en": "A security review of every service produced a series of fixes, all shipped."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Console hébergée sans boucle de connexion",
+        "en": "Hosted console without a sign-in loop"
+      },
+      "text": {
+        "fr": "La console d’un projet hébergé ne boucle plus à l’ouverture.",
+        "en": "A hosted project’s console no longer loops on opening."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

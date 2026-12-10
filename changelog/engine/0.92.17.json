@@ -1,0 +1,98 @@
+{
+  "version": "0.92.17",
+  "since": "0.92.6",
+  "date": "2026-12-09",
+  "title": {
+    "fr": "Formules et stores plus riches",
+    "en": "Formulas and richer stores"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer",
+        "flows"
+      ],
+      "title": {
+        "fr": "Formules",
+        "en": "Formulas"
+      },
+      "text": {
+        "fr": "Écris = prix * qte dans une application, un store ou un flow.",
+        "en": "Write = price * qty in an application, a store or a flow."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Champs déclarés, règles et totaux",
+        "en": "Declared fields, rules and totals"
+      },
+      "text": {
+        "fr": "Un store déclare ses champs et ses règles, calcule ses totaux, et se présente en liste ou en fiche unique.",
+        "en": "A store declares its fields and rules, computes its totals, and comes as a list or a single record."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Compteur sans code",
+        "en": "No-code counter"
+      },
+      "text": {
+        "fr": "Modifier un champ par une opération (ajouter, retirer…) sans écrire de code.",
+        "en": "Change a field with an operation (add, subtract…) without writing code."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data",
+        "api"
+      ],
+      "title": {
+        "fr": "Ontologie",
+        "en": "Ontology"
+      },
+      "text": {
+        "fr": "Décris le sens de tes tables ; il est servi en JSON-LD.",
+        "en": "Describe what your tables mean; it is served as JSON-LD."
+      },
+      "maturity": "preview"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Palette 100 % @poadio/ui",
+        "en": "100% @poadio/ui palette"
+      },
+      "text": {
+        "fr": "La palette ne propose plus que nos composants, partout pareils.",
+        "en": "The palette now offers only our components, the same everywhere."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "La carte suit son store",
+        "en": "The map follows its store"
+      },
+      "text": {
+        "fr": "Une carte liée suit les paramètres de son store.",
+        "en": "A bound map follows its store’s parameters."
+      }
+    }
+  ]
+}

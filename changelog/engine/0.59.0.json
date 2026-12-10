@@ -1,0 +1,98 @@
+{
+  "version": "0.59.0",
+  "since": "0.48.0",
+  "date": "2026-11-30",
+  "title": {
+    "fr": "Inspecteur, profil de développement du MCP, données d’amorçage",
+    "en": "Inspector, MCP development profile, seed data"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Inspecteur de propriétés",
+        "en": "Property inspector"
+      },
+      "text": {
+        "fr": "Chaque composant montre toutes ses propriétés, avec nom, visibilité et infobulle ; les composants suivent leur case.",
+        "en": "Each component shows all its properties, with name, visibility and tooltip; components follow their cell."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Profil Développement",
+        "en": "Development profile"
+      },
+      "text": {
+        "fr": "Un jeton de développement donne à ton assistant toute l’API du projet et de sa branche.",
+        "en": "A development token gives your assistant the project’s whole API and branch."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Données d’amorçage hors de git",
+        "en": "Seed data outside git"
+      },
+      "text": {
+        "fr": "Les grosses tables de référence se rangent dans le magasin de poad.io au lieu du dépôt, aussi par l’assistant.",
+        "en": "Large reference tables go to the poad.io store instead of the repository, also through the assistant."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Historique des migrations complet",
+        "en": "Complete migration history"
+      },
+      "text": {
+        "fr": "Le SQL de chaque migration appliquée est gardé dans l’historique de la base.",
+        "en": "The SQL of each applied migration is kept in the database history."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Géométries et schémas",
+        "en": "Geometries and schemas"
+      },
+      "text": {
+        "fr": "Géométries hors WGS 84 affichées correctement, écran des schémas plus lisible.",
+        "en": "Geometries outside WGS 84 shown correctly, more readable schema screen."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "api",
+        "functions"
+      ],
+      "title": {
+        "fr": "Corrections remontées par une vraie application",
+        "en": "Fixes found by a real application"
+      },
+      "text": {
+        "fr": "Le portage d’une application existante a fait ressortir une série de corrections, toutes livrées.",
+        "en": "Porting an existing application surfaced a series of fixes, all shipped."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": "0.92.53",
+  "since": "0.92.52",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Onglets, accordéon et étapes deviennent de vrais conteneurs",
+    "en": "Tabs, accordion and steps become real containers"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Un contenu par onglet",
+        "en": "Content per tab"
+      },
+      "text": {
+        "fr": "Glisse des composants dans chaque onglet, section ou étape ; ils se chargent à l’ouverture.",
+        "en": "Drag components into each tab, section or step; they load when opened."
+      },
+      "slug": "volets-conteneurs",
+      "page": {
+        "what": {
+          "fr": "Onglets, accordéon et étapes ont maintenant une grille par volet. Tu poses, déplaces et réordonnes leur contenu comme sur une page ; l’assistant peut aussi poser un composant « dans l’onglet 2 ».",
+          "en": "Tabs, accordion and steps now have one grid per pane. You place, move and reorder their content like on a page; the assistant can also place a component “in tab 2”."
+        },
+        "how": {
+          "fr": [
+            "Pose un composant Onglets.",
+            "Clique un onglet sur le canevas pour l’afficher.",
+            "Glisse des composants dedans ; le panneau Onglets ajoute, renomme et réordonne."
+          ],
+          "en": [
+            "Place a Tabs component.",
+            "Click a tab on the canvas to show it.",
+            "Drag components into it; the Tabs panel adds, renames and reorders."
+          ]
+        },
+        "why": {
+          "fr": "Les écrans riches tiennent dans une seule page, sans empiler des pages cachées.",
+          "en": "Rich screens fit in a single page, without stacking hidden pages."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Supprimer un jeton MCP",
+        "en": "Delete an MCP token"
+      },
+      "text": {
+        "fr": "Un jeton révoqué disparaît de la liste ; « Supprimer les révoqués » fait le ménage d’un geste.",
+        "en": "A revoked token leaves the list; “Delete revoked” cleans up in one go."
+      }
+    }
+  ]
+}

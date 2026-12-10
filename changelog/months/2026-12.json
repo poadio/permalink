@@ -1,0 +1,33 @@
+{
+  "month": "2026-12",
+  "title": {
+    "fr": "Le mois de décembre en bref",
+    "en": "December at a glance"
+  },
+  "text": {
+    "fr": "Plus de cent versions en dix jours : les données externes entrent dans ta base, et le designer devient un vrai outil pour construire des applications.",
+    "en": "Over a hundred releases in ten days: external data comes into your database, and the designer becomes a real tool to build applications."
+  },
+  "highlights": [
+    {
+      "fr": "Sources synchronisées, fichiers distants en tables, transformations et flux temps réel",
+      "en": "Synced sources, remote files as tables, transformations and real-time streams"
+    },
+    {
+      "fr": "Designer : stores, évènements, thèmes, menus, écran de connexion, gabarits de pages, navigateur d’enregistrements",
+      "en": "Designer: stores, events, themes, menus, sign-in screen, page templates, record navigator"
+    },
+    {
+      "fr": "GraphQL, hooks et middleware, tests de la base",
+      "en": "GraphQL, hooks and middleware, database tests"
+    },
+    {
+      "fr": "L’API ne contourne plus jamais le RLS (rupture : à vérifier avant la mise à jour)",
+      "en": "The API never bypasses RLS anymore (breaking: check before updating)"
+    },
+    {
+      "fr": "poad.io : poad push / pull, nouvelles adresses poad.app et poad.dev, plateforme durcie",
+      "en": "poad.io: poad push / pull, new poad.app and poad.dev addresses, hardened platform"
+    }
+  ]
+}

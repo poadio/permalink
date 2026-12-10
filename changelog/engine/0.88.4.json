@@ -1,0 +1,123 @@
+{
+  "version": "0.88.4",
+  "since": "0.87.0",
+  "date": "2026-12-07",
+  "milestone": true,
+  "title": {
+    "fr": "Le designer branché sur tes données",
+    "en": "The designer wired to your data"
+  },
+  "intro": {
+    "fr": "Les applications dessinées montrent tes vraies données et réagissent aux actions de l’utilisateur.",
+    "en": "Designed applications show your real data and react to user actions."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Stores",
+        "en": "Stores"
+      },
+      "text": {
+        "fr": "Un store relie une page à une table ; les composants se lient à ses champs, et l’inspecteur montre ce qu’il contient.",
+        "en": "A store links a page to a table; components bind to its fields, and the inspector shows what it holds."
+      },
+      "slug": "stores-du-designer",
+      "page": {
+        "what": {
+          "fr": "Dans le designer, tu ne manipules pas les composants mais le store : sa source (table, vue, fonction), ses filtres, la ligne courante. Une liste, un formulaire ou une carte liés au même store restent d’accord.",
+          "en": "In the designer you don’t handle components but the store: its source (table, view, function), its filters, the current row. A list, a form or a map bound to the same store stay in sync."
+        },
+        "how": {
+          "fr": [
+            "Dans la section Données de la page, ajoute un store sur une table.",
+            "Pose un tableau et lie-le au store.",
+            "Pose un formulaire lié au même store : il suit la ligne choisie."
+          ],
+          "en": [
+            "In the page’s Data section, add a store on a table.",
+            "Place a table and bind it to the store.",
+            "Place a form bound to the same store: it follows the chosen row."
+          ]
+        },
+        "why": {
+          "fr": "Une seule source de vérité par page : moins de code de colle, moins d’écrans désaccordés.",
+          "en": "One source of truth per page: less glue code, fewer screens out of sync."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Listes de choix liées",
+        "en": "Linked choice lists"
+      },
+      "text": {
+        "fr": "Les options d’une liste viennent d’un store, proposées d’après la clé étrangère.",
+        "en": "A list’s options come from a store, suggested from the foreign key."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Évènements et actions",
+        "en": "Events and actions"
+      },
+      "text": {
+        "fr": "Un clic ou un changement déclenche des actions sur les stores, sans code ou en code.",
+        "en": "A click or a change triggers actions on stores, with or without code."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Politiques d’interface",
+        "en": "Interface policies"
+      },
+      "text": {
+        "fr": "Un composant visible ou actif selon une condition.",
+        "en": "A component visible or enabled depending on a condition."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Brouillon et pages",
+        "en": "Draft and pages"
+      },
+      "text": {
+        "fr": "Une page à la fois, révision du brouillon, formats dans les textes, évènements de page.",
+        "en": "One page at a time, draft review, formats in texts, page events."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Plus de « Chargement… » sans fin",
+        "en": "No more endless “Loading…”"
+      },
+      "text": {
+        "fr": "Un store utilisé ne se supprime plus par erreur.",
+        "en": "A store in use can no longer be deleted by mistake."
+      }
+    }
+  ]
+}

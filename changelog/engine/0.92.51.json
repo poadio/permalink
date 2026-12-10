@@ -1,0 +1,53 @@
+{
+  "version": "0.92.51",
+  "since": "0.92.50",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Complétion des {{ }} partout",
+    "en": "{{ }} completion everywhere"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Complétion des expressions",
+        "en": "Expression completion"
+      },
+      "text": {
+        "fr": "Tape {{ et le designer propose tes stores, leurs champs et les formats ; une faute de frappe est signalée.",
+        "en": "Type {{ and the designer suggests your stores, their fields and formats; a typo is flagged."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Choisir une table, sans bruit",
+        "en": "Pick a table, without noise"
+      },
+      "text": {
+        "fr": "La liste montre le nom et une étiquette (Source, Réf.…), rien de plus.",
+        "en": "The list shows the name and a label (Source, Ref.…), nothing more."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Tables sans colonne « id »",
+        "en": "Tables without an “id” column"
+      },
+      "text": {
+        "fr": "Un store sur une table dont la clé s’appelle autrement se lit et s’enregistre normalement.",
+        "en": "A store on a table whose key has another name reads and saves normally."
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": "0.92.58",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Des tests de base plus confortables",
+    "en": "More comfortable database tests"
+  },
+  "intro": {
+    "fr": "Pour celles et ceux qui écrivent des tests de leur base, à la main ou avec leur assistant.",
+    "en": "For those who write tests for their database, by hand or with their assistant."
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Fichier de préparation commun",
+        "en": "Shared setup file"
+      },
+      "text": {
+        "fr": "Un fichier de préparation est chargé avant chaque fichier de test : fini le copier-coller.",
+        "en": "A setup file is loaded before each test file: no more copy-paste."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Tester les invitations",
+        "en": "Test invitations"
+      },
+      "text": {
+        "fr": "Crée un utilisateur de test invité, confirmé ou avec des métadonnées.",
+        "en": "Create a test user who is invited, confirmed or has metadata."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Réponses plus courtes et plus utiles",
+        "en": "Shorter, more useful answers"
+      },
+      "text": {
+        "fr": "Ne voir que les tests en échec, avec la durée de chacun ; lire une seule partie d’une application.",
+        "en": "See only failing tests, with each one’s duration; read a single part of an application."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Tu sais toujours qui tu incarnes",
+        "en": "You always know who you are viewing as"
+      },
+      "text": {
+        "fr": "« Voir en tant que » rappelle l’e-mail et les rôles de la personne choisie.",
+        "en": "“View as” reminds you of the chosen person’s e-mail and roles."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "mcp",
+        "api"
+      ],
+      "title": {
+        "fr": "Fonctions exposées : le bon verdict",
+        "en": "Exposed functions: the right verdict"
+      },
+      "text": {
+        "fr": "La liste des fonctions dit exactement ce que l’API sert, et pourquoi elle refuse les autres.",
+        "en": "The function list says exactly what the API serves, and why it refuses the others."
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "version": "0.80.1",
+  "since": "0.76.0",
+  "date": "2026-12-06",
+  "title": {
+    "fr": "GraphQL, plugins de sources, connexion à Notion",
+    "en": "GraphQL, source plugins, Notion connection"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "GraphQL",
+        "en": "GraphQL"
+      },
+      "text": {
+        "fr": "Une API GraphQL sur /graphql/v1, limitée exactement à ce que sert l’API REST.",
+        "en": "A GraphQL API on /graphql/v1, limited to exactly what the REST API serves."
+      },
+      "slug": "graphql",
+      "page": {
+        "what": {
+          "fr": "Le schéma GraphQL est généré depuis ta base. Il applique les mêmes règles que l’API REST : RLS, tables exposées, objets refusés. Rien de ce que REST refuse n’y apparaît.",
+          "en": "The GraphQL schema is generated from your database. It applies the same rules as the REST API: RLS, exposed tables, refused objects. Nothing REST refuses shows up there."
+        },
+        "how": {
+          "fr": [
+            "Expose une table dans l’API (interrupteur API).",
+            "Envoie ta requête GraphQL à /graphql/v1 avec la clé du projet.",
+            "Ajoute le jeton de l’utilisateur pour lire sous ses droits."
+          ],
+          "en": [
+            "Expose a table in the API (API switch).",
+            "Send your GraphQL query to /graphql/v1 with the project key.",
+            "Add the user’s token to read with their rights."
+          ]
+        },
+        "example": {
+          "fr": "{ clientsCollection(first: 10) { edges { node { id nom } } } }",
+          "en": "{ customersCollection(first: 10) { edges { node { id name } } } }"
+        },
+        "doc": "base-de-donnees",
+        "why": {
+          "fr": "Certaines applications préfèrent GraphQL ; elles l’ont, sans nouvelle règle de sécurité à apprendre.",
+          "en": "Some applications prefer GraphQL; they get it, with no new security rule to learn."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Plugins de sources",
+        "en": "Source plugins"
+      },
+      "text": {
+        "fr": "Des centaines de services lisibles par des plugins éprouvés, exécutés tels quels ; un bouton Tester vérifie la connexion.",
+        "en": "Hundreds of services readable through proven plugins, run as they are; a Test button checks the connection."
+      },
+      "maturity": "preview"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Se connecter avec Notion",
+        "en": "Sign in with Notion"
+      },
+      "text": {
+        "fr": "Une connexion à Notion se crée en un clic, par son serveur MCP.",
+        "en": "A Notion connection is created in one click, through its MCP server."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Paramètres › Infrastructure",
+        "en": "Settings › Infrastructure"
+      },
+      "text": {
+        "fr": "Taille de l’engine et disque de la base, agrandissable à chaud.",
+        "en": "Engine size and database disk, growable without downtime."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Sites publics refusés à tort",
+        "en": "Public sites wrongly refused"
+      },
+      "text": {
+        "fr": "La garde des adresses sortantes ne bloque plus des sites publics légitimes.",
+        "en": "The outgoing address guard no longer blocks legitimate public sites."
+      }
+    }
+  ]
+}
