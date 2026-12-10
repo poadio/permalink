@@ -1,0 +1,35 @@
+{
+  "version": "0.92.63",
+  "since": "0.92.62",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "L’assistant comprend toutes les listes de paramètres",
+    "en": "The assistant understands every list parameter"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Listes, nombres et cases à cocher acceptés partout",
+        "en": "Lists, numbers and switches accepted everywhere"
+      },
+      "text": {
+        "fr": "Certains assistants envoyaient les listes (fichiers de tests, champs à lire…) sous forme de texte, et l’appel était refusé. Toutes les formes sont maintenant comprises, dans tous les outils ; « seulement les échecs » des tests fonctionne enfin.",
+        "en": "Some assistants sent lists (test files, fields to read…) as text, and the call was refused. Every form is now understood, in every tool; tests’ “only failures” finally works."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Des refus qui expliquent",
+        "en": "Refusals that explain"
+      },
+      "text": {
+        "fr": "Un paramètre inconnu ou mal formé est refusé en nommant le paramètre, la forme attendue et la liste des paramètres acceptés.",
+        "en": "An unknown or malformed parameter is refused naming the parameter, the expected form and the accepted parameters."
+      }
+    }
+  ]
+}
