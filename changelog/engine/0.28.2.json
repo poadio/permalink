@@ -1,0 +1,134 @@
+{
+  "version": "0.28.2",
+  "since": "0.23.0",
+  "date": "2026-11-24",
+  "title": {
+    "fr": "Tout versionné, API publiée, console traduite",
+    "en": "Everything versioned, published API, translated console"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "auth",
+        "storage"
+      ],
+      "title": {
+        "fr": "Les réglages suivent le dépôt git",
+        "en": "Settings follow the git repository"
+      },
+      "text": {
+        "fr": "Ce que tu règles dans la console (authentification, stockage) est écrit dans des fichiers versionnés, sans les secrets : un projet repris de git démarre pareil.",
+        "en": "What you set in the console (authentication, storage) is written to versioned files, without secrets: a project cloned from git starts the same way."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Tables de référence",
+        "en": "Reference tables"
+      },
+      "text": {
+        "fr": "Le contenu d’une table (pays, catégories…) vit dans le dépôt et se synchronise avec la base.",
+        "en": "A table’s content (countries, categories…) lives in the repository and syncs with the database."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Écran Déclencheurs",
+        "en": "Triggers screen"
+      },
+      "text": {
+        "fr": "Tous les déclencheurs d’un schéma : activer, désactiver, attacher à une table, renommer, supprimer.",
+        "en": "Every trigger of a schema: enable, disable, attach to a table, rename, delete."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "API publiée pour des tiers",
+        "en": "Published API for third parties"
+      },
+      "text": {
+        "fr": "Une API versionnée (/api/v1…) dont chaque route est une façade sur une table, une requête ou une fonction, avec débit, adresses autorisées, CORS et documentation publique ou privée.",
+        "en": "A versioned API (/api/v1…) where each route is a façade over a table, a query or a function, with rate limits, allowed addresses, CORS and public or private documentation."
+      },
+      "slug": "api-publiee",
+      "page": {
+        "what": {
+          "fr": "Tu décris une API stable pour tes partenaires dans poad/api : chaque route s’appuie sur une table ou une vue (en lecture), une requête nommée ou une fonction. Les réglages (débit, adresses, CORS, taille des corps) sont dans le même dossier.",
+          "en": "You describe a stable API for your partners in poad/api: each route relies on a table or view (read-only), a named query or a function. Settings (rate, addresses, CORS, body size) live in the same folder."
+        },
+        "how": {
+          "fr": [
+            "Dans la console, ouvre API publiée et crée la version v1.",
+            "Ajoute une route et choisis sa source.",
+            "Choisis une documentation publique ou privée, puis partage l’adresse."
+          ],
+          "en": [
+            "In the console, open Published API and create version v1.",
+            "Add a route and pick its source.",
+            "Choose public or private documentation, then share the address."
+          ]
+        },
+        "doc": "api-publiee",
+        "why": {
+          "fr": "Ta base peut changer sans casser les intégrations de tes partenaires : ils voient un contrat versionné, pas tes tables.",
+          "en": "Your database can change without breaking your partners’ integrations: they see a versioned contract, not your tables."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Console en français et en anglais",
+        "en": "Console in French and English"
+      },
+      "text": {
+        "fr": "Tous les écrans traduits, sur les composants @poadio/ui, langue choisie avec son drapeau.",
+        "en": "Every screen translated, built on @poadio/ui components, language picked with its flag."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Secrets masqués dans les journaux",
+        "en": "Secrets masked in logs"
+      },
+      "text": {
+        "fr": "Clés, jetons et mots de passe sont masqués dans toute ligne collectée.",
+        "en": "Keys, tokens and passwords are masked in every collected line."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Passerelle durcie",
+        "en": "Hardened gateway"
+      },
+      "text": {
+        "fr": "Règles plus strictes sur la façon de passer une clé et sur la taille des requêtes.",
+        "en": "Stricter rules on how keys are passed and on request size."
+      }
+    }
+  ]
+}

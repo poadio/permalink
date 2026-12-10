@@ -1,0 +1,90 @@
+{
+  "version": "0.92.57",
+  "since": "0.92.54",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Galerie de gabarits et textes à la taille de leur case",
+    "en": "Template gallery and text that fits its cell"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Partir d’un gabarit",
+        "en": "Start from a template"
+      },
+      "text": {
+        "fr": "« Nouvelle page » propose une galerie de 25 pages prêtes : liste, tableau de bord, fiche, accueil…",
+        "en": "“New page” offers a gallery of 25 ready pages: list, dashboard, record, home…"
+      },
+      "slug": "gabarits-de-pages",
+      "page": {
+        "what": {
+          "fr": "25 gabarits, rangés par catégorie, avec un grand aperçu clair ou sombre, ordinateur ou téléphone. La page créée garde ton nom, ton adresse et ton accès, et s’annule comme toute modification.",
+          "en": "25 templates, sorted by category, with a large light or dark, desktop or phone preview. The created page keeps your name, address and access, and can be undone like any change."
+        },
+        "how": {
+          "fr": [
+            "Dans le designer, clique « Nouvelle page ».",
+            "Choisis « Partir d’un gabarit » et parcours la galerie.",
+            "Relie les données d’exemple à tes tables."
+          ],
+          "en": [
+            "In the designer, click “New page”.",
+            "Choose “Start from a template” and browse the gallery.",
+            "Bind the sample data to your tables."
+          ]
+        },
+        "why": {
+          "fr": "Une page bien construite dès le départ, que tu adaptes au lieu de tout poser à la main.",
+          "en": "A well-built page from the start, which you adapt instead of placing everything by hand."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Texte ajusté au conteneur",
+        "en": "Text fitted to its container"
+      },
+      "text": {
+        "fr": "Un chiffre clé remplit sa case et suit son redimensionnement.",
+        "en": "A key figure fills its cell and follows its resizing."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Saisie des expressions corrigée",
+        "en": "Expression typing fixed"
+      },
+      "text": {
+        "fr": "Plus d’espace doublé ni de }} en double dans les expressions.",
+        "en": "No more doubled space or doubled }} in expressions."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Cases centrées sur téléphone",
+        "en": "Centred cells on phones"
+      },
+      "text": {
+        "fr": "Un avatar ou une icône centrés ne prennent plus la moitié de l’écran d’un téléphone.",
+        "en": "A centred avatar or icon no longer takes half of a phone screen."
+      }
+    }
+  ]
+}

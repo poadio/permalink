@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-28",
+  "title": {
+    "fr": "poad.io ouvre : projets hébergés",
+    "en": "poad.io opens: hosted projects"
+  },
+  "intro": {
+    "fr": "Ton projet poad, en ligne, sans rien installer.",
+    "en": "Your poad project, online, with nothing to install."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Projets hébergés",
+        "en": "Hosted projects"
+      },
+      "text": {
+        "fr": "Crée un projet sur poad.io : il a son adresse, sa base, son stockage et sa console, et sa création se suit pas à pas.",
+        "en": "Create a project on poad.io: it gets its address, database, storage and console, and its creation is followed step by step."
+      },
+      "scope": "cloud",
+      "slug": "projets-heberges",
+      "page": {
+        "what": {
+          "fr": "Sur poad.io, un projet est le même engine qu’en local, hébergé pour toi. Les comptes ouvrent sur liste d’attente. Tout se règle dans la console du projet ; poad.io montre tes projets et suit les opérations longues.",
+          "en": "On poad.io, a project is the same engine as locally, hosted for you. Accounts open from a waiting list. Everything is set in the project console; poad.io shows your projects and follows long operations."
+        },
+        "how": {
+          "fr": [
+            "Crée un compte sur poad.io et attends son activation.",
+            "Dans Vos projets, clique Nouveau projet.",
+            "Suis la création, puis ouvre la console.",
+            "Depuis ton dossier local, déploie ton code avec le CLI."
+          ],
+          "en": [
+            "Create an account on poad.io and wait for activation.",
+            "In Your projects, click New project.",
+            "Follow the creation, then open the console.",
+            "From your local folder, deploy your code with the CLI."
+          ]
+        },
+        "doc": "demarrer",
+        "why": {
+          "fr": "Développer en local et publier en ligne avec exactement le même engine : pas de surprise entre les deux.",
+          "en": "Develop locally and publish online with exactly the same engine: no surprise between the two."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Mise à jour et retour arrière",
+        "en": "Update and roll back"
+      },
+      "text": {
+        "fr": "Tu choisis le moment de la mise à jour de l’engine, et tu peux revenir à la version précédente pendant une fenêtre donnée.",
+        "en": "You choose when the engine updates, and you can return to the previous version during a set window."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "database"
+      ],
+      "title": {
+        "fr": "Accès direct à la base",
+        "en": "Direct database access"
+      },
+      "text": {
+        "fr": "Une adresse Postgres dédiée, en mode session ou transaction, et la commande psql prête à coller.",
+        "en": "A dedicated Postgres address, in session or transaction mode, and the ready-to-paste psql command."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Environnements",
+        "en": "Environments"
+      },
+      "text": {
+        "fr": "Un engine par branche : un environnement reçoit la structure et le code de la production, et ses données si tu le demandes.",
+        "en": "One engine per branch: an environment receives production’s structure and code, and its data if you ask."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "logs"
+      ],
+      "title": {
+        "fr": "Journaux des projets hébergés",
+        "en": "Hosted project logs"
+      },
+      "text": {
+        "fr": "Chaque projet hébergé écrit dans son puits de journaux, comme en local.",
+        "en": "Every hosted project writes to its log sink, just like locally."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Console aux couleurs de ton compte",
+        "en": "Console matching your account"
+      },
+      "text": {
+        "fr": "La console d’un projet hébergé reprend le thème et la langue de poad.io et passe d’un projet à l’autre.",
+        "en": "A hosted project’s console follows poad.io’s theme and language and switches between projects."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

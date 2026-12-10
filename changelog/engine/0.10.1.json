@@ -1,0 +1,143 @@
+{
+  "version": "0.10.1",
+  "since": "0.6.3",
+  "date": "2026-11-17",
+  "milestone": true,
+  "title": {
+    "fr": "Les fondations : authentification, API de données, temps réel",
+    "en": "The foundations: authentication, data API, realtime"
+  },
+  "intro": {
+    "fr": "Les premières versions de l’engine : tout ce qu’il faut pour le backend d’une application, lancé en local d’une seule commande.",
+    "en": "The first engine releases: everything an application backend needs, started locally with a single command."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Authentification complète",
+        "en": "Complete authentication"
+      },
+      "text": {
+        "fr": "Inscription, connexion, lien magique, fournisseurs OAuth et comptes anonymes, avec une API compatible avec celle de Supabase Auth : tes bibliothèques habituelles marchent.",
+        "en": "Sign-up, sign-in, magic link, OAuth providers and anonymous accounts, with an API compatible with Supabase Auth: your usual libraries just work."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Connexions protégées d’office",
+        "en": "Sign-ins protected by default"
+      },
+      "text": {
+        "fr": "CAPTCHA (hCaptcha ou Turnstile), mots de passe d’au moins 8 caractères et jamais parmi les mots de passe divulgués, verrouillage d’un compte attaqué, sessions listées et révocables.",
+        "en": "CAPTCHA (hCaptcha or Turnstile), passwords of at least 8 characters that are never among leaked ones, lockout of an attacked account, sessions you can list and revoke."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "E-mails dans la langue de chacun",
+        "en": "E-mails in each user’s language"
+      },
+      "text": {
+        "fr": "Les e-mails d’authentification existent en français et en anglais, envoyés dans la langue de l’utilisateur.",
+        "en": "Authentication e-mails exist in French and English and are sent in the user’s language."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "api",
+        "database"
+      ],
+      "title": {
+        "fr": "Tes tables en API, sous RLS",
+        "en": "Your tables as an API, under RLS"
+      },
+      "text": {
+        "fr": "Tables, relations, agrégats et fonctions de Postgres servis en HTTP, chaque requête filtrée par tes politiques RLS.",
+        "en": "Postgres tables, relations, aggregates and functions served over HTTP, every request filtered by your RLS policies."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "realtime"
+      ],
+      "title": {
+        "fr": "Temps réel",
+        "en": "Realtime"
+      },
+      "text": {
+        "fr": "Abonne-toi aux changements d’une table : chaque insertion, modification ou suppression arrive aussitôt dans ton application.",
+        "en": "Subscribe to a table’s changes: every insert, update or delete reaches your application right away."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Un seul puits pour tous les journaux",
+        "en": "One sink for every log"
+      },
+      "text": {
+        "fr": "Chaque service écrit au même format dans un puits unique, chaque ligne avec l’identifiant de sa requête : une commande pour tout lire.",
+        "en": "Every service writes the same format into a single sink, each line with its request id: one command to read everything."
+      },
+      "slug": "puits-de-journaux",
+      "page": {
+        "what": {
+          "fr": "Tout ce qui tourne pour ton projet (base, authentification, stockage, fonctions, flows…) écrit ses journaux au même endroit et au même format JSON. Chaque ligne porte l’identifiant de la requête qui l’a produite : tu suis un appel d’un service à l’autre sans chercher.",
+          "en": "Everything running for your project (database, authentication, storage, functions, flows…) writes its logs to the same place in the same JSON format. Each line carries the id of the request that produced it: you follow a call from one service to the next without searching."
+        },
+        "how": {
+          "fr": [
+            "Lance ton projet avec poad start.",
+            "Dans un autre terminal, tape poad logs pour tout suivre, ou poad logs auth pour un seul service.",
+            "Dans la console, l’écran Journaux filtre par service, niveau, requête, fonction ou flow."
+          ],
+          "en": [
+            "Start your project with poad start.",
+            "In another terminal, run poad logs to follow everything, or poad logs auth for one service.",
+            "In the console, the Logs screen filters by service, level, request, function or flow."
+          ]
+        },
+        "example": {
+          "fr": "poad logs --level error --since 10m",
+          "en": "poad logs --level error --since 10m"
+        },
+        "doc": "journaux",
+        "why": {
+          "fr": "Un seul endroit à regarder quand quelque chose ne va pas. Rien ne reste dans un fichier oublié ou dans les journaux d’un conteneur.",
+          "en": "A single place to look when something goes wrong. Nothing stays in a forgotten file or in a container’s output."
+        }
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Chaque service avec ses propres droits",
+        "en": "Each service with its own rights"
+      },
+      "text": {
+        "fr": "Les services de l’engine n’utilisent plus de superutilisateur : chacun a son rôle, et les secrets du projet sont rangés dans un coffre chiffré.",
+        "en": "Engine services no longer use a superuser: each has its own role, and project secrets live in an encrypted vault."
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "month": "2026-11",
+  "title": {
+    "fr": "Le mois de novembre en bref",
+    "en": "November at a glance"
+  },
+  "text": {
+    "fr": "Le mois de naissance de poad : un backend complet en local, sa console, son serveur MCP, puis l’ouverture de poad.io.",
+    "en": "The month poad was born: a complete local backend, its console, its MCP server, then poad.io opening."
+  },
+  "highlights": [
+    {
+      "fr": "Authentification, API de données, temps réel, stockage, fonctions, flows",
+      "en": "Authentication, data API, realtime, storage, functions, flows"
+    },
+    {
+      "fr": "Console intégrée, migrations depuis la console, puits de journaux unique",
+      "en": "Built-in console, migrations from the console, single log sink"
+    },
+    {
+      "fr": "Serveur MCP intégré et socle IA",
+      "en": "Built-in MCP server and AI foundation"
+    },
+    {
+      "fr": "Premières applications dessinées",
+      "en": "First designed applications"
+    },
+    {
+      "fr": "Projets hébergés sur poad.io, environnements par branche",
+      "en": "Hosted projects on poad.io, per-branch environments"
+    }
+  ]
+}

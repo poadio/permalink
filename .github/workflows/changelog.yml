@@ -1,0 +1,18 @@
+name: Nouveautés
+on:
+  push:
+    paths: ['changelog/**', 'poad.json', '.github/scripts/check-changelog.mjs', '.github/workflows/changelog.yml']
+  pull_request:
+    paths: ['changelog/**', 'poad.json', '.github/scripts/check-changelog.mjs', '.github/workflows/changelog.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Format, fr/en, plages de versions, slugs, rien d'interne, poad.json couvert
+      - run: node .github/scripts/check-changelog.mjs

@@ -1,0 +1,151 @@
+{
+  "version": "0.92.29",
+  "since": "0.92.18",
+  "date": "2026-12-09",
+  "milestone": true,
+  "title": {
+    "fr": "Écran de connexion, hooks et hors ligne",
+    "en": "Sign-in screen, hooks and offline"
+  },
+  "intro": {
+    "fr": "Des applications prêtes à recevoir de vrais utilisateurs.",
+    "en": "Applications ready for real users."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer",
+        "auth"
+      ],
+      "title": {
+        "fr": "Écran de connexion des applications",
+        "en": "Application sign-in screen"
+      },
+      "text": {
+        "fr": "Automatique d’après tes réglages d’authentification, et personnalisable : fonds, mises en page, illustrations.",
+        "en": "Automatic from your authentication settings, and customizable: backgrounds, layouts, illustrations."
+      },
+      "slug": "ecran-de-connexion",
+      "page": {
+        "what": {
+          "fr": "Une application protégée affiche un écran de connexion qui reprend les méthodes activées (mot de passe, lien magique, fournisseurs). Tu peux changer le fond, la mise en page et l’illustration, sans code.",
+          "en": "A protected application shows a sign-in screen that follows the enabled methods (password, magic link, providers). You can change the background, layout and illustration, without code."
+        },
+        "how": {
+          "fr": [
+            "Active les méthodes voulues dans Authentification.",
+            "Dans le designer, ouvre l’écran de connexion de l’application.",
+            "Choisis un fond, une mise en page, une illustration, puis publie."
+          ],
+          "en": [
+            "Enable the methods you want in Authentication.",
+            "In the designer, open the application’s sign-in screen.",
+            "Pick a background, layout and illustration, then publish."
+          ]
+        },
+        "why": {
+          "fr": "La connexion est le premier écran que voient tes utilisateurs : il doit être juste et à ton image dès le départ.",
+          "en": "Sign-in is the first screen your users see: it should be right and look like you from day one."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "functions",
+        "auth",
+        "api"
+      ],
+      "title": {
+        "fr": "Hooks et middleware",
+        "en": "Hooks and middleware"
+      },
+      "text": {
+        "fr": "Comme chez Supabase : un contrôle avant chaque requête de données, un middleware pour les fonctions, des hooks d’authentification.",
+        "en": "Like Supabase: a check before each data request, a middleware for functions, authentication hooks."
+      },
+      "slug": "hooks-et-middleware",
+      "page": {
+        "what": {
+          "fr": "Trois points d’accroche : une fonction SQL appelée avant chaque requête de l’API de données, un middleware commun à tes fonctions, et des hooks appelés par l’authentification (à l’inscription, à la création d’un jeton…).",
+          "en": "Three hook points: a SQL function called before every data API request, a middleware shared by your functions, and hooks called by authentication (on sign-up, when a token is issued…)."
+        },
+        "how": {
+          "fr": [
+            "Écris la fonction ou le middleware dans ton projet.",
+            "Déclare-le dans les réglages correspondants.",
+            "Vérifie son effet dans les journaux."
+          ],
+          "en": [
+            "Write the function or middleware in your project.",
+            "Declare it in the matching settings.",
+            "Check its effect in the logs."
+          ]
+        },
+        "doc": "fonctions",
+        "why": {
+          "fr": "Tes règles métier transverses (quota, audit, enrichissement d’un jeton) s’écrivent une fois, au bon endroit.",
+          "en": "Your cross-cutting business rules (quota, audit, token enrichment) are written once, in the right place."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Hors ligne, premier lot",
+        "en": "Offline, first batch"
+      },
+      "text": {
+        "fr": "Une table synchronisée garde un journal de ses changements, pour travailler sans réseau puis rattraper.",
+        "en": "A synced table keeps a log of its changes, to work offline and catch up later."
+      },
+      "maturity": "preview"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Routage des applications",
+        "en": "Application routing"
+      },
+      "text": {
+        "fr": "Pages à paramètres (:id), paramètres d’adresse gardés, préfixe commun.",
+        "en": "Pages with parameters (:id), address parameters kept, common prefix."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "« Fronts » devient « Applications »",
+        "en": "“Fronts” become “Applications”"
+      },
+      "text": {
+        "fr": "Le mot change partout dans la console.",
+        "en": "The word changes everywhere in the console."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Quitter la lecture du brouillon",
+        "en": "Leaving draft reading"
+      },
+      "text": {
+        "fr": "Le mode Lecture se quitte proprement.",
+        "en": "Read mode can be left cleanly."
+      }
+    }
+  ]
+}

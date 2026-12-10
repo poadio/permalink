@@ -1,0 +1,129 @@
+{
+  "version": "0.44.3",
+  "since": "0.32.0",
+  "date": "2026-11-28",
+  "milestone": true,
+  "title": {
+    "fr": "Prêt pour l’hébergement sur poad.io",
+    "en": "Ready for hosting on poad.io"
+  },
+  "intro": {
+    "fr": "L’engine devient plus léger et la console sait vivre sur poad.io.",
+    "en": "The engine gets lighter and the console learns to live on poad.io."
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Engine plus léger",
+        "en": "Lighter engine"
+      },
+      "text": {
+        "fr": "Au repos, l’engine passe d’environ 700 à 300 Mio de mémoire.",
+        "en": "At rest, the engine goes from about 700 to 300 MiB of memory."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Lot d’écritures en une transaction",
+        "en": "Batch writes in one transaction"
+      },
+      "text": {
+        "fr": "Plusieurs écritures envoyées ensemble réussissent ou échouent ensemble.",
+        "en": "Several writes sent together succeed or fail together."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Écran Paramètres",
+        "en": "Settings screen"
+      },
+      "text": {
+        "fr": "Réglages du projet et clé service_role rassemblés, mot de passe de la base copiable sans jamais s’afficher.",
+        "en": "Project settings and service_role key in one place, database password copyable without ever being shown."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Accès direct à Postgres",
+        "en": "Direct Postgres access"
+      },
+      "text": {
+        "fr": "Connecte psql ou ton outil favori, par un pooler ; la commande prête à coller est dans la console.",
+        "en": "Connect psql or your favourite tool through a pooler; the ready-to-paste command is in the console."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "ai"
+      ],
+      "title": {
+        "fr": "Assistant IA dans la console",
+        "en": "AI assistant in the console"
+      },
+      "text": {
+        "fr": "Un assistant qui connaît ton projet, avec historique par compte et réponse écrite au fil de l’eau.",
+        "en": "An assistant that knows your project, with per-account history and answers streamed as they are written."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "realtime"
+      ],
+      "title": {
+        "fr": "Temps réel mieux suivi et plus sûr",
+        "en": "Realtime better tracked and safer"
+      },
+      "text": {
+        "fr": "Abonnements, livraisons et refus apparaissent dans les journaux ; chaque suppression est contrôlée sous le RLS de l’abonné.",
+        "en": "Subscriptions, deliveries and refusals show in the logs; every delete is checked under the subscriber’s RLS."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Nouvelle passerelle",
+        "en": "New gateway"
+      },
+      "text": {
+        "fr": "La passerelle de l’engine est réécrite, plus simple et plus stricte.",
+        "en": "The engine gateway is rewritten, simpler and stricter."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Mise à jour depuis la console",
+        "en": "Update from the console"
+      },
+      "text": {
+        "fr": "Sur poad.io, la mise à jour de l’engine part de la console et se suit pas à pas.",
+        "en": "On poad.io, the engine update starts from the console and is followed step by step."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

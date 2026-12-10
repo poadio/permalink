@@ -1,0 +1,162 @@
+{
+  "version": "0.90.11",
+  "since": "0.90.0",
+  "date": "2026-12-07",
+  "milestone": true,
+  "title": {
+    "fr": "Voir ce que voit l’utilisateur",
+    "en": "See what the user sees"
+  },
+  "intro": {
+    "fr": "Comprendre pourquoi un écran est vide, et laisser l’assistant travailler plus vite.",
+    "en": "Understand why a screen is empty, and let the assistant work faster."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "« Voir comme » et inspecteur d’état",
+        "en": "“View as” and state inspector"
+      },
+      "text": {
+        "fr": "Regarde une page comme un utilisateur donné, inspecte l’état de ses stores, et comprends un « 0 ligne » grâce au diagnostic.",
+        "en": "Look at a page as a given user, inspect its stores’ state, and understand a “0 rows” with the diagnosis."
+      },
+      "slug": "voir-comme",
+      "page": {
+        "what": {
+          "fr": "L’inspecteur d’état montre chaque store de la page : requête, lignes, erreurs. « Voir comme » rejoue la page avec l’identité d’un utilisateur, donc sous son RLS. Le diagnostic « 0 ligne » dit pourquoi une liste est vide (filtre, droits, table vide). Les journaux de l’application arrivent dans le puits.",
+          "en": "The state inspector shows each store on the page: query, rows, errors. “View as” replays the page with a user’s identity, so under their RLS. The “0 rows” diagnosis says why a list is empty (filter, rights, empty table). The application’s logs land in the sink."
+        },
+        "how": {
+          "fr": [
+            "Ouvre une page dans le designer.",
+            "Choisis « Voir comme » et un utilisateur.",
+            "Ouvre l’inspecteur d’état pour lire ce que chaque store a reçu."
+          ],
+          "en": [
+            "Open a page in the designer.",
+            "Choose “View as” and a user.",
+            "Open the state inspector to read what each store received."
+          ]
+        },
+        "why": {
+          "fr": "La plupart des « ça ne marche pas » sont des droits. Les voir tout de suite évite de longues recherches.",
+          "en": "Most “it doesn’t work” are about rights. Seeing them right away saves long searches."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Appels au serveur",
+        "en": "Server calls"
+      },
+      "text": {
+        "fr": "Une application appelle fonctions SQL, fonctions poad, flows et stockage, et lit les variables publiques.",
+        "en": "An application calls SQL functions, poad functions, flows and storage, and reads public variables."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "MCP prêt pour le Code Mode",
+        "en": "MCP ready for Code Mode"
+      },
+      "text": {
+        "fr": "Ton assistant enchaîne plusieurs appels dans un seul script : moins d’allers-retours, moins de jetons.",
+        "en": "Your assistant chains several calls in one script: fewer round trips, fewer tokens."
+      },
+      "slug": "mcp-code-mode",
+      "page": {
+        "what": {
+          "fr": "Le serveur MCP décrit ses résultats (schémas de sortie), regroupe ses outils par familles, rend des réponses compactes et des erreurs structurées, et accepte run_code : un script qui appelle plusieurs outils d’un coup.",
+          "en": "The MCP server describes its results (output schemas), groups its tools into families, returns compact answers and structured errors, and accepts run_code: a script that calls several tools at once."
+        },
+        "how": {
+          "fr": [
+            "Branche ton assistant au MCP du projet.",
+            "Demande une tâche en plusieurs étapes (ex. « vérifie chaque table sans RLS »).",
+            "L’assistant l’exécute en un seul run_code."
+          ],
+          "en": [
+            "Connect your assistant to the project’s MCP.",
+            "Ask for a multi-step task (e.g. “check every table without RLS”).",
+            "The assistant runs it in a single run_code."
+          ]
+        },
+        "doc": "code-mode",
+        "why": {
+          "fr": "Moins d’allers-retours, c’est plus rapide et moins cher pour toi.",
+          "en": "Fewer round trips means faster and cheaper for you."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Images libres",
+        "en": "Free images"
+      },
+      "text": {
+        "fr": "Cherche une illustration libre de droits directement depuis le designer.",
+        "en": "Search for a royalty-free illustration right from the designer."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Carte cliquable et champ géométrie",
+        "en": "Clickable map and geometry field"
+      },
+      "text": {
+        "fr": "Une carte réagit aux clics, et un champ saisit une géométrie liée à un store.",
+        "en": "A map reacts to clicks, and a field edits a geometry bound to a store."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "La documentation sur docs.poad.io",
+        "en": "Documentation on docs.poad.io"
+      },
+      "text": {
+        "fr": "Le guide de la console est remplacé par docs.poad.io, une version par engine.",
+        "en": "The console guide is replaced by docs.poad.io, one version per engine."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Corrections du designer",
+        "en": "Designer fixes"
+      },
+      "text": {
+        "fr": "Plus de double évènement sur un clic de carte, plus de vieux code gardé en cache.",
+        "en": "No more double event on a map click, no more stale code kept in cache."
+      }
+    }
+  ]
+}

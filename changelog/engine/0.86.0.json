@@ -1,0 +1,81 @@
+{
+  "version": "0.86.0",
+  "since": "0.81.0",
+  "date": "2026-12-06",
+  "title": {
+    "fr": "Connexions : un type par service",
+    "en": "Connections: one type per service"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Un type de connexion par service",
+        "en": "One connection type per service"
+      },
+      "text": {
+        "fr": "Chaque service a un seul type de connexion, avec le choix Jeton ou OAuth, et un sélecteur des connexions existantes partout.",
+        "en": "Each service has a single connection type, with a Token or OAuth choice, and a picker of existing connections everywhere."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Google et Microsoft 365",
+        "en": "Google and Microsoft 365"
+      },
+      "text": {
+        "fr": "Coche les produits voulus ; des actions sur les fichiers sont prêtes à l’emploi.",
+        "en": "Tick the products you want; file actions are ready to use."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Le MCP couvre toute l’API",
+        "en": "MCP covers the whole API"
+      },
+      "text": {
+        "fr": "Un outil dédié par capacité du projet.",
+        "en": "A dedicated tool for each project capability."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Jetons OAuth supprimés avec le compte",
+        "en": "OAuth tokens deleted with the account"
+      },
+      "text": {
+        "fr": "Les jetons OAuth d’un utilisateur partent avec son compte.",
+        "en": "A user’s OAuth tokens go away with their account."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Mise à jour sans fausse alerte",
+        "en": "Updates without false alarms"
+      },
+      "text": {
+        "fr": "Une mise à jour d’engine ne fait plus croire à un changement de structure hors migration.",
+        "en": "An engine update no longer looks like a structure change outside migrations."
+      }
+    }
+  ]
+}

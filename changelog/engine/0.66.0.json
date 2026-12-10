@@ -1,0 +1,103 @@
+{
+  "version": "0.66.0",
+  "since": "0.64.0",
+  "date": "2026-12-02",
+  "milestone": true,
+  "title": {
+    "fr": "Sources synchronisées ; l’API ne contourne jamais le RLS",
+    "en": "Synced sources; the API never bypasses RLS"
+  },
+  "intro": {
+    "fr": "Tes données externes arrivent dans ta base, et l’API devient incapable de contourner tes politiques.",
+    "en": "Your external data lands in your database, and the API becomes unable to bypass your policies."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Sources synchronisées",
+        "en": "Synced sources"
+      },
+      "text": {
+        "fr": "Déclare une source externe (API, fichier, base) : ses données sont copiées dans une table et tenues à jour.",
+        "en": "Declare an external source (API, file, database): its data is copied into a table and kept up to date."
+      },
+      "slug": "sources-synchronisees",
+      "page": {
+        "what": {
+          "fr": "Une source se décrit dans poad/sources ou se crée depuis la console (menu Data). poad la lit selon une connexion, remplit une table de ta base et la rafraîchit. Chaque passage est écrit dans les journaux.",
+          "en": "A source is described in poad/sources or created from the console (Data menu). poad reads it through a connection, fills a table in your database and refreshes it. Every pass is written to the logs."
+        },
+        "how": {
+          "fr": [
+            "Dans la console, ouvre Data › Sources et crée une source.",
+            "Choisis la connexion et ce que tu veux lire.",
+            "Lance un premier passage, puis règle la fréquence."
+          ],
+          "en": [
+            "In the console, open Data › Sources and create a source.",
+            "Pick the connection and what you want to read.",
+            "Run a first pass, then set the frequency."
+          ]
+        },
+        "doc": "connecteurs",
+        "why": {
+          "fr": "Tes écrans et tes requêtes travaillent sur des tables locales, rapides et sous RLS, au lieu d’appeler des services lents à chaque affichage.",
+          "en": "Your screens and queries work on local tables, fast and under RLS, instead of calling slow services on every display."
+        }
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "L’API ne sert plus ce qui contourne le RLS",
+        "en": "The API no longer serves what bypasses RLS"
+      },
+      "text": {
+        "fr": "Fonctions SECURITY DEFINER, vues sans security_invoker et vues matérialisées ne sont plus servies à anon ni à authenticated ; service_role les reçoit toujours.",
+        "en": "SECURITY DEFINER functions, views without security_invoker and materialized views are no longer served to anon or authenticated; service_role still gets them."
+      },
+      "breaking": true,
+      "action": {
+        "fr": "Avant la mise à jour, lis la liste « Ce que l’API ne servira plus » de la fenêtre de mise à jour, et passe ces objets en SECURITY INVOKER (ou appelle-les côté serveur).",
+        "en": "Before updating, read the “What the API will no longer serve” list in the update window, and switch those objects to SECURITY INVOKER (or call them server-side)."
+      },
+      "slug": "api-sans-contournement-du-rls",
+      "page": {
+        "what": {
+          "fr": "Une fonction SECURITY DEFINER s’exécute avec les droits de son propriétaire : appelée par l’API, elle peut lire ce que le RLS interdit à l’utilisateur. Désormais l’API refuse ces objets à anon et à authenticated (réponse 403 not_exposed). Ils marchent toujours en SQL, dans tes politiques et tes déclencheurs, et pour service_role.",
+          "en": "A SECURITY DEFINER function runs with its owner’s rights: called through the API, it can read what RLS forbids the user. The API now refuses these objects to anon and authenticated (403 not_exposed). They still work in SQL, in your policies and triggers, and for service_role."
+        },
+        "how": {
+          "fr": [
+            "Ouvre la fenêtre de mise à jour du projet : elle liste ce que l’API ne servira plus.",
+            "Pour une fonction, ajoute SECURITY INVOKER (ou retire SECURITY DEFINER).",
+            "Pour une vue, ajoute WITH (security_invoker = true).",
+            "Déploie la migration, puis mets à jour."
+          ],
+          "en": [
+            "Open the project’s update window: it lists what the API will no longer serve.",
+            "For a function, add SECURITY INVOKER (or remove SECURITY DEFINER).",
+            "For a view, add WITH (security_invoker = true).",
+            "Deploy the migration, then update."
+          ]
+        },
+        "example": {
+          "fr": "alter view public.commandes_du_jour set (security_invoker = true);",
+          "en": "alter view public.todays_orders set (security_invoker = true);"
+        },
+        "doc": "base-de-donnees",
+        "why": {
+          "fr": "Le RLS ne protège que s’il ne peut pas être contourné. Une seule règle, sans exception : ce que voit un utilisateur, c’est ce que ses politiques lui donnent.",
+          "en": "RLS only protects if it cannot be bypassed. One rule, no exception: what a user sees is what their policies give them."
+        }
+      }
+    }
+  ]
+}

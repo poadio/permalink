@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "title": {
+    "fr": "Infrastructure à la demande",
+    "en": "Infrastructure on demand"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Taille de l’engine et disque",
+        "en": "Engine size and disk"
+      },
+      "text": {
+        "fr": "Choisis la taille de l’engine et agrandis le disque de la base sans arrêt.",
+        "en": "Pick the engine size and grow the database disk without downtime."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "new",
+      "areas": [
+        "hosting",
+        "designer"
+      ],
+      "title": {
+        "fr": "Images libres fournies",
+        "en": "Free images provided"
+      },
+      "text": {
+        "fr": "Les projets hébergés cherchent des images libres sans clé à fournir.",
+        "en": "Hosted projects search free images without providing a key."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

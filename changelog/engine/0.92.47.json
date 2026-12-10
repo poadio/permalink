@@ -1,0 +1,67 @@
+{
+  "version": "0.92.47",
+  "since": "0.92.43",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Un designer plus confortable",
+    "en": "A more comfortable designer"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Propriétés par-dessus le canevas",
+        "en": "Properties over the canvas"
+      },
+      "text": {
+        "fr": "Le panneau des propriétés flotte sur le canevas et s’épingle.",
+        "en": "The properties panel floats over the canvas and can be pinned."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Palette repliable, insertion rapide",
+        "en": "Collapsible palette, quick insert"
+      },
+      "text": {
+        "fr": "Replie la palette, insère un composant au clavier ; Texte et Titre gagnent des options.",
+        "en": "Collapse the palette, insert a component from the keyboard; Text and Heading get more options."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Stores proposés dans le code",
+        "en": "Stores suggested in code"
+      },
+      "text": {
+        "fr": "Le code des évènements propose les stores de la page et de l’application.",
+        "en": "Event code suggests the page’s and the application’s stores."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Expressions vides gardées",
+        "en": "Empty expressions kept"
+      },
+      "text": {
+        "fr": "Un texte {{ … }} sans valeur garde son expression sur le canevas.",
+        "en": "A {{ … }} text without a value keeps its expression on the canvas."
+      }
+    }
+  ]
+}

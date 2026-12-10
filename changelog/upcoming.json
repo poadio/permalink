@@ -1,0 +1,22 @@
+{
+  "title": {
+    "fr": "Champs du formulaire",
+    "en": "Form fields"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Les champs d’un formulaire se règlent dans le formulaire",
+        "en": "A form’s fields are set in the form"
+      },
+      "text": {
+        "fr": "Libellé, ordre, composant de saisie et champs cachés, sans passer par le store.",
+        "en": "Label, order, input component and hidden fields, without going through the store."
+      }
+    }
+  ]
+}

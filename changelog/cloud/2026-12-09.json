@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-09",
+  "title": {
+    "fr": "Nouvelles adresses et plateforme durcie",
+    "en": "New addresses and a hardened platform"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Applications sur poad.app, backends sur poad.dev",
+        "en": "Applications on poad.app, backends on poad.dev"
+      },
+      "text": {
+        "fr": "Tes applications sont servies sur poad.app et l’API de tes projets sur poad.dev. Les anciennes adresses d’applications redirigent ; les anciennes adresses d’API ne répondent plus.",
+        "en": "Your applications are served on poad.app and your projects’ API on poad.dev. Old application addresses redirect; old API addresses no longer answer."
+      },
+      "breaking": true,
+      "scope": "cloud",
+      "action": {
+        "fr": "Remplace l’ancienne adresse de l’API par la nouvelle (ou mieux, par un chemin relatif) dans tes applications et tes intégrations.",
+        "en": "Replace the old API address with the new one (or better, a relative path) in your applications and integrations."
+      },
+      "slug": "adresses-poad-app-poad-dev",
+      "page": {
+        "what": {
+          "fr": "Deux domaines séparent ce que voient tes utilisateurs (applications, sur poad.app) et ce qu’appellent tes programmes (API, sur poad.dev). Les adresses d’applications de l’ancien domaine redirigent ; celles de l’API ne sont plus servies.",
+          "en": "Two domains separate what your users see (applications, on poad.app) from what your programs call (API, on poad.dev). Application addresses on the old domain redirect; API ones are no longer served."
+        },
+        "how": {
+          "fr": [
+            "Ouvre la console : l’Accueil donne les nouvelles adresses.",
+            "Cherche l’ancienne adresse dans ton code et tes migrations (la console signale celles écrites en dur).",
+            "Remplace-la par un chemin relatif (ex. /storage/v1/…) ou par la nouvelle adresse, puis déploie."
+          ],
+          "en": [
+            "Open the console: Home gives the new addresses.",
+            "Search for the old address in your code and migrations (the console flags hard-coded ones).",
+            "Replace it with a relative path (e.g. /storage/v1/…) or the new address, then deploy."
+          ]
+        },
+        "why": {
+          "fr": "Séparer applications et API rend chaque domaine plus simple à protéger, et prépare les domaines personnalisés.",
+          "en": "Separating applications and API makes each domain simpler to protect, and paves the way for custom domains."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Pages d’état refaites",
+        "en": "Status pages redone"
+      },
+      "text": {
+        "fr": "Un projet en pause, en création ou en mise à jour affiche une page claire qui se met à jour seule.",
+        "en": "A paused, creating or updating project shows a clear page that refreshes by itself."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "security",
+      "areas": [
+        "hosting",
+        "auth"
+      ],
+      "title": {
+        "fr": "E-mails propres à chaque projet",
+        "en": "E-mails specific to each project"
+      },
+      "text": {
+        "fr": "Chaque projet envoie ses e-mails d’authentification avec son propre identifiant.",
+        "en": "Each project sends its authentication e-mails with its own credentials."
+      },
+      "scope": "cloud"
+    },
+    {
+      "type": "security",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Plateforme durcie",
+        "en": "Hardened platform"
+      },
+      "text": {
+        "fr": "Un audit de l’infrastructure de poad.io a été suivi de correctifs sur l’isolation des projets, les sauvegardes et les journaux.",
+        "en": "An audit of poad.io’s infrastructure was followed by fixes to project isolation, backups and logs."
+      },
+      "scope": "cloud"
+    }
+  ]
+}

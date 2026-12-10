@@ -1,0 +1,126 @@
+{
+  "version": "0.13.0",
+  "since": "0.11.0",
+  "date": "2026-11-18",
+  "milestone": true,
+  "title": {
+    "fr": "La console du projet",
+    "en": "The project console"
+  },
+  "intro": {
+    "fr": "Une console web pour tout voir et tout régler, servie par l’engine lui-même.",
+    "en": "A web console to see and set everything, served by the engine itself."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Console intégrée",
+        "en": "Built-in console"
+      },
+      "text": {
+        "fr": "Éditeur SQL avec durée d’exécution, résultats larges qui défilent dans leur panneau, version affichée et prévenue quand l’onglet est périmé.",
+        "en": "SQL editor with run time, wide results that scroll inside their panel, version shown and a warning when the tab is out of date."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Ce que tu fais à la main devient une migration",
+        "en": "What you do by hand becomes a migration"
+      },
+      "text": {
+        "fr": "Une table créée ou modifiée dans la console est notée ; l’écran Migrations te la propose à enregistrer, comme une zone de préparation git.",
+        "en": "A table created or changed in the console is recorded; the Migrations screen offers it for saving, like a git staging area."
+      },
+      "slug": "migrations-depuis-la-console",
+      "page": {
+        "what": {
+          "fr": "L’engine tient un journal des changements de structure faits hors des migrations : tables, colonnes, politiques RLS, extensions, schémas, rôles. L’écran Migrations les présente « à enregistrer », regroupés par objet, avec une frise de l’historique.",
+          "en": "The engine keeps a journal of structure changes made outside migrations: tables, columns, RLS policies, extensions, schemas, roles. The Migrations screen shows them “to save”, grouped by object, with a history timeline."
+        },
+        "how": {
+          "fr": [
+            "Crée ou modifie une table dans la console.",
+            "Ouvre Migrations : ton changement est dans « À enregistrer ».",
+            "Donne un nom et enregistre : le fichier SQL arrive dans poad/migrations, prêt à commiter."
+          ],
+          "en": [
+            "Create or change a table in the console.",
+            "Open Migrations: your change is under “To save”.",
+            "Give it a name and save: the SQL file lands in poad/migrations, ready to commit."
+          ]
+        },
+        "doc": "base-de-donnees",
+        "why": {
+          "fr": "Cliquer est plus rapide qu’écrire du SQL, mais seule une migration se versionne et se rejoue ailleurs. Tu as les deux sans y penser.",
+          "en": "Clicking is faster than writing SQL, but only a migration can be versioned and replayed elsewhere. You get both without thinking about it."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Tables façon tableur, sur du vrai Postgres",
+        "en": "Spreadsheet-like tables on real Postgres"
+      },
+      "text": {
+        "fr": "Champs typés, liens entre tables, formules, colonnes renommées ou supprimées depuis leur menu, largeur gardée.",
+        "en": "Typed fields, links between tables, formulas, columns renamed or deleted from their menu, width kept."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Positions sur une carte",
+        "en": "Positions on a map"
+      },
+      "text": {
+        "fr": "Avec PostGIS, un champ Position (point, ligne, zone) se saisit sur une carte ou en GeoJSON.",
+        "en": "With PostGIS, a Position field (point, line, area) is edited on a map or as GeoJSON."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Champs Heure et Couleur",
+        "en": "Time and Colour fields"
+      },
+      "text": {
+        "fr": "Deux types de plus, avec calendrier en mode heure et sélecteur de couleur ; dates affichées dans ton fuseau.",
+        "en": "Two more types, with a time-mode calendar and a colour picker; dates shown in your time zone."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "database",
+        "api",
+        "realtime"
+      ],
+      "title": {
+        "fr": "RLS, API et Temps réel en un clic",
+        "en": "RLS, API and Realtime in one click"
+      },
+      "text": {
+        "fr": "Trois interrupteurs par table : RLS, exposition dans l’API, diffusion en temps réel. Une table sans droits n’est jamais servie.",
+        "en": "Three switches per table: RLS, exposure in the API, realtime broadcast. A table without rights is never served."
+      }
+    }
+  ]
+}

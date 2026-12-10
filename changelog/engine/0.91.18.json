@@ -1,0 +1,102 @@
+{
+  "version": "0.91.18",
+  "since": "0.91.0",
+  "date": "2026-12-08",
+  "milestone": true,
+  "title": {
+    "fr": "Thème, layouts et menus des applications",
+    "en": "Theme, layouts and menus for applications"
+  },
+  "intro": {
+    "fr": "Donne une vraie allure à tes applications.",
+    "en": "Give your applications a real look."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Thème et layout",
+        "en": "Theme and layout"
+      },
+      "text": {
+        "fr": "Layout console, menu horizontal, onglets en bas ou sans habillage ; choisi pour l’application ou page par page.",
+        "en": "Console layout, horizontal menu, bottom tabs or no chrome; chosen for the app or page by page."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Éditeur de menu",
+        "en": "Menu editor"
+      },
+      "text": {
+        "fr": "Organise les entrées et les groupes en glissant ; chaque entrée montre la page qu’elle ouvre.",
+        "en": "Arrange entries and groups by dragging; each entry shows the page it opens."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer",
+        "storage"
+      ],
+      "title": {
+        "fr": "Vidéo et audio",
+        "en": "Video and audio"
+      },
+      "text": {
+        "fr": "Lecteurs vidéo et audio liés à un store, et médias de types mêlés dans une même galerie.",
+        "en": "Video and audio players bound to a store, and mixed media in one gallery."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "storage",
+        "designer"
+      ],
+      "title": {
+        "fr": "Fichiers privés dans les applications",
+        "en": "Private files in applications"
+      },
+      "text": {
+        "fr": "Les fichiers d’un bucket privé s’affichent avec une adresse signée, sous le RLS ; une vidéo reprend après renouvellement.",
+        "en": "Private bucket files display with a signed address, under RLS; a video resumes after renewal."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Images libres sans clé",
+        "en": "Free images without a key"
+      },
+      "text": {
+        "fr": "poad fournit l’accès aux images libres ; tu peux aussi mettre ta propre clé.",
+        "en": "poad provides access to free images; you can also use your own key."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Corrections d’affichage",
+        "en": "Display fixes"
+      },
+      "text": {
+        "fr": "Glisser dans un groupe du menu sous Safari, contrôles de carte lisibles en thème sombre, état des boutons bascule annoncé dès l’ouverture.",
+        "en": "Dragging into a menu group on Safari, map controls readable in dark theme, toggle state announced on open."
+      }
+    }
+  ]
+}

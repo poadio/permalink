@@ -1,0 +1,41 @@
+{
+  "version": "0.92.49",
+  "since": "0.92.48",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Accès à la base durcis",
+    "en": "Database access hardened"
+  },
+  "entries": [
+    {
+      "type": "security",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Un mot de passe par service",
+        "en": "One password per service"
+      },
+      "text": {
+        "fr": "Chaque service se connecte à ta base avec son propre mot de passe ; aucune connexion sans mot de passe.",
+        "en": "Each service connects to your database with its own password; no connection without one."
+      }
+    },
+    {
+      "type": "security",
+      "areas": [
+        "api",
+        "flows",
+        "storage"
+      ],
+      "title": {
+        "fr": "Première vague de correctifs d’audit",
+        "en": "First wave of audit fixes"
+      },
+      "text": {
+        "fr": "Appels de fonctions, lecture de fichiers, webhooks et décompression rendus plus stricts.",
+        "en": "Function calls, file reading, webhooks and decompression made stricter."
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": "0.31.1",
+  "since": "0.29.0",
+  "date": "2026-11-25",
+  "milestone": true,
+  "title": {
+    "fr": "Serveur MCP intégré et socle IA",
+    "en": "Built-in MCP server and AI foundation"
+  },
+  "intro": {
+    "fr": "Ton assistant de code parle directement à ton projet.",
+    "en": "Your coding assistant talks straight to your project."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Serveur MCP intégré",
+        "en": "Built-in MCP server"
+      },
+      "text": {
+        "fr": "Chaque projet a son serveur MCP : ton assistant lit le schéma, interroge les tables et agit, avec un jeton dédié qui respecte le RLS.",
+        "en": "Every project has its MCP server: your assistant reads the schema, queries tables and acts, with a dedicated token that respects RLS."
+      },
+      "slug": "serveur-mcp",
+      "page": {
+        "what": {
+          "fr": "Le serveur MCP du projet répond sur /mcp/v1. Il s’utilise avec un jeton créé dans la console : le jeton agit sous un rôle (donc sous RLS), avec des droits choisis ; le SQL libre n’est permis que si tu le demandes explicitement. Chaque appel est écrit dans les journaux.",
+          "en": "The project’s MCP server answers on /mcp/v1. It is used with a token created in the console: the token acts as a role (so under RLS), with chosen rights; free SQL is allowed only if you ask for it explicitly. Every call is written to the logs."
+        },
+        "how": {
+          "fr": [
+            "Dans la console, ouvre MCP et crée un jeton.",
+            "Copie la commande proposée pour ton assistant (Claude Code, Codex…).",
+            "Demande-lui : « liste mes tables » pour vérifier."
+          ],
+          "en": [
+            "In the console, open MCP and create a token.",
+            "Copy the command offered for your assistant (Claude Code, Codex…).",
+            "Ask it: “list my tables” to check."
+          ]
+        },
+        "doc": "assistants",
+        "why": {
+          "fr": "Un assistant qui voit ton vrai projet se trompe beaucoup moins qu’un assistant qui devine.",
+          "en": "An assistant that sees your real project makes far fewer mistakes than one that guesses."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Droits d’un jeton modifiables",
+        "en": "Editable token rights"
+      },
+      "text": {
+        "fr": "Nom, droits et échéance d’un jeton se changent sans le recréer ; chaque changement est gardé dans un historique.",
+        "en": "A token’s name, rights and expiry change without recreating it; every change is kept in a history."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "ai"
+      ],
+      "title": {
+        "fr": "Socle IA",
+        "en": "AI foundation"
+      },
+      "text": {
+        "fr": "Branche Anthropic, OpenAI, Mistral ou Gemini et choisis le modèle par défaut de chaque fournisseur.",
+        "en": "Connect Anthropic, OpenAI, Mistral or Gemini and choose each provider’s default model."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Groupe Services",
+        "en": "Services group"
+      },
+      "text": {
+        "fr": "La console locale montre les services annexes du projet, comme le serveur de mails de test.",
+        "en": "The local console shows the project’s side services, such as the test mail server."
+      },
+      "scope": "local"
+    }
+  ]
+}

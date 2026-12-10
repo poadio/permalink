@@ -1,0 +1,98 @@
+{
+  "version": "0.17.1",
+  "since": "0.14.0",
+  "date": "2026-11-21",
+  "title": {
+    "fr": "Stockage, fonctions et variables",
+    "en": "Storage, functions and variables"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "storage",
+        "auth",
+        "console"
+      ],
+      "title": {
+        "fr": "Écrans Stockage et Authentification",
+        "en": "Storage and Authentication screens"
+      },
+      "text": {
+        "fr": "Buckets et fichiers, réglages de l’authentification, fournisseurs et modèles d’e-mails, tout depuis la console.",
+        "en": "Buckets and files, authentication settings, providers and e-mail templates, all from the console."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Credentials",
+        "en": "Credentials"
+      },
+      "text": {
+        "fr": "Les identifiants des services tiers sont rangés à part, jamais dans ton code.",
+        "en": "Third-party service credentials are stored apart, never in your code."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "functions"
+      ],
+      "title": {
+        "fr": "Fonctions JavaScript et TypeScript",
+        "en": "JavaScript and TypeScript functions"
+      },
+      "text": {
+        "fr": "Écris une fonction, elle est servie aussitôt sur /functions/v1, avec l’autocomplétion de l’éditeur.",
+        "en": "Write a function and it is served right away on /functions/v1, with editor autocompletion."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "api"
+      ],
+      "title": {
+        "fr": "Une documentation d’API vivante",
+        "en": "Living API documentation"
+      },
+      "text": {
+        "fr": "Tables et fonctions dans une seule page Swagger, connexion depuis la page, et chaque essai traduit en appel TypeScript.",
+        "en": "Tables and functions in one Swagger page, sign-in from the page, and every try-out translated into a TypeScript call."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "functions",
+        "console"
+      ],
+      "title": {
+        "fr": "Variables du projet",
+        "en": "Project variables"
+      },
+      "text": {
+        "fr": "Variables PUBLIC_* pour le front, valeurs par application, environnement des fonctions, mises à jour en direct.",
+        "en": "PUBLIC_* variables for the front end, per-application values, function environment, live updates."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "Types TypeScript toujours à jour",
+        "en": "TypeScript types always up to date"
+      },
+      "text": {
+        "fr": "Les types de ta base et de tes variables sont réécrits dans poad/types à chaque changement.",
+        "en": "Your database and variable types are rewritten in poad/types on every change."
+      }
+    }
+  ]
+}
