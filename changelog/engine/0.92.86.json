@@ -1,0 +1,25 @@
+{
+  "version": "0.92.86",
+  "since": "0.92.86",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Une console plus neutre",
+    "en": "A more neutral console"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Mise en page de la console renommée",
+        "en": "Console layout renamed"
+      },
+      "text": {
+        "fr": "La mise en page de la console porte désormais un nom poad ; rien ne change à l’écran. Le réglage du menu latéral (épinglé, largeur) revient une fois à sa valeur par défaut.",
+        "en": "The console layout now carries a poad name; nothing changes on screen. The side menu setting (pinned, width) goes back to its default once."
+      }
+    }
+  ]
+}
