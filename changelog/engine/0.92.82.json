@@ -1,0 +1,81 @@
+{
+  "version": "0.92.82",
+  "since": "0.92.79",
+  "date": "2026-12-10",
+  "title": {
+    "fr": "Commander vos composants dans le code, événements des stores, tests de flows",
+    "en": "Drive your components from code, store events, flow tests"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "ui.<composant> dans le code des événements",
+        "en": "ui.<component> in event code"
+      },
+      "text": {
+        "fr": "Dans un événement, ui.video1.play() ou ui.carte1.zoomTo() commande directement un composant par son nom, comme dans Delphi. L’action « Commander un composant » fait la même chose sans code.",
+        "en": "In an event, ui.video1.play() or ui.map1.zoomTo() drives a component by its name, like in Delphi. The “Command a component” action does the same without code."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Événements des stores",
+        "en": "Store events"
+      },
+      "text": {
+        "fr": "Avant et après chaque lecture, ajout, modification ou suppression : beforeLoad peut filtrer ou annuler la lecture, beforeInsert préremplit la nouvelle fiche, validate et beforeSave retiennent un enregistrement invalide.",
+        "en": "Before and after each load, insert, update or delete: beforeLoad can filter or cancel the load, beforeInsert prefills the new record, validate and beforeSave hold back an invalid record."
+      }
+    },
+    {
+      "type": "new",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Tests de flows à blanc",
+        "en": "Dry-run flow tests"
+      },
+      "text": {
+        "fr": "Un flow se teste sans rien écrire pour de vrai : chaque étape montre ce qu’elle aurait produit.",
+        "en": "A flow can be tested without writing anything for real: each step shows what it would have produced."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "functions"
+      ],
+      "title": {
+        "fr": "Tests de fonctions sans trace",
+        "en": "Function tests leave no trace"
+      },
+      "text": {
+        "fr": "Ce qu’un test de fonction écrit en base est annulé à la fin du test.",
+        "en": "What a function test writes to the database is rolled back when the test ends."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Instances en deux tirets",
+        "en": "Two-dash instances"
+      },
+      "text": {
+        "fr": "Une application à instances s’ouvre sur <instance>--<application>.poad.app ; l’ancienne forme à trois tirets redirige.",
+        "en": "An application with instances opens at <instance>--<application>.poad.app; the old three-dash form redirects."
+      }
+    }
+  ]
+}
