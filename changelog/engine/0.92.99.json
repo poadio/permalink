@@ -1,0 +1,59 @@
+{
+  "version": "0.92.99",
+  "since": "0.92.99",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Des tests qui couvrent tous tes flows, et des lenteurs enfin expliquées",
+    "en": "Tests that cover all your flows, and slowdowns finally explained"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": ["flows", "mcp"],
+      "title": {
+        "fr": "Tester un flow en simulant qui le lance et la ligne qui le déclenche",
+        "en": "Test a flow by simulating who starts it and the row that triggers it"
+      },
+      "text": {
+        "fr": "Dans tes tests, runFlow accepte as (l’utilisateur qui lance le flow, avec son rôle et ses claims) et record / old_record (la ligne qui déclenche un flow sur événement de table). Sans rien préciser, poad fournit un contexte de la bonne forme : une étape simulée n’échoue plus faute de contexte. Tous tes flows deviennent testables, depuis poad test, la console ou l’assistant.",
+        "en": "In your tests, runFlow accepts as (the user who starts the flow, with role and claims) and record / old_record (the row that triggers a table-event flow). Without any of them, poad provides a context of the right shape: a simulated step no longer fails for lack of context. All your flows become testable, from poad test, the console or the assistant."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["database", "api", "mcp"],
+      "title": {
+        "fr": "Requête trop lente à cause du RLS : la cause et le remède",
+        "en": "Query too slow because of RLS: the cause and the fix"
+      },
+      "text": {
+        "fr": "Quand une requête est coupée par le délai, la réponse nomme la règle RLS en cause et te dit quoi faire : envelopper la fonction dans (select …), la déclarer STABLE ou ajouter un index. En écrivant une règle qui appelle une fonction ligne par ligne, tu es prévenu tout de suite, sans être bloqué. Et tes tests signalent les cas lents (au-delà d’1 s par défaut, réglable avec [tests] slow_ms).",
+        "en": "When a query is cut by the timeout, the answer names the RLS policy at fault and tells you what to do: wrap the function in (select …), declare it STABLE or add an index. When you write a policy that calls a function row by row, you are warned right away, never blocked. And your tests flag slow cases (over 1 s by default, set with [tests] slow_ms)."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": ["storage", "functions"],
+      "title": {
+        "fr": "Tests : le Stockage remis en état, chaque cas repart à neuf",
+        "en": "Tests: Storage put back, each case starts fresh"
+      },
+      "text": {
+        "fr": "Ce qu’un test écrit dans ton Stockage est défait à la fin, comme le reste de la base ; ce qui ne peut pas l’être est signalé clairement dans le résultat. Les fichiers d’étape d’un cas ne restent plus attachés au cas suivant.",
+        "en": "What a test writes to your Storage is undone at the end, like the rest of the database; what cannot be is clearly reported in the result. The step files of one case no longer stick to the next case."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["auth", "console", "mcp"],
+      "title": {
+        "fr": "Tu sais si un e-mail part vraiment",
+        "en": "You know whether an e-mail really goes out"
+      },
+      "text": {
+        "fr": "Invitation, lien magique, mot de passe oublié : la console, l’API, l’assistant et tes journaux disent si l’e-mail est réellement envoyé ou seulement gardé dans la boîte de test (Mailpit en local), et pourquoi.",
+        "en": "Invitation, magic link, forgotten password: the console, the API, the assistant and your logs say whether the e-mail is really sent or only kept in the test inbox (Mailpit locally), and why."
+      }
+    }
+  ]
+}
