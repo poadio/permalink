@@ -1,0 +1,82 @@
+{
+  "version": "0.93.26",
+  "since": "0.93.24",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Ce que tu enregistres dans la console arrive dans git",
+    "en": "What you save in the console lands in git"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Un commit par geste",
+        "en": "One commit per change"
+      },
+      "text": {
+        "fr": "Sur un projet hébergé, une page, un flow, une migration ou un réglage enregistrés dans la console, par l'assistant ou par un agent MCP deviennent un commit dans le dépôt du projet, à ton nom, avec un message lisible. La console affiche « Enregistré » et le commit.",
+        "en": "On a hosted project, a page, a flow, a migration or a setting saved in the console, by the assistant or by an MCP agent becomes a commit in the project repository, in your name, with a readable message. The console shows « Saved » and the commit."
+      },
+      "slug": "commit-par-geste",
+      "page": {
+        "what": {
+          "fr": "Les gestes rapprochés sur un même objet forment un seul commit, jamais un commit par frappe. Ces commits décrivent ce qui tourne déjà : rien n'est redéployé, l'écran Git marque l'environnement « déployé (console) ». Si un développeur a poussé entre-temps une modification du même fichier, ton geste n'écrase rien : il est gardé à part sur une branche console/… et la console te le dit.",
+          "en": "Close changes on the same object make one commit, never one per keystroke. These commits describe what already runs: nothing is redeployed, the Git screen marks the environment « deployed (console) ». If a developer pushed a change to the same file meanwhile, your change overwrites nothing: it is kept aside on a console/… branch and the console tells you."
+        },
+        "how": {
+          "fr": [
+            "Modifie une page ou un flow dans la console de ton projet hébergé : « Enregistré · <commit> » s'affiche.",
+            "Livraison › Git › Historique : le commit porte ton nom et la marque console (ou MCP).",
+            "git pull poad sur ton poste pour récupérer ces commits."
+          ],
+          "en": [
+            "Change a page or a flow in the console of your hosted project: « Saved · <commit> » shows up.",
+            "Delivery › Git › History: the commit carries your name and the console (or MCP) mark.",
+            "git pull poad on your machine to get these commits."
+          ]
+        },
+        "doc": "depot-git",
+        "why": {
+          "fr": "Tout ce qui change ton projet est versionné, que tu passes par git, par la console ou par un assistant.",
+          "en": "Everything that changes your project is versioned, whether you go through git, the console or an assistant."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "En local, ton git reste le tien",
+        "en": "Locally, your git stays yours"
+      },
+      "text": {
+        "fr": "Avec poad start, la console écrit toujours les fichiers de poad/ sans rien commiter à ta place : tu commites quand tu veux.",
+        "en": "With poad start, the console still writes the files of poad/ without committing anything for you: you commit when you want."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Historique git lisible sur téléphone et en arabe",
+        "en": "Git history readable on a phone and in Arabic"
+      },
+      "text": {
+        "fr": "Dans Livraison › Git › Historique, la recherche du graphe est bien centrée, la colonne Date n'est plus coupée sur un téléphone et, en arabe, le menu et la page restent dans l'écran.",
+        "en": "In Delivery › Git › History, the graph search is centred, the Date column is no longer cut on a phone and, in Arabic, the menu and the page stay on screen."
+      }
+    }
+  ]
+}
