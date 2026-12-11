@@ -1,0 +1,64 @@
+{
+  "version": "0.93.0",
+  "since": "0.93.0",
+  "date": "2026-12-11",
+  "milestone": true,
+  "title": {
+    "fr": "poad Team, première étape : ton projet a son dépôt git",
+    "en": "poad Team, first step: your project has its own git repository"
+  },
+  "intro": {
+    "fr": "La 0.93 est la version Team. Elle commence par le socle : le code de ton projet vit dans son propre dépôt git, sauvegardé avec lui, et tu travailles avec git comme partout ailleurs.",
+    "en": "0.93 is the Team release. It starts with the foundation: your project code lives in its own git repository, backed up with it, and you work with git like anywhere else."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Un dépôt git par projet",
+        "en": "One git repository per project"
+      },
+      "text": {
+        "fr": "Ton projet a son dépôt à son adresse suivie de /git : git clone, branches, fetch et push, avec le vrai serveur de git. Le dépôt est rangé avec le projet et part dans ses sauvegardes. Dans la console, Livraison › Git montre l’adresse, les branches et les derniers commits. Un push range le code ; le déploiement par push arrive juste après (poad deploy reste la commande de déploiement).",
+        "en": "Your project has its repository at its address followed by /git: git clone, branches, fetch and push, with the real git server. The repository is stored with the project and goes into its backups. In the console, Delivery › Git shows the address, the branches and the last commits. A push stores the code; deploying on push comes right after (poad deploy is still the deploy command)."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Jetons de déploiement pour ta CI",
+        "en": "Deploy tokens for your CI"
+      },
+      "text": {
+        "fr": "Crée un jeton pour une CI ou un outil : lecture seule ou avec push, limité à certaines branches si tu veux. Il n’est montré qu’une fois et se révoque d’un clic. Chaque push, refus ou jeton créé est dans tes journaux (poad logs git), avec la branche, le commit et qui l’a fait, jamais le jeton.",
+        "en": "Create a token for a CI or a tool: read only or with push, limited to some branches if you want. It is shown once and revoked in one click. Every push, refusal or token created is in your logs (poad logs git), with the branch, the commit and who did it, never the token."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Ton projet existant entre dans git en un clic",
+        "en": "Your existing project enters git in one click"
+      },
+      "text": {
+        "fr": "Un projet déjà déployé part avec un dépôt vide : pousse ton dossier poad/, ou crée le premier commit avec le contenu en service, sans secrets ni données. Les fichiers de plus de 50 Mo sont refusés au push : leur place est au Stockage.",
+        "en": "A project already deployed starts with an empty repository: push your poad/ folder, or create the first commit from the content in service, without secrets or data. Files over 50 MB are refused at push: they belong in Storage."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["database", "mcp"],
+      "title": {
+        "fr": "Journal des migrations de chaque environnement",
+        "en": "Migration journal of each environment"
+      },
+      "text": {
+        "fr": "Chaque environnement garde l’empreinte de chaque migration appliquée. Tu sais si un fichier déjà appliqué a été modifié, ou si une migration plus ancienne est arrivée en retard par une fusion. L’assistant le lit aussi, comme le dépôt (git_repository, git_history).",
+        "en": "Each environment keeps the fingerprint of each applied migration. You know whether a file already applied was modified, or whether an older migration arrived late through a merge. The assistant reads it too, like the repository (git_repository, git_history)."
+      }
+    }
+  ]
+}
