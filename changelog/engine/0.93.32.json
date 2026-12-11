@@ -1,0 +1,36 @@
+{
+  "version": "0.93.32",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Les écritures bloquées par une règle d’accès se voient dans les journaux",
+    "en": "Writes blocked by an access rule show up in the logs"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["data", "logs"],
+      "title": {
+        "fr": "« Écriture bloquée : RLS » dans les Journaux",
+        "en": "“Write blocked: RLS” in the Logs"
+      },
+      "text": {
+        "fr": "Quand une modification ou une suppression ne change aucune ligne parce qu’une règle d’accès (RLS) protège les lignes visées, les Journaux le disent : combien de lignes correspondaient et pourquoi (aucune règle pour cette action, lignes invisibles, ou condition non remplie). Une modification sans aucune ligne correspondante ne signale rien. L’application, elle, garde la même réponse.",
+        "en": "When an update or a delete changes no row because an access rule (RLS) protects the targeted rows, the Logs say so: how many rows matched and why (no rule for this action, invisible rows, or condition not met). An update that matches no row reports nothing. The application keeps the same answer."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["ai", "mcp"],
+      "title": {
+        "fr": "L’assistant et le MCP le savent aussi",
+        "en": "The assistant and the MCP know it too"
+      },
+      "text": {
+        "fr": "Les outils de modification et de suppression du MCP renvoient un avertissement dans ce cas, la lecture des journaux filtre par événement et par table, et l’assistant de la console sait expliquer une modification « qui ne fait rien ».",
+        "en": "The MCP update and delete tools return a warning in this case, reading the logs filters by event and by table, and the console assistant can explain an update that “does nothing”."
+      }
+    }
+  ]
+}
