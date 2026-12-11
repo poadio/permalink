@@ -1,0 +1,45 @@
+{
+  "version": "0.93.19",
+  "since": "0.93.18",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "« Avant la mise en production » juge ce que tu pousses",
+    "en": "“Before going to production” judges what you push"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "functions",
+        "auth"
+      ],
+      "title": {
+        "fr": "Les contrôles portent sur ton commit, pas sur l'ancien",
+        "en": "Checks apply to your commit, not the old one"
+      },
+      "text": {
+        "fr": "« Avant la mise en production » lit désormais les fonctions, flows, connexions et réglages d'auth du commit que tu pousses : un problème est vu dès le push qui l'apporte, et le push qui le corrige passe sans attendre.",
+        "en": "“Before going to production” now reads the functions, flows, connections and auth settings of the commit you push: a problem is caught by the push that brings it, and the push that fixes it goes through right away."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console",
+        "cli"
+      ],
+      "title": {
+        "fr": "Des refus plus clairs, dans ta langue",
+        "en": "Clearer refusals, in your language"
+      },
+      "text": {
+        "fr": "Un refus de déploiement tient en quelques mots (« Migration modifiée », « Bloque · E-mails sans expéditeur »), une ligne par point dans le terminal ; le détail et la commande à lancer sont dans la bulle d'aide de l'écran Git. Les conseils suivent la langue du projet, et un refus juste après un déploiement en cours nomme le commit qui démarre.",
+        "en": "A refused deployment now fits in a few words (« Migration changed », « Blocks · E-mails without a sender »), one line per item in the terminal; details and the command to run are in the tooltip of the Git screen. The advice follows the project language, and a refusal right after a deployment in progress names the commit that is starting."
+      }
+    }
+  ]
+}
