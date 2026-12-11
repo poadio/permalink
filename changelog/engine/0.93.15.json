@@ -1,0 +1,79 @@
+{
+  "version": "0.93.15",
+  "since": "0.93.14",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Redéployer d'un clic, et un terminal qui parle ta langue",
+    "en": "Redeploy in one click, and a terminal that speaks your language"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "cli",
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Redéployer le commit en service",
+        "en": "Redeploy the commit in service"
+      },
+      "text": {
+        "fr": "Pousser à nouveau le même commit ne déploie rien. Désormais, « Redéployer » sur le dernier commit (Livraison › Git), poad deploy --again ou l'outil MCP git_redeploy le déploient de nouveau, tout ou rien, migrations comprises.",
+        "en": "Pushing the same commit again deploys nothing. Now « Redeploy » on the latest commit (Delivery › Git), poad deploy --again or the MCP tool git_redeploy deploy it again, all or nothing, migrations included."
+      },
+      "action": {
+        "fr": "Pour poad deploy --again : mets à jour le CLI (npm i -g poad, 2.81.36 ou plus).",
+        "en": "For poad deploy --again: update the CLI (npm i -g poad, 2.81.36 or later)."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "cli"
+      ],
+      "title": {
+        "fr": "Les lignes du push dans ta langue, avec ce qui bloque",
+        "en": "Push lines in your language, with what blocks"
+      },
+      "text": {
+        "fr": "Les lignes « remote: poad: » sont en anglais par défaut, en français avec lang = \"fr\" en tête de poad/config.toml. Quand « Avant la mise en production » refuse un déploiement, chaque point est listé (Bloque / À voir) avec ce qu'il faut faire, dans le terminal comme dans l'écran Git.",
+        "en": "The « remote: poad: » lines are in English by default, in French with lang = \"fr\" at the top of poad/config.toml. When « Before going to production » refuses a deployment, each item is listed (Blocks / To check) with what to do, in the terminal and in the Git screen."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "poad link relie tout en un geste",
+        "en": "poad link links everything in one go"
+      },
+      "text": {
+        "fr": "poad cloud create et poad link posent le dépôt git « poad » de ton projet ; un dossier qui n'est pas une copie du projet est refusé avec la commande pour en obtenir une, et la recherche de secrets couvre tous les commits que tu pousses, pas seulement le dernier.",
+        "en": "poad cloud create and poad link set your project's « poad » git remote; a folder that is not a copy of the project is refused with the command to get one, and the secret check covers every commit you push, not only the last one."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Étiquette « Aucune ligne visible : RLS » entière dans l'aperçu",
+        "en": "« No visible row: RLS » label shown whole in the preview"
+      },
+      "text": {
+        "fr": "Sur un composant collé en haut de la page, l'étiquette de l'aperçu n'est plus coupée par sa case.",
+        "en": "On a component stuck to the top of the page, the preview label is no longer cut by its box."
+      }
+    }
+  ]
+}
