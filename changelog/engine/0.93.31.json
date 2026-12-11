@@ -1,0 +1,23 @@
+{
+  "version": "0.93.31",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Une fiche neuve n’est plus « modifiée » champ par champ",
+    "en": "A new record is no longer “changed” field by field"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": {
+        "fr": "Plus de badge « Modifié » sur une fiche neuve",
+        "en": "No more “Changed” badge on a new record"
+      },
+      "text": {
+        "fr": "Une fiche qu’on vient d’ouvrir avec « Nouvelle fiche » n’affiche plus « Modifié » sous chacun de ses champs ; seul un champ changé d’une fiche existante le montre.",
+        "en": "A record you just opened with “New record” no longer shows “Changed” under each of its fields; only a changed field of an existing record does."
+      }
+    }
+  ]
+}
