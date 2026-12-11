@@ -1,0 +1,52 @@
+{
+  "version": "0.92.95",
+  "since": "0.92.95",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "TimescaleDB libre, vues incrémentales et partitionnement",
+    "en": "Open-source TimescaleDB, incremental views and partitioning"
+  },
+  "entries": [
+    {
+      "type": "deprecated",
+      "breaking": true,
+      "areas": ["database"],
+      "title": {
+        "fr": "TimescaleDB passe en édition Apache-2.0",
+        "en": "TimescaleDB moves to the Apache-2.0 edition"
+      },
+      "text": {
+        "fr": "Ta base garde les hypertables de TimescaleDB, mais plus la compression, les agrégats continus, les politiques (rétention, compression) ni TimescaleDB Toolkit, qui relèvent d’une licence non libre.",
+        "en": "Your database keeps TimescaleDB hypertables, but no longer compression, continuous aggregates, policies (retention, compression) or TimescaleDB Toolkit, which fall under a non-open-source license."
+      },
+      "action": {
+        "fr": "Si tu utilises la compression, les agrégats continus ou une politique, décompresse et retire-les avant la mise à jour ; remplace un agrégat continu par une vue pg_ivm et une rétention par pg_partman ou une tâche pg_cron qui appelle drop_chunks. L’extension Toolkit est retirée toute seule à la mise à jour si rien n’en dépend, sinon un avertissement le dit dans les journaux.",
+        "en": "If you use compression, continuous aggregates or a policy, decompress and remove them before updating; replace a continuous aggregate with a pg_ivm view and retention with pg_partman or a pg_cron job calling drop_chunks. The Toolkit extension is removed automatically on update when nothing depends on it, otherwise a warning says so in the logs."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["database"],
+      "title": {
+        "fr": "Vues à mise à jour incrémentale (pg_ivm)",
+        "en": "Incrementally maintained views (pg_ivm)"
+      },
+      "text": {
+        "fr": "Active l’extension pg_ivm pour créer des vues matérialisées qui se tiennent à jour toutes seules à chaque écriture, sans rafraîchissement complet.",
+        "en": "Enable the pg_ivm extension to create materialized views that keep themselves up to date on every write, without a full refresh."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["database"],
+      "title": {
+        "fr": "Partitionnement et rétention (pg_partman)",
+        "en": "Partitioning and retention (pg_partman)"
+      },
+      "text": {
+        "fr": "Active l’extension pg_partman pour découper une grosse table par jour ou par mois, créer les partitions à l’avance et supprimer les plus anciennes, avec une tâche pg_cron.",
+        "en": "Enable the pg_partman extension to split a large table by day or month, create partitions ahead of time and drop the oldest ones, with a pg_cron job."
+      }
+    }
+  ]
+}
