@@ -1,0 +1,24 @@
+{
+  "version": "0.93.36",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Relier un projet hébergé à GitHub (préparation)",
+    "en": "Link a hosted project to GitHub (groundwork)"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "cloud",
+      "areas": ["hosting", "console", "mcp"],
+      "title": {
+        "fr": "Le code d’un projet peut vivre sur GitHub",
+        "en": "A project’s code can live on GitHub"
+      },
+      "text": {
+        "fr": "L’engine sait maintenant suivre un dépôt GitHub : GitHub fait foi, un push sur une branche reliée déploie (approbation et planification gardées), un changement fait dans la console devient un commit sur GitHub à ton nom, et le dépôt de poad.io garde l’historique en lecture seule. Relier pousse tout l’historique, détacher le rapatrie. La carte « Code du projet » (Réglages › Git) proposera « Relier GitHub » dès que la liaison sera ouverte sur poad.io : d’ici là, rien ne change pour toi.",
+        "en": "The engine can now follow a GitHub repository: GitHub is the source of truth, a push to a linked branch deploys (approval and scheduling kept), a change made in the console becomes a commit on GitHub in your name, and the poad.io repository keeps the history read-only. Linking pushes the whole history, detaching brings it back. The “Project code” card (Settings › Git) will offer “Link GitHub” as soon as linking opens on poad.io: until then, nothing changes for you."
+      }
+    }
+  ]
+}
