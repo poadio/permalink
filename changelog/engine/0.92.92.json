@@ -1,0 +1,23 @@
+{
+  "version": "0.92.92",
+  "since": "0.92.92",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Aucune ligne de journal perdue à l’arrêt",
+    "en": "No log line lost on stop"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "areas": ["logs"],
+      "title": {
+        "fr": "Journaux complets même après un arrêt rapide",
+        "en": "Complete logs even after a quick stop"
+      },
+      "text": {
+        "fr": "Plus aucune ligne de journal perdue quand tu arrêtes le projet juste après son démarrage.",
+        "en": "No log line is lost anymore when you stop the project right after it starts."
+      }
+    }
+  ]
+}
