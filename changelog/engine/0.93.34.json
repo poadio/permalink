@@ -1,0 +1,23 @@
+{
+  "version": "0.93.34",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Des journaux sans les données de tes utilisateurs",
+    "en": "Logs without your users' data"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["logs", "database"],
+      "title": {
+        "fr": "Jamais une valeur dans les journaux",
+        "en": "Never a value in the logs"
+      },
+      "text": {
+        "fr": "Les journaux disent ce qui s’est passé (table, colonnes, opération, nombres), jamais avec quelles valeurs : en développement, une requête montre son texte et le type de chaque paramètre ($1 = <text>, $2 = <uuid>) ; une erreur de la base garde son explication, la valeur en cause devient son type (« Key (email)=(<valeurs>) already exists »). Un e-mail ou un texte saisi par un utilisateur ne finit plus dans poad logs.",
+        "en": "Logs say what happened (table, columns, operation, counts), never with which values: in development, a query shows its text and the type of each parameter ($1 = <text>, $2 = <uuid>); a database error keeps its explanation, the value at stake becomes its type (\"Key (email)=(<valeurs>) already exists\"). An e-mail or a text typed by a user no longer ends up in poad logs."
+      }
+    }
+  ]
+}
