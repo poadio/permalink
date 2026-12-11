@@ -1,0 +1,23 @@
+{
+  "version": "0.92.94",
+  "since": "0.92.94",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Cadre de la console reconstruit",
+    "en": "Console frame rebuilt"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": ["console"],
+      "title": {
+        "fr": "Menu, barre du haut et tête des écrans réécrits",
+        "en": "Menu, top bar and screen headers rewritten"
+      },
+      "text": {
+        "fr": "Le menu de gauche, la barre du haut et le titre des écrans de ta console ont été réécrits de zéro. Rien ne change pour toi : même apparence, et ton menu garde sa largeur et son verrou.",
+        "en": "The left menu, the top bar and the screen titles of your console have been rewritten from scratch. Nothing changes for you: same look, and your menu keeps its width and its lock."
+      }
+    }
+  ]
+}
