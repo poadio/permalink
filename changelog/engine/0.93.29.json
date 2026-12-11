@@ -1,0 +1,36 @@
+{
+  "version": "0.93.29",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Journaux : un clic sur le graphique montre les lignes de ce moment-là",
+    "en": "Logs: one click on the chart shows the lines of that moment"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["logs", "console"],
+      "title": {
+        "fr": "Clic sur une barre : ses lignes en exergue",
+        "en": "Click a bar: its lines stand out"
+      },
+      "text": {
+        "fr": "Dans Journaux, un clic sur une barre du graphique marque ce moment : ses lignes ressortent dans la liste, qui défile jusqu’à elles, et une pastille dit combien il y en a. Plus anciennes que la page lue, elles sont lues et montrées seules, et « Tout » te ramène là où tu étais. Glisser zoome toujours ; Échap efface. Le graphique se pilote aussi au clavier (flèches, Entrée).",
+        "en": "In Logs, a click on a bar of the chart marks that moment: its lines stand out in the list, which scrolls to them, and a chip tells how many there are. Older than the loaded page, they are read and shown on their own, and “All” brings you back where you were. Dragging still zooms; Escape clears. The chart also works with the keyboard (arrows, Enter)."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["mcp", "ai", "logs"],
+      "title": {
+        "fr": "L’assistant et les agents MCP lisent la même tranche",
+        "en": "The assistant and MCP agents read the same time slot"
+      },
+      "text": {
+        "fr": "L’assistant voit la tranche que tu as marquée et ses avertissements ou erreurs ; la lecture des journaux par le MCP accepte un début et une fin précis.",
+        "en": "The assistant sees the time slot you marked and its warnings or errors; reading the logs through MCP accepts an exact start and end."
+      }
+    }
+  ]
+}
