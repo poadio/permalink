@@ -1,0 +1,25 @@
+{
+  "version": "0.93.5",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Journaux d'une branche du dépôt",
+    "en": "Logs of one repository branch"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Journaux d'une branche du dépôt",
+        "en": "Logs of one repository branch"
+      },
+      "text": {
+        "fr": "poad logs git branch=dev montre les push, refus et jetons d'une seule branche, en local comme sur poad.io.",
+        "en": "poad logs git branch=dev shows the pushes, refusals and tokens of one branch only, locally and on poad.io."
+      }
+    }
+  ]
+}
