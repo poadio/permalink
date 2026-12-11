@@ -1,0 +1,21 @@
+{
+  "version": "0.93.17",
+  "date": "2026-12-11",
+  "title": { "fr": "Un panneau Propriétés qui se lit d'un coup d'œil", "en": "A Properties panel you read at a glance" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": { "fr": "Libellés courts, détails en bulle d'aide", "en": "Short labels, details in tooltips" },
+      "text": {
+        "fr": "Dans le panneau Propriétés d'un composant, les longues explications laissent la place à un ou deux mots et une icône d'aide : « Visibilité » (l'ordre d'évaluation et le rappel que la base protège sont dans sa bulle), « Politiques : aucune », « Aucun store », « Page absente »… Même chose dans l'onglet Événements. En français, anglais et arabe.",
+        "en": "In a component's Properties panel, long explanations give way to one or two words and a help icon: « Visibility » (the evaluation order and the reminder that the database protects are in its tooltip), « Policies: none », « No store », « Missing page »… Same in the Events tab. In French, English and Arabic."
+      },
+      "action": {
+        "fr": "Mets à jour l'engine du projet (console › Paramètres).",
+        "en": "Update the project engine (console › Settings)."
+      }
+    }
+  ]
+}
