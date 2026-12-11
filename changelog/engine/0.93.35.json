@@ -1,0 +1,36 @@
+{
+  "version": "0.93.35",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Ton organisation dans la console",
+    "en": "Your organization in the console"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Organisation › projet › environnement",
+        "en": "Organization › project › environment"
+      },
+      "text": {
+        "fr": "Sur poad.io, le haut de la console dit à quelle organisation appartient le projet ouvert : ton nom pour ton organisation personnelle (« Compte personnel » si ton compte n'a pas de nom), puis le projet et son environnement. Un clic sur l'organisation te ramène à tous ses projets.",
+        "en": "On poad.io, the top of the console says which organization the open project belongs to: your name for your personal organization (\"Personal account\" if your account has no name), then the project and its environment. A click on the organization takes you back to all its projects."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["cli"],
+      "title": {
+        "fr": "L'organisation dans le CLI",
+        "en": "The organization in the CLI"
+      },
+      "text": {
+        "fr": "poad cloud list (même chose que poad cloud projects) montre l'organisation au-dessus de tes projets avec ses limites, poad cloud info et poad whoami la nomment aussi (CLI 2.81.41).",
+        "en": "poad cloud list (same as poad cloud projects) shows the organization above your projects with its limits; poad cloud info and poad whoami name it too (CLI 2.81.41)."
+      }
+    }
+  ]
+}
