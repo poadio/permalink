@@ -1,0 +1,40 @@
+{
+  "version": "0.93.27",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Un push en attente ne retire plus ce que tu as enregistré dans la console",
+    "en": "A waiting push no longer removes what you saved in the console"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["hosting", "console", "mcp"],
+      "title": {
+        "fr": "Un push approuvé part avec tes gestes de la console",
+        "en": "An approved push leaves with your console changes"
+      },
+      "text": {
+        "fr": "Ce que tu enregistres dans la console, par l’assistant ou par un agent MCP pendant qu’un push attend son approbation (ou sa date) part avec lui au déploiement, au lieu d’être remplacé. Si un geste et le push changent le même fichier autrement, rien n’est déployé : le déploiement reste « en attente : conflit » et on te dit quels fichiers.",
+        "en": "What you save in the console, through the assistant or through an MCP agent while a push waits for approval (or its date) now leaves with it on deploy, instead of being replaced. If a change and the push touch the same file differently, nothing is deployed: the deploy stays “pending: conflict” and you are told which files."
+      },
+      "action": {
+        "fr": "En cas de conflit : git pull, réunis les deux, puis git push (ou annule le déploiement en attente).",
+        "en": "On a conflict: git pull, bring both together, then git push (or cancel the waiting deploy)."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Deux modifications du même objet pendant qu’un push attend",
+        "en": "Two changes to the same object while a push waits"
+      },
+      "text": {
+        "fr": "Modifier deux fois la même page ou le même flow pendant qu’un push attend donne deux commits à la suite, et non plus un geste « gardé à part ».",
+        "en": "Changing the same page or flow twice while a push waits now gives two commits in a row, no longer a change “kept aside”."
+      }
+    }
+  ]
+}
