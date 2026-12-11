@@ -1,0 +1,37 @@
+{
+  "version": "0.93.8",
+  "date": "2026-12-11",
+  "title": { "fr": "Avant la mise en production : jamais de blocage sur la production seule", "en": "Before going to production: production alone is never blocked" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["hosting", "console", "mcp"],
+      "title": { "fr": "« Bloque » ou « À voir »", "en": "“Blocks” or “To check”" },
+      "text": {
+        "fr": "Si ta production est ton seul environnement, plus rien ne bloque son déploiement : les points restent affichés en « À voir », dans la console et dans le compte rendu du déploiement. Le refus ne joue que si le projet a un autre environnement où tout régler avant ; tu peux aussi le couper avec [release_checks] block = false dans poad/config.toml.",
+        "en": "If production is your only environment, nothing blocks its deployment anymore: items stay visible as “To check”, in the console and in the deployment report. The refusal only applies when the project has another environment to fix things in first; you can also turn it off with [release_checks] block = false in poad/config.toml."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["auth", "console"],
+      "title": { "fr": "« Le projet envoie des e-mails » seulement quand c'est vrai", "en": "“The project sends e-mails” only when it is true" },
+      "text": {
+        "fr": "Un projet dont l'authentification n'a jamais rien envoyé n'est plus signalé pour son expéditeur d'e-mails. Il faut un e-mail déjà parti, une confirmation d'adresse que tu as activée, ou un flow ou une fonction qui envoie.",
+        "en": "A project whose authentication never sent anything is no longer flagged for its e-mail sender. It takes an e-mail already sent, an address confirmation you turned on, or a flow or function that sends."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console"],
+      "title": { "fr": "Avant la mise en production dans ta langue", "en": "Before going to production in your language" },
+      "text": {
+        "fr": "Les messages de l'écran suivent la langue de la console : français, anglais ou arabe.",
+        "en": "The screen's messages follow the console language: French, English or Arabic."
+      }
+    }
+  ]
+}
