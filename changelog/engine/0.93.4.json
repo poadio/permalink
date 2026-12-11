@@ -1,0 +1,60 @@
+{
+  "version": "0.93.4",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "git sans mot de passe depuis le terminal",
+    "en": "git without a password from the terminal"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "cli",
+        "hosting"
+      ],
+      "title": {
+        "fr": "git push sans mot de passe vers ton projet",
+        "en": "git push to your project without a password"
+      },
+      "text": {
+        "fr": "Après poad login, git clone et git push vers le dépôt de ton projet poad.io marchent sans rien copier : le CLI fournit à git un accès court, renouvelé tout seul. poad link ajoute le remote « poad » à ton dossier, et poad cloud info montre l'adresse du dépôt.",
+        "en": "After poad login, git clone and git push to your poad.io project repository work without copying anything: the CLI gives git a short-lived access, renewed on its own. poad link adds the \"poad\" remote to your folder, and poad cloud info shows the repository address."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.29 ou plus), puis poad login et poad link.",
+        "en": "Update the CLI (2.81.29 or later), then run poad login and poad link."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "Jetons de déploiement depuis le terminal",
+        "en": "Deploy tokens from the terminal"
+      },
+      "text": {
+        "fr": "poad deploy-token crée, liste et révoque les jetons d'une CI ou d'un outil qui clone et pousse sans compte poad.io, lecture seule ou limités à certaines branches.",
+        "en": "poad deploy-token creates, lists and revokes the tokens of a CI or a tool that clones and pushes without a poad.io account, read-only or limited to some branches."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Écran Git lisible en entier",
+        "en": "Git screen readable in full"
+      },
+      "text": {
+        "fr": "Les cartes de l'écran Livraison › Git ne sont plus coupées : adresse, commandes et derniers commits s'affichent en entier.",
+        "en": "The cards of the Delivery › Git screen are no longer cut: address, commands and last commits show in full."
+      }
+    }
+  ]
+}
