@@ -1,0 +1,61 @@
+{
+  "version": "0.93.16",
+  "since": "0.93.16",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Tout l'historique git du projet, en un graphe",
+    "en": "Your project's whole git history, in one graph"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Livraison › Git › Historique : le graphe git",
+        "en": "Delivery › Git › History: the git graph"
+      },
+      "text": {
+        "fr": "Toutes les branches et étiquettes, du plus récent au plus ancien : un couloir par branche, les fusions, les branches fusionnées repliées, les commits faits dans la console, les migrations. Au-dessus, ce qui tourne dans chaque environnement ; sur chaque commit, ses déploiements (réussi, échec avec son erreur, planifié). Un clic ouvre le commit avec ses fichiers et son diff. Filtres Branches, Auteurs, Déployés et recherche.",
+        "en": "Every branch and tag, newest first: one lane per branch, merges, merged branches folded, commits made in the console, migrations. Above it, what runs in each environment; on each commit, its deployments (succeeded, failed with its error, planned). A click opens the commit with its files and diff. Branches, Authors and Deployed filters, and search."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Un push forcé ne fait plus rien disparaître",
+        "en": "A force push no longer makes anything vanish"
+      },
+      "text": {
+        "fr": "Après un rebase poussé en force, les anciens commits sont gardés 90 jours et montrés en pointillé à côté de leurs remplaçants, tant que la branche est en cours. Chaque push forcé laisse une ligne git_rewrite dans les journaux (poad logs git event=git_rewrite).",
+        "en": "After a force-pushed rebase, the old commits are kept 90 days and shown dotted next to their replacements, while the branch is still in progress. Each force push leaves a git_rewrite line in the logs (poad logs git event=git_rewrite)."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "L'historique complet pour ton assistant",
+        "en": "The whole history for your assistant"
+      },
+      "text": {
+        "fr": "git_history avec all: true rend tout l'historique (branches, étiquettes, déploiements, pushs forcés), page par page ; le nouvel outil git_commit donne les fichiers et le diff d'un commit.",
+        "en": "git_history with all: true returns the whole history (branches, tags, deployments, force pushes), page by page; the new git_commit tool gives a commit's files and diff."
+      },
+      "action": {
+        "fr": "Mets ton projet à jour (engine 0.93.16).",
+        "en": "Update your project (engine 0.93.16)."
+      }
+    }
+  ]
+}
