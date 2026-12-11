@@ -1,0 +1,41 @@
+{
+  "version": "0.92.98",
+  "since": "0.92.98",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "« À enregistrer » ne montre plus que tes vrais changements",
+    "en": "“To be saved” now shows only your real changes"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "areas": [
+        "database",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Plus de rôles internes dans « À enregistrer »",
+        "en": "No more internal roles in “To be saved”"
+      },
+      "text": {
+        "fr": "Les rôles temporaires que poad crée pour tes étapes de flow, tes tests et l’exécuteur n’apparaissent plus dans l’onglet « À enregistrer », et ceux qui s’y étaient accumulés disparaissent à la mise à jour. Une vraie modification faite en SQL (une table créée à la main, un rôle à toi) y apparaît seule. Un rôle à mot de passe n’est jamais proposé : crée-le depuis l’écran Rôles. Côté assistant, db_execute_sql ne signale plus que ce que ton SQL vient d’ajouter : un essai annulé par rollback ne signale rien.",
+        "en": "The temporary roles poad creates for your flow steps, your tests and the runner no longer show up in the “To be saved” tab, and those that had piled up go away with the update. A real change made in SQL (a table created by hand, a role of yours) shows up on its own. A role with a password is never offered: create it from the Roles screen. On the assistant side, db_execute_sql only reports what your SQL has just added: a try ended by rollback reports nothing."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Enregistrer une page : plus de faux conflit",
+        "en": "Saving a page: no more false conflict"
+      },
+      "text": {
+        "fr": "Quand ton assistant enregistre une seule page d’une application, l’enregistrement se fait en une fois et réussit, sans annoncer un conflit avec sa propre écriture. S’il réessaie le même enregistrement, poad répond qu’il est déjà fait, sans rien appliquer deux fois.",
+        "en": "When your assistant saves a single page of an app, the save happens in one go and succeeds, without reporting a conflict with its own write. If it retries the same save, poad answers that it is already done, without applying anything twice."
+      }
+    }
+  ]
+}
