@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "title": { "fr": "Les paquets npm de tes fonctions installés au déploiement", "en": "Your functions' npm packages installed at deployment" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["functions", "hosting"],
+      "title": { "fr": "Paquets npm des fonctions installés au déploiement", "en": "Function npm packages installed at deployment" },
+      "text": {
+        "fr": "Tu commites poad/functions/package.json et package-lock.json, jamais node_modules : poad.io installe exactement les versions du lockfile à chaque déploiement, met l'installation en cache, et refuse tout le déploiement si elle échoue.",
+        "en": "You commit poad/functions/package.json and package-lock.json, never node_modules: poad.io installs exactly the lockfile versions at each deployment, caches the install, and refuses the whole deployment if it fails."
+      },
+      "action": {
+        "fr": "Une fonction qui importe un paquet npm a besoin de son package-lock.json commité (cd poad/functions && npm install).",
+        "en": "A function that imports an npm package needs its package-lock.json committed (cd poad/functions && npm install)."
+      },
+      "breaking": true
+    }
+  ]
+}
