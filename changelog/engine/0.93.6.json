@@ -1,0 +1,38 @@
+{
+  "version": "0.93.6",
+  "date": "2026-12-11",
+  "title": { "fr": "Cloner et lancer un projet sans aucune question", "en": "Clone and run a project without a single question" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["hosting", "cli", "console"],
+      "title": { "fr": "git clone sans mot de passe, dans un dossier au nom du projet", "en": "git clone without a password, into a folder named after the project" },
+      "text": {
+        "fr": "Après la mise à jour du CLI, n'importe quelle commande poad suffit (ou poad login) : git clone et git push vers ton projet poad.io ne demandent plus rien. L'écran Git de la console et poad cloud info donnent la commande complète, avec le nom du dossier.",
+        "en": "After updating the CLI, any poad command is enough (or poad login): git clone and git push to your poad.io project ask nothing anymore. The Git screen of the console and poad cloud info give the full command, with the folder name."
+      },
+      "action": { "fr": "npm i -g poad (2.81.31 ou plus), puis une commande poad, par exemple poad whoami.", "en": "npm i -g poad (2.81.31 or later), then any poad command, for example poad whoami." }
+    },
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": ["cli"],
+      "title": { "fr": "poad start sur un clone : rien à régler", "en": "poad start on a clone: nothing to set" },
+      "text": {
+        "fr": "Dans un projet cloné, poad start choisit lui-même les ports de ta machine (rangés dans poad/local.toml, hors git), démarre sur la version du dépôt sans question et relie le dossier à son projet poad.io.",
+        "en": "In a cloned project, poad start picks the ports of your machine itself (kept in poad/local.toml, outside git), starts on the repository version without a question and links the folder to its poad.io project."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["hosting"],
+      "title": { "fr": "Refus de git qui disent quoi faire", "en": "git refusals that say what to do" },
+      "text": {
+        "fr": "Quand git est refusé, il affiche les deux chemins : poad login sur ton poste, ou un jeton de déploiement comme mot de passe pour une CI (n'importe quel nom d'utilisateur).",
+        "en": "When git is refused, it shows both ways: poad login on your machine, or a deploy token as the password for a CI (any user name)."
+      }
+    }
+  ]
+}
