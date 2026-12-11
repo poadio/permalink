@@ -1,0 +1,109 @@
+{
+  "version": "0.93.23",
+  "since": "0.93.22",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Tu choisis quand un push part en production",
+    "en": "You choose when a push goes to production"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console",
+        "cli",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Approbation et planification des déploiements",
+        "en": "Deployment approval and scheduling"
+      },
+      "text": {
+        "fr": "Avec le réglage « Approbation » d'un environnement, un push garde ton commit sans le déployer : tu le déploies, le planifies à une date ou l'annules depuis l'écran Git, le CLI ou ton assistant.",
+        "en": "With the « Approval » setting of an environment, a push keeps your commit without deploying it: you deploy it, schedule it for a date or cancel it from the Git screen, the CLI or your assistant."
+      },
+      "slug": "approbation-deploiements",
+      "page": {
+        "what": {
+          "fr": "Par défaut, rien ne change : un push déploie son environnement. Active « Approbation » et chaque push devient « En attente » ; le graphe montre « En attente » et « Planifié » sur le commit. Une nouvelle planification remplace l'ancienne, un seul déploiement à la fois par environnement, et la planification survit aux redémarrages.",
+          "en": "By default nothing changes: a push deploys its environment. Turn on « Approval » and each push becomes « Pending »; the graph shows « Pending » and « Scheduled » on the commit. A new schedule replaces the previous one, one deployment at a time per environment, and schedules survive restarts."
+        },
+        "how": {
+          "fr": [
+            "Console › Livraison › Git : active « Approbation » sur l'environnement (ou poad env approval main on).",
+            "Pousse : le terminal répond « en attente » avec les commandes.",
+            "Déploie (poad deploy --approve <sha>), planifie (--at <date ISO>) ou annule (poad deploy --cancel <sha>)."
+          ],
+          "en": [
+            "Console › Delivery › Git: turn on « Approval » on the environment (or poad env approval main on).",
+            "Push: the terminal answers « pending » with the commands.",
+            "Deploy (poad deploy --approve <sha>), schedule (--at <ISO date>) or cancel (poad deploy --cancel <sha>)."
+          ]
+        },
+        "doc": "depot-git",
+        "why": {
+          "fr": "Pousser souvent sans déployer à n'importe quelle heure : la mise en production se fait au moment choisi.",
+          "en": "Push often without deploying at any hour: production changes at the moment you pick."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "hosting",
+        "cli"
+      ],
+      "title": {
+        "fr": "La version d'engine voyage avec git",
+        "en": "The engine version travels with git"
+      },
+      "text": {
+        "fr": "Une mise à jour faite sur poad.io écrit un commit « engine x.y.z » dans ton dépôt ; après un git pull, poad start suit en local, sauvegarde d'abord. Dans l'autre sens, un push qui demande un engine plus récent est gardé « En attente : engine » jusqu'à ce que tu choisisses Mettre à jour puis déployer, ou Planifier.",
+        "en": "An update made on poad.io writes an « engine x.y.z » commit in your repository; after a git pull, poad start follows locally, backup first. The other way round, a push that needs a newer engine is kept « Pending: engine » until you choose Update then deploy, or Schedule."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "cli"
+      ],
+      "title": {
+        "fr": "Un engine ne redescend pas par un push",
+        "en": "An engine never goes back down through a push"
+      },
+      "text": {
+        "fr": "Un push qui baisse la ligne engine sous celle de poad.io est refusé avec la commande pour s'aligner ; une ligne simplement en retard est déployée avec un avertissement.",
+        "en": "A push that lowers the engine line below the one of poad.io is refused with the command to align; a line that is merely behind is deployed with a warning."
+      },
+      "action": {
+        "fr": "Si ton poad/config.toml dit un engine plus ancien que poad.io, fais git pull poad (ou mets la version de poad.io) avant de changer cette ligne.",
+        "en": "If your poad/config.toml says an older engine than poad.io, run git pull poad (or set the poad.io version) before changing that line."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Dépôt git joignable après une mise à jour",
+        "en": "Git repository reachable after an update"
+      },
+      "text": {
+        "fr": "Après une mise à jour d'engine sur poad.io, l'écran Git pouvait dire le dépôt indisponible jusqu'au redémarrage suivant : ce n'est plus possible, et le message dit désormais de redémarrer l'engine si le dépôt ne répond pas.",
+        "en": "After an engine update on poad.io, the Git screen could say the repository was unavailable until the next restart: this can no longer happen, and the message now says to restart the engine if the repository does not answer."
+      },
+      "action": {
+        "fr": "Si l'écran Git de ton projet hébergé dit « indisponible », redémarre son engine une fois.",
+        "en": "If the Git screen of your hosted project says « unavailable », restart its engine once."
+      }
+    }
+  ]
+}
