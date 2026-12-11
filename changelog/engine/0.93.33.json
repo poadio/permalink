@@ -1,0 +1,40 @@
+{
+  "version": "0.93.33",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "poad init fait le premier commit",
+    "en": "poad init makes the first commit"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "local",
+      "areas": ["cli"],
+      "title": {
+        "fr": "Un projet local a son premier commit dès sa création",
+        "en": "A local project has its first commit as soon as it is created"
+      },
+      "text": {
+        "fr": "Quand poad init (ou poad create) crée le dépôt git, il y commite les seuls fichiers qu’il a écrits, jamais les secrets ni les données, et le premier poad start y ajoute ce que l’engine écrit au démarrage : git status reste propre. Il faut ton identité git (sinon une ligne dit quoi faire) ; dans un dépôt existant, rien n’est commité ; --no-commit l’évite.",
+        "en": "When poad init (or poad create) creates the git repository, it commits only the files it wrote, never secrets or data, and the first poad start adds what the engine writes at start: git status stays clean. Your git identity is needed (otherwise one line says what to do); inside an existing repository nothing is committed; --no-commit skips it."
+      },
+      "action": {
+        "fr": "Mets le CLI à jour : npm install -g poad@latest",
+        "en": "Update the CLI: npm install -g poad@latest"
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting"],
+      "title": {
+        "fr": "Un premier commit plus propre",
+        "en": "A cleaner first commit"
+      },
+      "text": {
+        "fr": "Le premier commit écrit avec le contenu en service (bouton de Livraison › Git, ou premier geste de la console) ne contient plus de fichiers techniques ni de réglages propres à une machine, et apporte le .gitignore de poad : un clone suivi de poad start reste propre.",
+        "en": "The first commit written from the content in service (button in Delivery › Git, or first console action) no longer holds technical files or machine-specific settings, and brings the poad .gitignore: a clone followed by poad start stays clean."
+      }
+    }
+  ]
+}
