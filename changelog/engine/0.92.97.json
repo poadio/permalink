@@ -9,14 +9,16 @@
   "entries": [
     {
       "type": "new",
-      "areas": ["database"],
+      "areas": [
+        "database"
+      ],
       "title": {
         "fr": "pg_duckdb : DuckDB dans Postgres",
         "en": "pg_duckdb: DuckDB inside Postgres"
       },
       "text": {
-        "fr": "Active pg_duckdb par une migration (create extension if not exists pg_duckdb with schema extensions;) pour tes requêtes analytiques. Tu peux archiver une table en Parquet compressé dans ton Stockage, le relire ou le recharger dans une table, depuis le MCP (db_duckdb_export_parquet, db_duckdb_read_parquet, db_duckdb_restore_parquet) ou l’API d’administration. Côté sécurité, rien ne s’ouvre : les rôles de ton API (anon, authenticated, service_role, tes rôles) ne peuvent jamais exécuter DuckDB, DuckDB ne lit aucun fichier du serveur, n’appelle aucune adresse et ne télécharge aucune extension, et le RLS de tes tables s’applique. Chaque export et chaque lecture est dans tes journaux.",
-        "en": "Turn pg_duckdb on with a migration (create extension if not exists pg_duckdb with schema extensions;) for your analytical queries. You can archive a table as compressed Parquet in your Storage, read it or load it back into a table, from the MCP (db_duckdb_export_parquet, db_duckdb_read_parquet, db_duckdb_restore_parquet) or the admin API. On the security side, nothing opens up: your API roles (anon, authenticated, service_role, your roles) can never run DuckDB, DuckDB reads no server file, calls no address and downloads no extension, and the RLS of your tables applies. Every export and every read is in your logs."
+        "fr": "Active pg_duckdb par une migration (create extension if not exists pg_duckdb with schema extensions;) pour tes requêtes analytiques. Tu peux archiver une table en Parquet compressé dans ton Stockage, le relire ou le recharger dans une table, depuis le MCP (db_duckdb_export_parquet, db_duckdb_read_parquet, db_duckdb_restore_parquet) ou l’API d’administration. Côté sécurité, rien ne s’ouvre : les rôles de ton API (anon, authenticated, service_role, tes rôles) ne peuvent jamais exécuter DuckDB, DuckDB ne lit aucun fichier du serveur, n’appelle aucune adresse et ne télécharge aucune extension, et le RLS de tes tables s’applique. Chaque export, lecture et restauration est dans tes journaux. Pour servir un fichier Parquet à tes utilisateurs, déclare une table distante dessus.",
+        "en": "Turn pg_duckdb on with a migration (create extension if not exists pg_duckdb with schema extensions;) for your analytical queries. You can archive a table as compressed Parquet in your Storage, read it or load it back into a table, from the MCP (db_duckdb_export_parquet, db_duckdb_read_parquet, db_duckdb_restore_parquet) or the admin API. On the security side, nothing opens up: your API roles (anon, authenticated, service_role, your roles) can never run DuckDB, DuckDB reads no server file, calls no address and downloads no extension, and the RLS of your tables applies. Every export, read and restore is in your logs. To serve a Parquet file to your users, declare a remote table on it."
       }
     }
   ]
