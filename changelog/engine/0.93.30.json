@@ -1,0 +1,23 @@
+{
+  "version": "0.93.30",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Une colonne uuid se lit « uuid » dans le store",
+    "en": "A uuid column reads “uuid” in the store"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "« id · uuid » dans la liste des colonnes du store",
+        "en": "“id · uuid” in the store’s column list"
+      },
+      "text": {
+        "fr": "Dans le designer, la liste « Colonnes » d’un store affiche le vrai type d’une colonne uuid, au lieu de « text ».",
+        "en": "In the designer, a store’s “Columns” list shows the real type of a uuid column, instead of “text”."
+      }
+    }
+  ]
+}
