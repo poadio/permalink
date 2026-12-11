@@ -1,0 +1,82 @@
+{
+  "version": "0.93.9",
+  "date": "2026-12-11",
+  "title": { "fr": "Un git push déploie ton projet, tout ou rien", "en": "A git push deploys your project, all or nothing" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["hosting", "cli", "database"],
+      "title": { "fr": "git push = déploiement, tout ou rien", "en": "git push = deployment, all or nothing" },
+      "text": {
+        "fr": "Un push sur main déploie la production, un push sur une branche qui porte le nom d'un environnement déploie cet environnement. Les migrations passent dans une seule transaction avant le code : à la moindre erreur, rien n'est appliqué, le push est refusé et ton environnement reste sur son commit précédent. Le terminal git suit le déploiement ligne à ligne. Les autres branches sont seulement rangées.",
+        "en": "A push to main deploys production, a push to a branch named after an environment deploys that environment. Migrations run in a single transaction before the code: on the slightest error, nothing is applied, the push is refused and your environment stays on its previous commit. The git terminal follows the deployment line by line. Other branches are only stored."
+      },
+      "action": {
+        "fr": "Mets à jour l'engine du projet (console › Paramètres), puis le CLI (npm i -g poad, 2.81.34 ou plus) : poad deploy fait désormais un git push.",
+        "en": "Update the project engine (console › Settings), then the CLI (npm i -g poad, 2.81.34 or later): poad deploy now does a git push."
+      },
+      "breaking": true,
+      "slug": "git-push-deploie",
+      "page": {
+        "what": {
+          "fr": "Ton dépôt git devient le chemin du déploiement : ce que tu pousses sur une branche reliée part en ligne, entièrement ou pas du tout.",
+          "en": "Your git repository becomes the deployment path: what you push to a linked branch goes live, entirely or not at all."
+        },
+        "how": {
+          "fr": [
+            "Commite ton dossier poad/ puis lance poad deploy -m \"ton message\" (ou git push poad main).",
+            "Essai à blanc sans rien changer : git push -o dry-run poad HEAD:main.",
+            "poad status montre ton poste, la branche sur poad.io et le commit en service.",
+            "Un déploiement raté ? L'écran Git de la console propose de revenir au déploiement précédent (le code seulement, jamais une migration)."
+          ],
+          "en": [
+            "Commit your poad/ folder then run poad deploy -m \"your message\" (or git push poad main).",
+            "Dry run without changing anything: git push -o dry-run poad HEAD:main.",
+            "poad status shows your machine, the branch on poad.io and the commit in service.",
+            "A failed deployment? The Git screen of the console offers to go back to the previous deployment (code only, never a migration)."
+          ]
+        },
+        "example": {
+          "fr": "remote: poad: … migrations (une seule transaction)\nremote: poad: ✓ migrations appliquées, code rangé : production passe sur f39b115 dès que ce push est rangé.",
+          "en": "remote: poad: … migrations (une seule transaction)\nremote: poad: ✓ migrations appliquées, code rangé : production passe sur f39b115 dès que ce push est rangé."
+        },
+        "doc": "depot-git",
+        "why": {
+          "fr": "Un seul geste pour livrer, la même chose depuis ton poste ou une CI, et jamais un environnement à moitié mis à jour.",
+          "en": "One gesture to ship, the same from your machine or a CI, and never a half-updated environment."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["database", "cli"],
+      "title": { "fr": "Une migration déjà appliquée ne se modifie plus en douce", "en": "An applied migration can no longer change silently" },
+      "text": {
+        "fr": "Si le fichier d'une migration déjà appliquée a changé, le déploiement est refusé : écris une nouvelle migration, ou, si c'est voulu, poad migration accept <version>. Une migration arrivée en retard est appliquée, avec un avertissement.",
+        "en": "If the file of an already applied migration changed, the deployment is refused: write a new migration, or, if intended, poad migration accept <version>. A migration that arrives late is applied, with a warning."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "cli"],
+      "title": { "fr": "Statut de chaque commit et retour arrière", "en": "Status of every commit and rollback" },
+      "text": {
+        "fr": "L'écran Git de la console et l'assistant montrent pour chaque commit s'il est déployé, en échec ou refusé, et sur quel environnement ; revenir au déploiement précédent remet le code, jamais les migrations.",
+        "en": "The Git screen of the console and the assistant show for every commit whether it is deployed, failed or refused, and on which environment; going back to the previous deployment restores the code, never the migrations."
+      }
+    },
+    {
+      "type": "deprecated",
+      "scope": "cloud",
+      "areas": ["cli"],
+      "title": { "fr": "Fin de l'envoi par archive", "en": "End of archive upload" },
+      "text": {
+        "fr": "poad deploy n'envoie plus d'archive : il passe par git. Un ancien CLI reçoit un message qui dit quoi faire.",
+        "en": "poad deploy no longer uploads an archive: it goes through git. An old CLI gets a message saying what to do."
+      }
+    }
+  ]
+}
