@@ -1,0 +1,35 @@
+{
+  "version": "0.93.2",
+  "since": "0.93.2",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Tes connexions OAuth restent branchées toutes seules",
+    "en": "Your OAuth connections stay connected on their own"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": ["connections"],
+      "title": {
+        "fr": "Jetons OAuth rafraîchis avant leur fin, même sans appel",
+        "en": "OAuth tokens refreshed before they end, even without calls"
+      },
+      "text": {
+        "fr": "poad renouvelle tes jetons OAuth en arrière-plan avant qu’ils n’expirent, rotation comprise (Airtable et ses 60 jours, Google en mode Test et ses 7 jours…). Une connexion qui ne sert qu’une fois par mois reste valable. Le renouvellement est verrouillé dans la base : même avec plusieurs instances, un jeton tournant n’est jamais utilisé deux fois.",
+        "en": "poad renews your OAuth tokens in the background before they expire, rotation included (Airtable and its 60 days, Google in Test mode and its 7 days…). A connection used once a month stays valid. Renewal is locked in the database: even with several instances, a rotating token is never used twice."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["connections", "console", "mcp"],
+      "title": {
+        "fr": "Une connexion morte se voit tout de suite",
+        "en": "A dead connection shows right away"
+      },
+      "text": {
+        "fr": "Si le fournisseur révoque l’accès ou refuse le renouvellement, la connexion passe « à réautoriser » : bandeau en haut de Connexions avec un bouton pour l’ouvrir, état sur sa fiche (rafraîchie le, valable jusqu’au) et alerte dans le puits de logs. Un fournisseur qui ne répond pas est seulement réessayé. L’assistant le voit aussi (health et alerts dans la liste des connexions).",
+        "en": "If the provider revokes access or refuses renewal, the connection turns “to reauthorize”: a banner at the top of Connections with a button to open it, its state on its page (refreshed on, valid until) and an alert in the log sink. A provider that does not answer is only retried. The assistant sees it too (health and alerts in the connection list)."
+      }
+    }
+  ]
+}
