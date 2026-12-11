@@ -1,0 +1,61 @@
+{
+  "version": "0.93.13",
+  "date": "2026-12-11",
+  "title": { "fr": "Publier, c'est ouvrir ton application", "en": "Publishing opens your application" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console", "mcp", "cli"],
+      "title": { "fr": "La première publication ouvre l'application", "en": "The first publication opens the application" },
+      "text": {
+        "fr": "Quand tu publies une application pour la première fois, elle est ouverte à tous, sauf si tu coches « Garder privée » dans la fenêtre Publier. Une application déjà publiée garde sa visibilité : rien ne change par surprise. Tes données restent protégées par le RLS dans tous les cas. L'assistant (front_save avec access) et le CLI (poad app publish --private) font le même choix.",
+        "en": "When you publish an application for the first time, it is open to everyone, unless you tick « Keep private » in the Publish window. An application already published keeps its visibility: nothing changes by surprise. Your data stays protected by RLS either way. The assistant (front_save with access) and the CLI (poad app publish --private) make the same choice."
+      },
+      "action": {
+        "fr": "Mets à jour l'engine du projet (console › Paramètres) et le CLI (npm i -g poad, 2.81.35 ou plus) pour poad app publish.",
+        "en": "Update the project engine (console › Settings) and the CLI (npm i -g poad, 2.81.35 or later) for poad app publish."
+      },
+      "slug": "publier-ouvrir",
+      "page": {
+        "what": {
+          "fr": "Publier rend ton application visible : plus besoin d'aller ensuite changer son accès.",
+          "en": "Publishing makes your application visible: no need to change its access afterwards."
+        },
+        "how": {
+          "fr": [
+            "Clique sur « Publier ·N » : N compte les changements de toute l'application.",
+            "Première publication : coche « Garder privée » si seuls ceux qui ont le lien d'aperçu doivent la voir.",
+            "Ensuite, la visibilité se change dans « Visibilité : Ouverte · Privée » du canevas des pages.",
+            "En ligne de commande : poad app ls, puis poad app publish <nom> [--private]."
+          ],
+          "en": [
+            "Click « Publish ·N »: N counts the changes of the whole application.",
+            "First publication: tick « Keep private » if only people with the preview link should see it.",
+            "Then change the visibility in « Visibility: Open · Private » of the pages canvas.",
+            "From the command line: poad app ls, then poad app publish <name> [--private]."
+          ]
+        },
+        "example": {
+          "fr": "poad app publish boutique --private\n✔ boutique version 1 online, private",
+          "en": "poad app publish boutique --private\n✔ boutique version 1 online, private"
+        },
+        "doc": "applications-en-fichiers",
+        "why": {
+          "fr": "Publier voulait déjà dire « montrer » : la visibilité suit, et ce qui doit rester privé se décide au même endroit.",
+          "en": "Publishing already meant « show it »: the visibility follows, and what must stay private is decided in the same place."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": { "fr": "Libellés plus courts", "en": "Shorter labels" },
+      "text": {
+        "fr": "Page : « Accès : Tous · Membres ». Application : « Visibilité : Ouverte · Privée ». Les détails sont dans les bulles d'aide.",
+        "en": "Page: « Access: All · Members ». Application: « Visibility: Open · Private ». Details are in the tooltips."
+      }
+    }
+  ]
+}
