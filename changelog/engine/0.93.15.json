@@ -61,18 +61,24 @@
       }
     },
     {
-      "type": "fixed",
+      "type": "improved",
       "scope": "both",
       "areas": [
-        "designer"
+        "designer",
+        "database",
+        "mcp"
       ],
       "title": {
-        "fr": "Étiquette « Aucune ligne visible : RLS » entière dans l'aperçu",
-        "en": "« No visible row: RLS » label shown whole in the preview"
+        "fr": "Un composant vide à cause du RLS le dit",
+        "en": "A component emptied by RLS says so"
       },
       "text": {
-        "fr": "Sur un composant collé en haut de la page, l'étiquette de l'aperçu n'est plus coupée par sa case.",
-        "en": "On a component stuck to the top of the page, the preview label is no longer cut by its box."
+        "fr": "Dans le designer et l'aperçu, un tableau ou un formulaire lié qui ne reçoit aucune ligne parce que le RLS les cache toutes affiche « Aucune ligne visible : RLS ». La bulle d'aide donne la table, le rôle et le nombre de lignes cachées, et « Ajouter une politique » ouvre les politiques de la table. Rien ne s'affiche dans l'application publiée. Le MCP renvoie le même avertissement et le note dans les journaux (store_rls_empty).",
+        "en": "In the designer and the preview, a bound table or form that gets no rows because RLS hides them all shows « No visible rows: RLS ». The tooltip gives the table, the role and how many rows are hidden, and « Add a policy » opens the table's policies. Nothing is shown in the published app. The MCP returns the same warning and records it in the logs (store_rls_empty)."
+      },
+      "action": {
+        "fr": "Mets ton projet à jour, puis ajoute la politique de lecture qui manque sur la table signalée.",
+        "en": "Update your project, then add the missing read policy on the reported table."
       }
     }
   ]
