@@ -1,0 +1,71 @@
+{
+  "version": "0.92.100",
+  "since": "0.92.100",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Un essai à blanc qui n’écrit jamais, et des fautes de nom trouvées avant le clic",
+    "en": "A dry run that never writes, and name typos caught before the click"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "areas": ["mcp", "designer"],
+      "title": {
+        "fr": "Un essai à blanc n’écrit plus rien, un appel refusé non plus",
+        "en": "A dry run writes nothing, and neither does a refused call"
+      },
+      "text": {
+        "fr": "Ton assistant pouvait enregistrer une page tout en recevant une erreur, même en essai à blanc. C’est fini : dry_run, check_only et preview n’écrivent jamais, et un appel refusé n’a rien écrit. Tu peux maintenant essayer une page ou une application entière à blanc : poad te rend les avertissements de l’enregistrement sans rien toucher. Si une erreur arrive malgré tout après une écriture, la réponse le dit.",
+        "en": "Your assistant could save a page while getting an error, even in a dry run. Not anymore: dry_run, check_only and preview never write, and a refused call has written nothing. You can now dry-run a page or a whole app: poad gives you the save warnings without touching anything. If an error still comes after a write, the answer says so."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "Une faute de nom dans le code d’une page, signalée dès l’enregistrement",
+        "en": "A name typo in page code, flagged as soon as you save"
+      },
+      "text": {
+        "fr": "ui.carteCommunez au lieu de ui.carteCommunes, une méthode qui n’existe pas, un stores.x inconnu : tu es prévenu à l’enregistrement, avec la fonction et la ligne, sans attendre qu’un visiteur clique. L’inspection d’une page le montre aussi, et ses essais listent chaque appel à l’interface, commandes de composant comprises.",
+        "en": "ui.mapCommunez instead of ui.mapCommunes, a method that does not exist, an unknown stores.x: you are warned when you save, with the function and the line, before a visitor clicks. Page inspection shows it too, and its runs list every interface call, component commands included."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": ["designer", "auth"],
+      "title": {
+        "fr": "Une page réservée inspectée en anonyme ne se dit plus prête",
+        "en": "A restricted page inspected as anonymous no longer says it is ready"
+      },
+      "text": {
+        "fr": "Sans capture aussi, l’inspection d’une page qui demande une connexion répond needs_login et marque ses données « non chargées : connexion requise », comme ce que verrait vraiment un visiteur.",
+        "en": "Without a screenshot too, inspecting a page that needs sign-in answers needs_login and marks its data “not loaded: sign-in required”, like what a visitor really sees."
+      }
+    },
+    {
+      "type": "fixed",
+      "areas": ["flows", "functions"],
+      "title": {
+        "fr": "L’erreur d’un flow désigne l’étape qui l’a vraiment arrêté",
+        "en": "A flow error points to the step that really stopped it"
+      },
+      "text": {
+        "fr": "Quand une étape en « continuer en cas d’erreur » échoue avant celle qui arrête le flow, l’erreur nomme désormais la bonne étape. Les échecs continués sont listés à part, dans le moteur comme dans tes tests.",
+        "en": "When a “continue on error” step fails before the one that stops the flow, the error now names the right step. Continued failures are listed apart, in the engine and in your tests."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["database", "functions", "mcp"],
+      "title": {
+        "fr": "Des conseils de performance plus justes",
+        "en": "Fairer performance advice"
+      },
+      "text": {
+        "fr": "Plus de conseil d’index sur une colonne booléenne ou peu sélective, ni sur un OR qu’un index n’aiderait pas : poad regarde les statistiques de ta table. Un fichier de test n’est plus jugé lent à cause de la création de ses utilisateurs ou du nettoyage. Et la liste des fonctions SQL signale celles qui s’exécutent ligne par ligne sans pouvoir être intégrées à la requête.",
+        "en": "No more index advice on a boolean or poorly selective column, or on an OR that an index would not help: poad looks at your table statistics. A test file is no longer judged slow because of creating its users or cleaning up. And the SQL function list flags those that run row by row without being inlined into the query."
+      }
+    }
+  ]
+}
