@@ -1,0 +1,35 @@
+{
+  "version": "0.93.1",
+  "since": "0.93.1",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "poad init sans question, Keycloak en un clic",
+    "en": "poad init without questions, Keycloak in one click"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": ["cli"],
+      "title": {
+        "fr": "poad init ne pose plus de question",
+        "en": "poad init no longer asks questions"
+      },
+      "text": {
+        "fr": "poad init crée ton projet en une seconde et répond en une ligne : « ✔ poad/ created (git ready) · next: poad start ». E-mails dans Mailpit, migrations au démarrage, Keycloak éteint par défaut ; poad setup règle tout ensuite, poad init --interactive pose les questions tout de suite et poad init --with keycloak règle sans question. Mets le CLI à jour : npm install -g poad@latest.",
+        "en": "poad init creates your project in a second and answers in one line: “✔ poad/ created (git ready) · next: poad start”. E-mails in Mailpit, migrations at start, Keycloak off by default; poad setup changes everything later, poad init --interactive asks right away and poad init --with keycloak sets it without a question. Update the CLI: npm install -g poad@latest."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["auth", "console", "cli"],
+      "title": {
+        "fr": "Keycloak local en un clic",
+        "en": "Local Keycloak in one click"
+      },
+      "text": {
+        "fr": "Dans Authentification › Fournisseurs, « Keycloak local » › Activer : un Keycloak de test sur ton poste, avec ses comptes alice et bob, rien à configurer. poad start le démarre de lui-même (ou tout de suite : poad run kc), et le relance à chaque démarrage tant que le fournisseur est activé.",
+        "en": "In Authentication › Providers, “Local Keycloak” › Enable: a test Keycloak on your machine, with its accounts alice and bob, nothing to configure. poad start starts it by itself (or right away: poad run kc), and starts it again at each start while the provider is enabled."
+      }
+    }
+  ]
+}
