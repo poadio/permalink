@@ -1,12 +1,21 @@
 {
   "date": "2026-12-11",
-  "title": { "fr": "Les paquets npm de tes fonctions installés au déploiement", "en": "Your functions' npm packages installed at deployment" },
+  "title": {
+    "fr": "Les paquets npm de tes fonctions installés au déploiement",
+    "en": "Your functions' npm packages installed at deployment"
+  },
   "entries": [
     {
       "type": "new",
       "scope": "cloud",
-      "areas": ["functions", "hosting"],
-      "title": { "fr": "Paquets npm des fonctions installés au déploiement", "en": "Function npm packages installed at deployment" },
+      "areas": [
+        "functions",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Paquets npm des fonctions installés au déploiement",
+        "en": "Function npm packages installed at deployment"
+      },
       "text": {
         "fr": "Tu commites poad/functions/package.json et package-lock.json, jamais node_modules : poad.io installe exactement les versions du lockfile à chaque déploiement, met l'installation en cache, et refuse tout le déploiement si elle échoue.",
         "en": "You commit poad/functions/package.json and package-lock.json, never node_modules: poad.io installs exactly the lockfile versions at each deployment, caches the install, and refuses the whole deployment if it fails."
@@ -16,6 +25,21 @@
         "en": "A function that imports an npm package needs its package-lock.json committed (cd poad/functions && npm install)."
       },
       "breaking": true
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "« Projet créé » dans le dépôt git",
+        "en": "“Projet créé” in the git repository"
+      },
+      "text": {
+        "fr": "Un projet créé sur poad.io reçoit tout de suite un premier commit à ton nom, avec son dossier poad/ de départ : tu peux le cloner aussitôt. Rien n’est déployé. Créé depuis ton dossier avec poad cloud create, le dépôt attend ton premier poad deploy pour garder ton histoire ; relié ensuite à un dossier qui a déjà son histoire, ton premier poad deploy remplace ce seul commit. Un projet plus ancien sans commit reçoit le sien à sa prochaine mise à jour d’engine.",
+        "en": "A project created on poad.io gets a first commit in your name right away, with its starting poad/ folder: you can clone it at once. Nothing is deployed. Created from your folder with poad cloud create, the repository waits for your first poad deploy to keep your history; linked later to a folder that already has its history, your first poad deploy replaces that single commit. An older project without a commit gets its own at its next engine update."
+      }
     }
   ]
 }
