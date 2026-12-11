@@ -1,0 +1,105 @@
+{
+  "version": "0.93.28",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Ta première application, sans accroc de « Nouvel objet » à la page d’accueil",
+    "en": "Your first application, smooth from “New item” to the home page"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": {
+        "fr": "« Nouvelle fiche » ouvre un brouillon",
+        "en": "“New record” opens a draft"
+      },
+      "text": {
+        "fr": "Un bouton qui crée une nouvelle fiche n’envoie plus une ligne vide à la base : la fiche reste un brouillon jusqu’à « Enregistrer », donc plus de bandeau « La base a refusé cette valeur » à l’ouverture.",
+        "en": "A button that creates a new record no longer sends an empty row to the database: the record stays a draft until “Save”, so no more “The database refused this value” banner when it opens."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "« Définir comme accueil » sert vraiment la page sur « / »",
+        "en": "“Set as home” really serves the page on “/”"
+      },
+      "text": {
+        "fr": "La page « En construction » créée avec l’application disparaît dès qu’une autre page devient l’accueil, et quitte le menu.",
+        "en": "The “Under construction” page created with the application goes away as soon as another page becomes the home page, and leaves the menu."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "realtime"],
+      "title": {
+        "fr": "« Temps réel » sur un store suffit",
+        "en": "“Realtime” on a store is enough"
+      },
+      "text": {
+        "fr": "Cocher « Temps réel » sur un store de table active aussi le temps réel de la table, par une migration écrite d’office ; le RLS décide toujours qui reçoit chaque ligne.",
+        "en": "Ticking “Realtime” on a table store also turns on realtime for the table, through a migration written for you; RLS still decides who receives each row."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["database", "designer"],
+      "title": {
+        "fr": "Valeurs par défaut sur une nouvelle fiche",
+        "en": "Default values on a new record"
+      },
+      "text": {
+        "fr": "« Ajouter un champ » propose « Par défaut » pour une case à cocher ou un choix unique, et une nouvelle fiche montre déjà ces valeurs.",
+        "en": "“Add a field” offers “Default” for a checkbox or a single choice, and a new record already shows these values."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "database"],
+      "title": {
+        "fr": "Libellés, colonnes et migrations plus parlants",
+        "en": "Clearer labels, columns and migrations"
+      },
+      "text": {
+        "fr": "Les libellés tirés des colonnes prennent leurs accents (« Catégorie »), un tableau lié montre les colonnes de sa table au lieu de « Nom · Statut · Date », une colonne uuid se lit « uuid », et les migrations écrites par la console portent un nom qui dit ce qu’elles font (add_column_objets_categorie).",
+        "en": "Labels taken from columns get their accents (“Catégorie”), a bound table shows its table’s columns instead of “Name · Status · Date”, a uuid column reads “uuid”, and migrations written by the console are named after what they do (add_column_objets_categorie)."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": {
+        "fr": "Nouvelle page et Accueil plus lisibles",
+        "en": "Clearer new page dialog and Home"
+      },
+      "text": {
+        "fr": "La boîte « Nouvelle page » dit en clair ce qu’une page peut lire de son adresse, le canevas se centre sur la page créée, et les cartes de l’Accueil gardent leur intitulé près de leur valeur.",
+        "en": "The “New page” dialog says in plain words what a page can read from its address, the canvas centres on the page you just created, and Home cards keep their label next to their value."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": ["cli"],
+      "title": {
+        "fr": "La clé anon n’est plus affichée en entier",
+        "en": "The anon key is no longer shown in full"
+      },
+      "text": {
+        "fr": "poad start, poad info et poad cloud info n’en montrent que le début (CLI 2.81.39).",
+        "en": "poad start, poad info and poad cloud info only show its beginning (CLI 2.81.39)."
+      },
+      "action": {
+        "fr": "Pour la copier : poad info --anon-key (ou --secrets pour tout voir).",
+        "en": "To copy it: poad info --anon-key (or --secrets to see everything)."
+      }
+    }
+  ]
+}
