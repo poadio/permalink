@@ -1,0 +1,47 @@
+{
+  "version": "0.93.3",
+  "since": "0.93.3",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Connexions sans utilisateur, jeton ou OAuth au choix, et une liste avant la production",
+    "en": "Connections with no user, token or OAuth as you like, and a list before production"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "areas": ["connections", "mcp"],
+      "title": {
+        "fr": "Connexions machine à machine : PISTE, Microsoft Graph, Sellsy, Zoom",
+        "en": "Machine-to-machine connections: PISTE, Microsoft Graph, Sellsy, Zoom"
+      },
+      "text": {
+        "fr": "Pour les services où l’application s’identifie elle-même (client_credentials), plus de bouton « Autoriser » : tu renseignes les clés, poad obtient le jeton, le garde au coffre et le renouvelle seul. Nouveaux types PISTE (Légifrance, Judilibre, en production ou bac à sable), Sellsy et Zoom, et Microsoft 365 en mode Application. Tes propres types peuvent aussi le faire, assertion JWT signée comprise.",
+        "en": "For services where the application identifies itself (client_credentials), no more “Authorize” button: you enter the keys, poad gets the token, keeps it in the vault and renews it on its own. New PISTE (Légifrance, Judilibre, production or sandbox), Sellsy and Zoom types, and Microsoft 365 in Application mode. Your own types can do it too, signed JWT assertion included."
+      }
+    },
+    {
+      "type": "improved",
+      "areas": ["connections"],
+      "title": {
+        "fr": "Jeton ou OAuth : tu choisis",
+        "en": "Token or OAuth: you choose"
+      },
+      "text": {
+        "fr": "Asana, Typeform, Webflow, Acuity Scheduling, MeisterTask, SurveyMonkey, TickTick et Webex acceptent maintenant un simple jeton personnel, sans application OAuth à déclarer. Airtable, Linear, Jira et Confluence proposent aussi leur serveur MCP officiel, comme Notion.",
+        "en": "Asana, Typeform, Webflow, Acuity Scheduling, MeisterTask, SurveyMonkey, TickTick and Webex now accept a plain personal token, with no OAuth application to declare. Airtable, Linear, Jira and Confluence also offer their official MCP server, like Notion."
+      }
+    },
+    {
+      "type": "new",
+      "areas": ["console", "mcp"],
+      "title": {
+        "fr": "« Avant la mise en production » et un nouveau groupe Livraison",
+        "en": "“Before going to production” and a new Delivery group"
+      },
+      "text": {
+        "fr": "Le menu Livraison réunit Tests, Git et un nouvel écran qui liste ce que ta production utiliserait encore de ce que poad te prête pour développer : boîte de test des e-mails, Mailpit, clés OAuth de développement. Seulement si ta production s’en sert vraiment, et chaque point a son bouton « Régler ». Sur poad.io, un point bloquant arrête le déploiement en production avec le même message. L’assistant y a accès (release_checks).",
+        "en": "The Delivery menu brings together Tests, Git and a new screen listing what your production would still use from what poad lends you for development: the test e-mail inbox, Mailpit, development OAuth keys. Only if your production really uses it, and each item has its “Fix” button. On poad.io, a blocking item stops the production deployment with the same message. The assistant has access to it (release_checks)."
+      }
+    }
+  ]
+}
