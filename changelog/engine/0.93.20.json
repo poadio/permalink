@@ -1,0 +1,24 @@
+{
+  "version": "0.93.20",
+  "since": "0.93.20",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "Un clic sur une ligne de journal déplie toute son histoire",
+    "en": "One click on a log line unfolds its whole story"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["logs", "console", "cli", "mcp"],
+      "title": {
+        "fr": "Le fil d'une ligne de journal",
+        "en": "The thread of a log line"
+      },
+      "text": {
+        "fr": "Dans les Journaux, un clic sur une ligne affiche, juste en dessous, les autres lignes de la même histoire, tous services confondus et dans l'ordre : la passerelle, l'API puis l'erreur de la base pour une requête, toutes les étapes d'une exécution de flow, ou un déploiement. Chaque ligne porte son décalage en millisecondes ; « Isoler » applique ce filtre à toute la page, Échap replie. Sans lien commun, « Autour » montre le même service quelques secondes avant et après. Aussi dans le terminal (poad logs thread=<id>) et pour les assistants (MCP).",
+        "en": "In Logs, a click on a line shows, right below it, the other lines of the same story, across all services and in order: the gateway, the API then the database error for a request, every step of a flow run, or a deployment. Each line shows its offset in milliseconds; “Isolate” applies that filter to the whole page, Escape folds it back. With no shared link, “Around” shows the same service a few seconds before and after. Also in the terminal (poad logs thread=<id>) and for assistants (MCP)."
+      }
+    }
+  ]
+}
