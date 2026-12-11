@@ -1,0 +1,23 @@
+{
+  "version": "0.92.96",
+  "since": "0.92.96",
+  "date": "2026-12-11",
+  "title": {
+    "fr": "poad passe sous licence FSL",
+    "en": "poad moves to the FSL license"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "areas": ["hosting"],
+      "title": {
+        "fr": "Une licence claire : FSL-1.1-ALv2",
+        "en": "A clear license: FSL-1.1-ALv2"
+      },
+      "text": {
+        "fr": "L’engine, la console et le MCP sont désormais sous Functional Source License (FSL-1.1-ALv2). Tu peux utiliser poad gratuitement pour tes projets, y compris en l’hébergeant chez toi, le modifier et le redistribuer. La seule chose interdite : en faire un service concurrent de poad. Chaque version devient Apache 2.0 deux ans après sa sortie. Les bibliothèques clientes et l’UI (@poadio/client-js, @poadio/data, @poadio/ui…) restent sous MIT. Les avis des logiciels tiers sont livrés dans chaque image, dans /usr/share/doc/poad.",
+        "en": "The engine, the console and the MCP are now under the Functional Source License (FSL-1.1-ALv2). You can use poad for free for your projects, including self-hosting it, modify it and redistribute it. The only thing forbidden: turning it into a service that competes with poad. Each version becomes Apache 2.0 two years after its release. The client libraries and the UI (@poadio/client-js, @poadio/data, @poadio/ui…) stay MIT. Third-party notices ship in every image, in /usr/share/doc/poad."
+      }
+    }
+  ]
+}
