@@ -9,7 +9,7 @@
   "entries": [
     {
       "type": "new",
-      "areas": ["connections", "mcp"],
+      "areas": ["data", "mcp"],
       "title": {
         "fr": "Connexions machine à machine : PISTE, Microsoft Graph, Sellsy, Zoom",
         "en": "Machine-to-machine connections: PISTE, Microsoft Graph, Sellsy, Zoom"
@@ -21,7 +21,7 @@
     },
     {
       "type": "improved",
-      "areas": ["connections"],
+      "areas": ["data"],
       "title": {
         "fr": "Jeton ou OAuth : tu choisis",
         "en": "Token or OAuth: you choose"

@@ -9,7 +9,7 @@
   "entries": [
     {
       "type": "improved",
-      "areas": ["connections"],
+      "areas": ["data"],
       "title": {
         "fr": "Jetons OAuth rafraîchis avant leur fin, même sans appel",
         "en": "OAuth tokens refreshed before they end, even without calls"
@@ -21,7 +21,7 @@
     },
     {
       "type": "new",
-      "areas": ["connections", "console", "mcp"],
+      "areas": ["data", "console", "mcp"],
       "title": {
         "fr": "Une connexion morte se voit tout de suite",
         "en": "A dead connection shows right away"
