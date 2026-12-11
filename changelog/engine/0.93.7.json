@@ -1,0 +1,47 @@
+{
+  "version": "0.93.7",
+  "date": "2026-12-11",
+  "title": { "fr": "Ta première application, sans accroc", "en": "Your first application, without a hitch" },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["database", "console", "mcp"],
+      "title": { "fr": "Politique « Tout sur ses lignes » : la bonne colonne d'auteur", "en": "\"Everything on own rows\" policy: the right author column" },
+      "text": {
+        "fr": "Le modèle choisit la colonne qui contient l'utilisateur (clé vers les utilisateurs, valeur par défaut auth.uid(), nom comme proprietaire ou created_by), plus jamais la première colonne uuid ; s'il hésite, il te la demande. La règle est écrite (select auth.uid()) : plus d'avertissement de lenteur, et les avertissements sont traduits.",
+        "en": "The template picks the column holding the user (key to the users, default auth.uid(), a name such as owner or created_by), never the first uuid column anymore; when unsure, it asks you. The rule is written (select auth.uid()): no slowness warning anymore, and warnings are translated."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Formulaire et tableau liés tout seuls, formulaire rempli", "en": "Form and table bound by themselves, form filled" },
+      "text": {
+        "fr": "Un tableau ou un formulaire posé sur une page qui n'a qu'un store se lie à lui. Un formulaire lié montre tout de suite ses champs : ceux que la base remplit (clé, auteur, dates) sont cachés, une colonne à choix unique devient une liste déroulante.",
+        "en": "A table or a form placed on a page that has a single store binds to it. A bound form shows its fields at once: those the database fills (key, author, dates) are hidden, a single-choice column becomes a dropdown."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "L'accueil s'ouvre sur « / », et les liens e-mail parlent", "en": "The home page opens on \"/\", and e-mail links speak" },
+      "text": {
+        "fr": "« Définir comme accueil » sert la page à la racine de l'application. Après le lien de confirmation, l'application dit « Adresse e-mail confirmée » ; un lien déjà utilisé ou expiré le dit aussi, au lieu de revenir sans un mot à l'écran de connexion.",
+        "en": "\"Set as home\" serves the page at the root of the application. After the confirmation link, the application says \"Email address confirmed\"; a link already used or expired says so too, instead of silently going back to the sign-in screen."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console"],
+      "title": { "fr": "Console plus claire pour démarrer", "en": "A clearer console to get started" },
+      "text": {
+        "fr": "« Voir comme » garde ton choix par application. Les notifications ne recouvrent plus le tiroir ouvert. L'accueil porte le nom du projet, nomme les services en clair et montre le dépôt git intégré (branche, dernier envoi).",
+        "en": "\"View as\" keeps your choice per application. Notifications no longer cover the open drawer. The home page shows the project name, names services plainly and shows the built-in git repository (branch, last push)."
+      }
+    }
+  ]
+}
