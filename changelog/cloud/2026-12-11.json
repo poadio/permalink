@@ -40,6 +40,21 @@
         "fr": "Un projet créé sur poad.io reçoit tout de suite un premier commit à ton nom, avec son dossier poad/ de départ : tu peux le cloner aussitôt. Rien n’est déployé. Créé depuis ton dossier avec poad cloud create, le dépôt attend ton premier poad deploy pour garder ton histoire ; relié ensuite à un dossier qui a déjà son histoire, ton premier poad deploy remplace ce seul commit. Un projet plus ancien sans commit reçoit le sien à sa prochaine mise à jour d’engine.",
         "en": "A project created on poad.io gets a first commit in your name right away, with its starting poad/ folder: you can clone it at once. Nothing is deployed. Created from your folder with poad cloud create, the repository waits for your first poad deploy to keep your history; linked later to a folder that already has its history, your first poad deploy replaces that single commit. An older project without a commit gets its own at its next engine update."
       }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Ton organisation personnelle",
+        "en": "Your personal organization"
+      },
+      "text": {
+        "fr": "Chaque compte a maintenant son organisation personnelle (« Ton nom · Compte personnel ») et tes projets y sont rangés, sans rien changer à tes accès. Le fil d’Ariane affiche « Organisation › projet › branche », et la limite de projets actifs se compte par organisation. Créer d’autres organisations et y inviter des membres viendra ensuite.",
+        "en": "Every account now has its personal organization (“Your name · Personal account”) and your projects are filed in it, with no change to your access. The breadcrumb shows “Organization › project › branch”, and the active-project limit is counted per organization. Creating other organizations and inviting members comes next."
+      }
     }
   ]
 }
