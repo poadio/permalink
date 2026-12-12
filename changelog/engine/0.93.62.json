@@ -1,0 +1,42 @@
+{
+  "version": "0.93.62",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Une scène 3D liée à tes données",
+    "en": "A 3D scene bound to your data"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Scène 3D",
+        "en": "3D scene"
+      },
+      "text": {
+        "fr": "Nouveau composant « Scène 3D » dans le designer : chaque ligne d’un store devient un objet (un modèle .glb du Stockage ou une forme simple : boîte, sphère, cylindre, cône, plan), placé par ses colonnes x, y, z, avec rotation, échelle, couleur et animation. Modifier la ligne déplace l’objet ; un clic sur un objet lance tes actions (event.row, event.label). Ciel, ombres, grille et caméra se règlent dans Propriétés ; « Recentrer » et « Capture » se commandent depuis un bouton.",
+        "en": "New “3D scene” component in the designer: each row of a store becomes an object (a .glb model from Storage or a simple shape: box, sphere, cylinder, cone, plane), placed by its x, y, z columns, with rotation, scale, colour and animation. Changing the row moves the object; clicking an object runs your actions (event.row, event.label). Sky, shadows, grid and camera are set in Properties; “Recenter” and “Screenshot” can be triggered from a button."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "logs"
+      ],
+      "title": {
+        "fr": "Un modèle 3D illisible se voit dans les journaux",
+        "en": "An unreadable 3D model shows up in the logs"
+      },
+      "text": {
+        "fr": "Si un modèle ne se charge pas, l’objet est dessiné par sa forme, la scène affiche « 1 modèle illisible » et une ligne app_scene3d_model_error arrive dans poad logs, avec l’objet et la raison (introuvable, accès refusé, format).",
+        "en": "If a model does not load, the object is drawn with its shape, the scene shows “1 unreadable model” and an app_scene3d_model_error line reaches poad logs, with the object and the reason (not found, access denied, format)."
+      }
+    }
+  ]
+}

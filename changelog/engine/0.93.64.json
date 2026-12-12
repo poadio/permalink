@@ -1,0 +1,26 @@
+{
+  "version": "0.93.64",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les liaisons de la Scène 3D acceptées partout",
+    "en": "3D scene bindings accepted everywhere"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "title": {
+        "fr": "Liaisons de la Scène 3D enregistrées",
+        "en": "3D scene bindings saved"
+      },
+      "text": {
+        "fr": "Les liaisons propres à la Scène 3D (modèle, forme, position, rotation, échelle, animation) sont acceptées à l’enregistrement d’une page et nommées dans le panneau Données.",
+        "en": "The 3D scene’s own bindings (model, shape, position, rotation, scale, animation) are accepted when a page is saved and named in the Data panel."
+      }
+    }
+  ]
+}

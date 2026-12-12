@@ -1,0 +1,57 @@
+{
+  "version": "0.93.66",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Fusion intelligente : moins de conflits, et tu choisis en un clic",
+    "en": "Smart merge: fewer conflicts, and you choose in one click"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "mcp",
+        "cli"
+      ],
+      "title": {
+        "fr": "Fusion intelligente des fichiers de poad",
+        "en": "Smart merge of poad files"
+      },
+      "text": {
+        "fr": "Fusionner une branche (en local ou sur poad.io) comprend maintenant tes pages, tes composants et tes réglages : deux personnes qui changent deux propriétés différentes du même bouton, ou deux clés voisines d’une source, ne sont plus en conflit. Un conflit ne reste que si la même propriété du même objet a changé des deux côtés ; il s’affiche par objet (« button3 · label : « Enregistrer » ici · « Valider » là ») et tu gardes la tienne ou la leur, sans éditer de fichier. Les migrations de ta branche numérotées avant la dernière de la cible passent après elle, jamais une migration déjà appliquée.",
+        "en": "Merging a branch (locally or on poad.io) now understands your pages, components and settings: two people changing two different properties of the same button, or two neighbouring keys of a source, are no longer in conflict. A conflict remains only when the same property of the same object changed on both sides; it is shown by object (“button3 · label: “Save” here · “Confirm” there”) and you keep yours or theirs, without editing a file. Migrations of your branch numbered before the last one of the target move after it, never one already applied."
+      },
+      "action": {
+        "fr": "Mets à jour l’engine du projet (console › Paramètres) ; CLI : npm i -g poad pour poad merge --mine | --theirs.",
+        "en": "Update the project engine (console › Settings); CLI: npm i -g poad for poad merge --mine | --theirs."
+      },
+      "slug": "fusion-intelligente",
+      "page": {
+        "what": {
+          "fr": "Quand ta branche et main ont toutes deux changé la même page, poad fusionne composant par composant et propriété par propriété ; seuls les vrais désaccords te sont demandés.",
+          "en": "When your branch and main both changed the same page, poad merges component by component and property by property; only real disagreements are asked of you."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Git › Fusionner : l’aperçu liste ce qui a été fusionné seul et les migrations renumérotées.",
+            "Pour chaque conflit, choisis « La mienne » ou « La leur ».",
+            "« Fusionner » s’active quand chaque conflit a son choix ; rien ne change avant.",
+            "Depuis le terminal : poad merge <branche> --mine (ou --theirs) ; depuis ton assistant, il te pose la question."
+          ],
+          "en": [
+            "Open Git › Merge: the preview lists what was merged automatically and the renumbered migrations.",
+            "For each conflict, choose “Mine” or “Theirs”.",
+            "“Merge” turns on once each conflict has its choice; nothing changes before.",
+            "From the terminal: poad merge <branch> --mine (or --theirs); from your assistant, it asks you."
+          ]
+        },
+        "doc": "depot-git",
+        "why": {
+          "fr": "Travailler à plusieurs sur les mêmes pages sans passer par un éditeur de conflits git.",
+          "en": "Work together on the same pages without going through a git conflict editor."
+        }
+      }
+    }
+  ]
+}

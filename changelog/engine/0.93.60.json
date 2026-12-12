@@ -1,0 +1,49 @@
+{
+  "version": "0.93.60",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les boîtes de dialogue ont un contenu",
+    "en": "Dialogs have content"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Superpositions : dialogue, panneau latéral, bulle d’aide",
+        "en": "Overlays: dialog, side panel, help popover"
+      },
+      "text": {
+        "fr": "Au-dessus du canevas, une rangée d’onglets : « Page », puis chaque boîte de dialogue, panneau latéral ou bulle d’aide, et « + » pour en ajouter. Un onglet ouvre la superposition sur un voile, avec sa propre grille : tu y poses des champs liés aux stores de la page, comme sur la page. Ses réglages et son pied de boutons (« Fermer », « Enregistrer »…, chacun avec « Que faire ? ») sont dans Propriétés.",
+        "en": "Above the canvas, a row of tabs: “Page”, then each dialog, side panel or help popover, and “+” to add one. A tab opens the overlay on a veil, with its own grid: you place fields bound to the page stores there, like on the page. Its settings and its footer of buttons (“Close”, “Save”…, each with “What to do?”) are in Properties."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Une boîte de dialogue vide n’affiche plus rien",
+        "en": "An empty dialog shows nothing anymore"
+      },
+      "text": {
+        "fr": "Dans l’application publiée, une superposition montre son contenu et son pied ; vide, elle n’affiche plus « pas encore de contenu ». Seul le designer dit où déposer. Les superpositions d’avant restent valides, avec un contenu vide.",
+        "en": "In the published app, an overlay shows its content and footer; empty, it no longer says “no content yet”. Only the designer says where to drop. Older overlays stay valid, with empty content."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "L’assistant remplit les superpositions",
+        "en": "The assistant fills overlays"
+      },
+      "text": {
+        "fr": "front_place_component pose un composant dans une superposition (into: { overlay, part: grid | footer }) et front_list en rend le contenu et le pied. Un nom ne sert qu’une fois dans la page, superpositions comprises ; chaque refus part au journal (front_overlay_refused).",
+        "en": "front_place_component places a component in an overlay (into: { overlay, part: grid | footer }) and front_list returns its content and footer. A name is used once in the page, overlays included; each refusal is logged (front_overlay_refused)."
+      }
+    }
+  ]
+}

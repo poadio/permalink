@@ -1,0 +1,26 @@
+{
+  "version": "0.93.68",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Scène 3D : le clic et le téléphone",
+    "en": "3D scene: clicks and phones"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Scène 3D : clic et petit écran",
+        "en": "3D scene: click and small screens"
+      },
+      "text": {
+        "fr": "Un clic sur un objet rend bien sa ligne courante (les champs liés la montrent) et lance tes actions une seule fois. Sur téléphone, la scène garde la hauteur de sa case au lieu de disparaître. Dans poad logs, la ligne app_scene3d_model_error porte le chemin du modèle dans model_path.",
+        "en": "Clicking an object now really makes its row current (bound fields show it) and runs your actions only once. On phones, the scene keeps its cell’s height instead of disappearing. In poad logs, the app_scene3d_model_error line carries the model path in model_path."
+      }
+    }
+  ]
+}
