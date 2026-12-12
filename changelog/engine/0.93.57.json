@@ -1,0 +1,49 @@
+{
+  "version": "0.93.57",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les actions deviennent des étapes, réglées une à une",
+    "en": "Actions become steps, set one by one"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Des étapes reliées, un « + » entre chacune",
+        "en": "Linked steps, a “+” between each"
+      },
+      "text": {
+        "fr": "En haut, ce qui déclenche (« Clic sur button3 »), puis les étapes en colonne. Le « + » ouvre « Que faire ? » : sur un élément de la page, montrer à l’utilisateur, le serveur, déroulement, avec une recherche. Les branches Oui/Non d’un « Si » sont côte à côte, « En cas d’erreur » se met sous l’étape, et tu glisses une étape pour la déplacer. Un clic sur une étape ouvre son réglage à droite, avec ses libellés et, pour une requête, ses arguments en tableau.",
+        "en": "At the top, what triggers it (“Click on button3”), then the steps in a column. The “+” opens “What to do?”: on an element of the page, show the user, the server, flow control, with a search. The Yes/No branches of an “If” sit side by side, “On error” goes under the step, and you drag a step to move it. Clicking a step opens its settings on the right, with labels and, for a query, its arguments in a table."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "Résultat dans un store, bouton occupé, Arrêter ici, Attendre",
+        "en": "Result in a store, busy button, Stop here, Wait"
+      },
+      "text": {
+        "fr": "La réponse d’une requête se range dans un champ d’un store Local, choisi dans une liste. Pendant l’appel, le bouton qui l’a lancé est désactivé avec un indicateur. Deux nouvelles étapes : Arrêter ici et Attendre.",
+        "en": "A query’s answer goes into a field of a Local store, picked from a list. During the call, the button that started it is disabled with an indicator. Two new steps: Stop here and Wait."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Tes anciennes actions sont gardées",
+        "en": "Your old actions are kept"
+      },
+      "text": {
+        "fr": "Les anciennes options (si réussi, notification, relire, condition) s’affichent en étapes, sans rien perdre, et ne sont réécrites qu’à ta première modification. Une étape incomplète est signalée et rien n’est enregistré avant qu’elle le soit.",
+        "en": "The old options (on success, notification, reload, condition) show as steps, with nothing lost, and are only rewritten at your first change. An incomplete step is flagged and nothing is saved until it is complete."
+      }
+    }
+  ]
+}
