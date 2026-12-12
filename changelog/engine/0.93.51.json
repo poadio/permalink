@@ -1,0 +1,25 @@
+{
+  "version": "0.93.51",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Des processus plus faciles à reconnaître",
+    "en": "Processes that are easier to recognise"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "Chaque processus de la base porte son nom",
+        "en": "Every database process carries its name"
+      },
+      "text": {
+        "fr": "Quand tu regardes les processus de ton projet (par exemple avec docker top), ceux de l'accès aux données s'affichent tous sous le nom poad-data, au lieu d'un nom générique. Rien d'autre ne change.",
+        "en": "When you look at your project's processes (for example with docker top), those of data access all show as poad-data instead of a generic name. Nothing else changes."
+      }
+    }
+  ]
+}
