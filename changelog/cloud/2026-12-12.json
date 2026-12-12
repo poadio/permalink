@@ -47,6 +47,21 @@
       }
     },
     {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Tous tes projets sur une page",
+        "en": "All your projects on one page"
+      },
+      "text": {
+        "fr": "« Vos projets » montre d’abord toutes tes organisations : ton espace personnel puis chacune des autres, avec ses projets allumés et en pause. La limite des projets allumés n’est dite qu’une fois, en haut. Choisis une organisation dans le sélecteur pour ne voir que la sienne.",
+        "en": "“Your projects” now opens on all your organizations: your personal space first, then each of the others, with their running and paused projects. The running-project limit is shown once, at the top. Pick an organization in the switcher to see only its projects."
+      }
+    },
+    {
       "type": "improved",
       "scope": "cloud",
       "areas": [
