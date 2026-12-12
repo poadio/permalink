@@ -1,0 +1,23 @@
+{
+  "version": "0.93.46",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Un store Local pas encore rempli : un conseil, plus une erreur",
+    "en": "A Local store not filled yet: a tip, no longer an error"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "Le designer te dit comment remplir ton store",
+        "en": "The designer tells you how to fill your store"
+      },
+      "text": {
+        "fr": "Un store Local lu par un texte mais que rien ne remplit encore n’affiche plus de bandeau ni de pastille rouges : un encadré d’information donne l’écriture exacte (stores.store1.set(\"value\", …)), un bouton « Écrire dans button1 · click » qui ouvre l’évènement, ou propose de lier un champ de saisie ou de donner une valeur par défaut. Il disparaît dès que ton code le remplit. Ton assistant reçoit le même conseil.",
+        "en": "A Local store read by a text but not filled yet no longer shows a red banner or dot: an info box gives the exact write (stores.store1.set(\"value\", …)), a “Write in button1 · click” button that opens the event, or suggests binding an input or giving a default value. It goes away as soon as your code fills it. Your assistant gets the same tip."
+      }
+    }
+  ]
+}
