@@ -1,0 +1,36 @@
+{
+  "version": "0.93.59",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Toutes les actions se dessinent en flow",
+    "en": "All actions are drawn as a flow"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": {
+        "fr": "Évènements de l’application en flow",
+        "en": "Application events as a flow"
+      },
+      "text": {
+        "fr": "Dans Applications › Évènements, les évènements de l’application (démarrage, connexion ou déconnexion, réseau, erreur) ont la même colonne d’étapes que ceux d’une page : « Quand · Démarrage de l’application », un « + » entre les étapes, « Que faire ? » et le réglage à droite.",
+        "en": "In Applications › Events, application events (start, sign-in or sign-out, network, error) get the same column of steps as a page’s: “When · Application start”, a “+” between steps, “What to do?” and settings on the right."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Évènements des champs d’un store dans le panneau",
+        "en": "Store field events in the panel"
+      },
+      "text": {
+        "fr": "« Vérifier la valeur » et « Valeur changée » d’un champ s’ouvrent dans le panneau d’évènements, comme ceux d’un composant ; les champs du store sont listés à gauche, avec leur nombre d’étapes. L’ancien éditeur en cartes est retiré.",
+        "en": "“Check the value” and “Value changed” of a field open in the events panel, like a component’s; the store’s fields are listed on the left, with their number of steps. The old card editor is removed."
+      }
+    }
+  ]
+}
