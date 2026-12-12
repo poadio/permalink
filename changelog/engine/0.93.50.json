@@ -1,0 +1,23 @@
+{
+  "version": "0.93.50",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "La complétion du code suit ta page, panneau ouvert",
+    "en": "Code completion follows your page, panel open"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "ui. propose tous tes composants et tes stores",
+        "en": "ui. offers all your components and stores"
+      },
+      "text": {
+        "fr": "Dans le code d’un évènement, « ui. » et « stores. » pouvaient ne proposer que les composants présents à la première ouverture du panneau. Chaque composant ou store ajouté, renommé ou supprimé apparaît désormais aussitôt dans la complétion, et une ancienne version des types ne reste plus en place.",
+        "en": "In an event’s code, “ui.” and “stores.” could offer only the components present when the panel was first opened. Every component or store you add, rename or delete now shows up in completion at once, and an old version of the types no longer lingers."
+      }
+    }
+  ]
+}
