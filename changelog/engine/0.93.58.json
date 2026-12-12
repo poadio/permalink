@@ -1,0 +1,49 @@
+{
+  "version": "0.93.58",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Le type à droite dans les listes, et le panneau d’évènements se ferme d’un clic à côté",
+    "en": "The type on the right in lists, and the events panel closes with a click outside"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Un store « Locale » peut de nouveau changer de source",
+        "en": "A “Local” store can change source again"
+      },
+      "text": {
+        "fr": "Une fois la source d’un store mise sur « Locale », on ne pouvait plus repasser à Table, Vue ou Fonction. C’est réparé dans tous les sens, et ses champs déclarés partent avec la Locale. Tant que l’objet n’est pas choisi, un message dit que rien n’est encore enregistré.",
+        "en": "Once a store’s source was set to “Local”, it could no longer go back to Table, View or Function. Fixed in every direction, and its declared fields go away with the Local source. Until the object is picked, a message says nothing is saved yet."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Un clic à côté ferme le panneau d’évènements",
+        "en": "A click outside closes the events panel"
+      },
+      "text": {
+        "fr": "Comme Échap : un clic sur la barre du haut, la palette ou une zone vide de la bande ferme le panneau. Un clic sur un composant de la bande montre toujours ses évènements ; les listes, « Que faire ? » et les confirmations ouvertes depuis le panneau le laissent ouvert.",
+        "en": "Like Escape: a click on the top bar, the palette or an empty area of the strip closes the panel. A click on a component of the strip still shows its events; lists, “What to do?” and confirmations opened from the panel keep it open."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": {
+        "fr": "Le type à droite, en petites majuscules",
+        "en": "The type on the right, in small capitals"
+      },
+      "text": {
+        "fr": "Dans les listes de champs et de colonnes, le nom est à gauche et son type à droite, discret, dans la liste comme dans le champ choisi : plus de « value · text ». Les champs Store et Champ ont la même largeur, et l’indication devient « Liée à store1.value · vide : montre « Texte » ».",
+        "en": "In field and column lists, the name is on the left and its type on the right, discreet, in the list as in the chosen field: no more “value · text”. The Store and Field inputs have the same width, and the hint becomes “Bound to store1.value · empty: shows “Text””."
+      }
+    }
+  ]
+}
