@@ -2,15 +2,20 @@
   "version": "0.93.70",
   "date": "2026-12-13",
   "title": {
-    "fr": "Canevas de panneaux et diagrammes",
-    "en": "Panel canvas and diagrams"
+    "fr": "Canevas, diagrammes et code commun des fonctions",
+    "en": "Canvas, diagrams and shared function code"
   },
   "entries": [
     {
       "type": "new",
       "scope": "both",
-      "areas": ["designer"],
-      "title": { "fr": "Canevas de panneaux chaînés", "en": "Chained panel canvas" },
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Canevas de panneaux chaînés",
+        "en": "Chained panel canvas"
+      },
       "text": {
         "fr": "Un nouveau composant pose des panneaux reliés par des fils, à la façon de ComfyUI : une ligne du store = un panneau, ses fils viennent d’un second store. Glisser un panneau enregistre sa position, tirer un fil crée une ligne.",
         "en": "A new component lays out panels joined by wires, ComfyUI style: one store row = one panel, wires come from a second store. Dragging a panel saves its position, drawing a wire creates a row."
@@ -19,11 +24,49 @@
     {
       "type": "new",
       "scope": "both",
-      "areas": ["designer"],
-      "title": { "fr": "Diagrammes mis en page tout seuls", "en": "Self-arranging diagrams" },
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Diagrammes mis en page tout seuls",
+        "en": "Self-arranging diagrams"
+      },
       "text": {
         "fr": "Le composant Diagramme dessine depuis vos tables un organigramme, un schéma de données, un logigramme, un diagramme d’états ou un réseau, rangés automatiquement. Un clic sur un nœud le sélectionne et met en avant ses voisins.",
         "en": "The Diagram component draws an org chart, a data model, a flowchart, a state diagram or a network from your tables, arranged automatically. Clicking a node selects it and highlights its neighbours."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "functions",
+        "console",
+        "mcp",
+        "logs"
+      ],
+      "title": {
+        "fr": "Code commun et middleware dans l’écran Fonctions",
+        "en": "Shared code and middleware in the Functions screen"
+      },
+      "text": {
+        "fr": "Les fichiers de poad/functions/_shared ont leur entrée « Code commun » : onglets, sous-dossiers, nouveau fichier, renommer, supprimer, et « Utilisé par » pour voir quelles fonctions les importent. Le middleware commun a son entrée « Middleware ». Dans l’éditeur d’une fonction, import … from '../_shared/…' n’est plus souligné en rouge : types, complétion, et Cmd/Ctrl + clic (ou F12) ouvre le fichier. Enregistrer un fichier commun reconstruit les fonctions qui l’importent et la console les nomme ; chaque enregistrement devient un commit, en local comme sur poad.io. Dans poad logs : event=functions_shared_saved. Ton assistant y accède aussi par l’outil MCP function_shared.",
+        "en": "Files in poad/functions/_shared get their own “Shared code” entry: tabs, subfolders, new file, rename, delete, and “Used by” to see which functions import them. The shared middleware gets a “Middleware” entry. In a function’s editor, import … from '../_shared/…' is no longer underlined in red: types, completion, and Cmd/Ctrl + click (or F12) opens the file. Saving a shared file rebuilds the functions that import it and the console names them; each save becomes a commit, locally and on poad.io. In poad logs: event=functions_shared_saved. Your assistant reaches it too, through the function_shared MCP tool."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Bouton Enregistrer sur téléphone",
+        "en": "Save button on phones"
+      },
+      "text": {
+        "fr": "Sur un petit écran, les boutons des fenêtres de code passent à la ligne : Enregistrer ne sort plus de l’écran.",
+        "en": "On small screens, code window buttons wrap: Save no longer slips off screen."
       }
     }
   ]
