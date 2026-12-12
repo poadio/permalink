@@ -9,7 +9,11 @@
     {
       "type": "fixed",
       "scope": "cloud",
-      "areas": ["console", "hosting", "mcp"],
+      "areas": [
+        "console",
+        "hosting",
+        "mcp"
+      ],
       "title": {
         "fr": "Charger une branche ne revient plus en silence sur main",
         "en": "Loading a branch no longer silently falls back to main"
@@ -18,6 +22,22 @@
         "fr": "Après « Charger dans… », la console t’emmène sur poad.io, qui suit les vraies étapes (sauvegarde, copie de la base, fichiers, migrations, déploiement, démarrage, vérification) avec leur durée, puis rouvre la console sur la branche chargée. Si une étape échoue, tu vois laquelle, pourquoi, l’état exact laissé et la sauvegarde faite avant. La production ne redémarre plus qu’une fois, et ta liste de projets affiche « Chargement de <branche>… » au lieu d’un projet qui ne répond pas. L’écran Git marque comme production la branche réellement servie, et ton assistant suit le même avancement.",
         "en": "After “Load into…”, the console takes you to poad.io, which follows the real steps (backup, database copy, files, migrations, deploy, start, check) with their duration, then reopens the console on the loaded branch. If a step fails, you see which one, why, the exact state left and the backup taken first. Production now restarts only once, and your project list shows “Loading <branch>…” instead of a project that does not answer. The Git screen marks as production the branch actually served, and your assistant follows the same progress."
       }
+    },
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "Téléchargement plus léger : moitié moins de poids",
+        "en": "Lighter download: half the weight"
+      },
+      "text": {
+        "fr": "L'image de l'engine se télécharge deux fois plus vite : 0,60 Go au lieu de 1,34 Go sur Intel/AMD (amd64), 0,58 Go au lieu de 1,31 Go sur Apple Silicon et ARM (arm64). Elle prend aussi moins de place sur ton disque (1,65 Go de couches au lieu de 3,12 Go sur arm64). Rien ne change à l'usage : mêmes extensions Postgres, mêmes services, même temps de démarrage.",
+        "en": "The engine image downloads twice as fast: 0.60 GB instead of 1.34 GB on Intel/AMD (amd64), 0.58 GB instead of 1.31 GB on Apple Silicon and ARM (arm64). It also takes less room on your disk (1.65 GB of layers instead of 3.12 GB on arm64). Nothing changes in use: same Postgres extensions, same services, same startup time."
+      }
     }
-  ]
+  ],
+  "since": "0.93.47"
 }
