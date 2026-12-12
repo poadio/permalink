@@ -165,6 +165,26 @@
         "fr": "Après avoir autorisé poad ou ajouté des dépôts sur GitHub, tu reviens toujours vers la console ; quand GitHub ne peut pas te renvoyer (réglages d’une installation déjà faite), une page te dit de revenir sur l’onglet de la console, où la liste s’est déjà mise à jour.",
         "en": "After authorizing poad or adding repositories on GitHub, you always come back to the console; when GitHub cannot send you back (settings of an existing installation), a page tells you to go back to the console tab, where the list has already refreshed."
       }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Charger une branche se suit pas à pas",
+        "en": "Loading a branch, step by step"
+      },
+      "text": {
+        "fr": "Quand tu charges une branche dans ta production ou un environnement de travail, poad.io te montre chaque étape avec sa durée (sauvegarde, copie de la base, fichiers, migrations, déploiement, démarrage, vérification), puis te rouvre la console sur la branche. En cas d’échec, tu vois l’étape, la raison, l’état exact laissé et la sauvegarde faite avant. Ta liste de projets affiche « Chargement de <branche>… » au lieu d’un projet qui ne répond pas, et la production ne redémarre qu’une fois.",
+        "en": "When you load a branch into production or a work environment, poad.io shows every step with its duration (backup, database copy, files, migrations, deploy, start, check), then reopens the console on the branch. If it fails, you see the step, the reason, the exact state left and the backup taken first. Your project list shows “Loading <branch>…” instead of a project that does not answer, and production restarts only once."
+      },
+      "action": {
+        "fr": "Mets ton projet à jour (engine 0.93.48) pour que la console t’y emmène.",
+        "en": "Update your project (engine 0.93.48) so the console takes you there."
+      }
     }
   ]
 }
