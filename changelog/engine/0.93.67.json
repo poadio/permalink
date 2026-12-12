@@ -1,0 +1,36 @@
+{
+  "version": "0.93.67",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Aligner la valeur d’un champ",
+    "en": "Align a field’s value"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Alignement : à gauche, centré ou à droite",
+        "en": "Alignment: left, center or right"
+      },
+      "text": {
+        "fr": "Champ texte, zone de texte, nombre, mot de passe, saisie masquée, date, liste déroulante et saisie avec suggestions ont une propriété « Alignement » dans le designer. Le nombre reste à droite par défaut, les autres à gauche : rien ne bouge dans tes applications. En arabe, l’alignement suit le sens d’écriture.",
+        "en": "Text field, text area, number, password, masked input, date, select and combo box get an “Alignment” property in the designer. Numbers stay on the right by default, the others on the left: nothing moves in your applications. In Arabic, alignment follows the writing direction."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "align dans la bibliothèque et en code",
+        "en": "align in the library and in code"
+      },
+      "text": {
+        "fr": "Les champs de @poadio/ui acceptent align (start, center, end) en Angular, React, Vue et composants web ; dans une application, ui.champ1.align = \"center\" change l’alignement en code, et l’assistant (MCP) connaît la propriété.",
+        "en": "@poadio/ui fields accept align (start, center, end) in Angular, React, Vue and web components; in an application, ui.field1.align = \"center\" changes the alignment in code, and the assistant (MCP) knows the property."
+      }
+    }
+  ]
+}
