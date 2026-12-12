@@ -1,0 +1,30 @@
+{
+  "version": "0.93.70",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Canevas de panneaux et diagrammes",
+    "en": "Panel canvas and diagrams"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Canevas de panneaux chaînés", "en": "Chained panel canvas" },
+      "text": {
+        "fr": "Un nouveau composant pose des panneaux reliés par des fils, à la façon de ComfyUI : une ligne du store = un panneau, ses fils viennent d’un second store. Glisser un panneau enregistre sa position, tirer un fil crée une ligne.",
+        "en": "A new component lays out panels joined by wires, ComfyUI style: one store row = one panel, wires come from a second store. Dragging a panel saves its position, drawing a wire creates a row."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Diagrammes mis en page tout seuls", "en": "Self-arranging diagrams" },
+      "text": {
+        "fr": "Le composant Diagramme dessine depuis vos tables un organigramme, un schéma de données, un logigramme, un diagramme d’états ou un réseau, rangés automatiquement. Un clic sur un nœud le sélectionne et met en avant ses voisins.",
+        "en": "The Diagram component draws an org chart, a data model, a flowchart, a state diagram or a network from your tables, arranged automatically. Clicking a node selects it and highlights its neighbours."
+      }
+    }
+  ]
+}
