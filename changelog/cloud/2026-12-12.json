@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "title": {
+    "fr": "GitHub ne te laisse plus en plan",
+    "en": "GitHub no longer leaves you stranded"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["hosting"],
+      "title": {
+        "fr": "Retour automatique de GitHub vers la console",
+        "en": "Automatic return from GitHub to the console"
+      },
+      "text": {
+        "fr": "Après avoir autorisé poad ou ajouté des dépôts sur GitHub, tu reviens toujours vers la console ; quand GitHub ne peut pas te renvoyer (réglages d’une installation déjà faite), une page te dit de revenir sur l’onglet de la console, où la liste s’est déjà mise à jour.",
+        "en": "After authorizing poad or adding repositories on GitHub, you always come back to the console; when GitHub cannot send you back (settings of an existing installation), a page tells you to go back to the console tab, where the list has already refreshed."
+      }
+    }
+  ]
+}
