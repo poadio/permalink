@@ -1,0 +1,49 @@
+{
+  "version": "0.93.49",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Une seule connexion SMTP, des contrôles du code aussi sur poad.io",
+    "en": "One SMTP connection, code checks on poad.io too"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": ["cli", "console"],
+      "title": {
+        "fr": "poad setup mail=smtp règle la même connexion que l’écran E-mails",
+        "en": "poad setup mail=smtp sets the same connection as the E-mails screen"
+      },
+      "text": {
+        "fr": "Le serveur SMTP réglé en ligne de commande est désormais la connexion SMTP que montre l’écran E-mails : une seule source, versionnée dans poad/credentials/manifest.json, le mot de passe au coffre. Si le projet tourne, c’est appliqué tout de suite. Un ancien réglage [smtp] de config.toml est converti au prochain poad start (CLI 2.81.53).",
+        "en": "The SMTP server set from the command line is now the SMTP connection shown in the E-mails screen: one source, versioned in poad/credentials/manifest.json, the password in the vault. If the project is running, it applies at once. An old [smtp] setting in config.toml is converted at the next poad start (CLI 2.81.53)."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "mcp"],
+      "title": {
+        "fr": "Avant la mise en production : une section Code",
+        "en": "Before production: a Code section"
+      },
+      "text": {
+        "fr": "Sur poad.io, l’écran Avant la mise en production montre aussi les contrôles du code (RLS, migrations, surface de l’API), comme en local, dans une section à part qui ne bloque jamais le déploiement. Ton assistant les reçoit aussi.",
+        "en": "On poad.io, the Before production screen also shows the code checks (RLS, migrations, API surface), as locally, in a separate section that never blocks the deployment. Your assistant gets them too."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console"],
+      "title": {
+        "fr": "« Connexion » partout, champs nombre unifiés",
+        "en": "“Connection” everywhere, unified number fields"
+      },
+      "text": {
+        "fr": "Le mot « credential » disparaît de la console et des messages : on parle de connexion. Tous les champs nombre (réglages d’authentification, flows, sources, tables) utilisent le même composant, validé à Entrée ou en quittant le champ. Le nom du projet revient en petit sous le titre de l’accueil.",
+        "en": "The word “credential” is gone from the console and its messages: it is a connection. Every number field (authentication settings, flows, sources, tables) uses the same component, applied on Enter or when leaving the field. The project name is back, small, under the home title."
+      }
+    }
+  ]
+}
