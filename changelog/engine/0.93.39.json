@@ -1,0 +1,41 @@
+{
+  "version": "0.93.39",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Une base par branche, sur ta machine",
+    "en": "One database per branch, on your machine"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["cli", "database", "storage"],
+      "title": {
+        "fr": "Charger une branche dans ton environnement local",
+        "en": "Load a branch into your local environment"
+      },
+      "text": {
+        "fr": "Chaque branche git de ton projet peut avoir sa propre base, ses fichiers et ses files d’attente. « poad branch create » crée la branche depuis main et te propose de la charger ; « poad branch load » charge une branche existante : sa base part d’une copie de celle de main, faite en un instant par le disque sur Mac, et tu retrouves ses données à chaque fois que tu la recharges. « poad branch list » montre ce qui est chargé et la place prise, « poad branch reset » repart de zéro. git checkout ne change rien tout seul : c’est toi qui charges.",
+        "en": "Each git branch of your project can have its own database, files and queues. “poad branch create” creates the branch from main and offers to load it; “poad branch load” loads an existing branch: its database starts as a copy of main’s, made instantly by the disk on a Mac, and you find its data again each time you load it. “poad branch list” shows what is loaded and the room it takes, “poad branch reset” starts over. git checkout changes nothing by itself: you load."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI pour t’en servir (2.81.45 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI to use it (2.81.45 or later): npm i -g poad@latest"
+      }
+    },
+    {
+      "type": "new",
+      "scope": "local",
+      "areas": ["cli", "database", "mcp"],
+      "title": {
+        "fr": "Jamais de migration sur la base d’une autre branche",
+        "en": "Never a migration on the database of another branch"
+      },
+      "text": {
+        "fr": "Si ton code est sur une branche et ta base locale sur une autre, poad te le dit au démarrage et dans poad status, et refuse d’appliquer les migrations, en te donnant la commande à lancer. Ton assistant le voit aussi par le MCP, avec la branche chargée.",
+        "en": "When your code is on one branch and your local database on another, poad tells you at start and in poad status, and refuses to apply migrations, giving you the command to run. Your assistant sees it too through MCP, with the loaded branch."
+      }
+    }
+  ]
+}
