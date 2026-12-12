@@ -1,0 +1,24 @@
+{
+  "version": "0.93.37",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Connecter GitHub en un clic",
+    "en": "Connect GitHub in one click"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "maturity": "preview",
+      "scope": "cloud",
+      "areas": ["console", "hosting", "mcp"],
+      "title": {
+        "fr": "Connecter GitHub : autoriser, choisir un dépôt, c’est tout",
+        "en": "Connect GitHub: authorize, pick a repository, done"
+      },
+      "text": {
+        "fr": "Dans Réglages › Git, « Connecter GitHub » ouvre l’écran d’autorisation de GitHub et te ramène aussitôt dans la console, devant la liste de tous tes dépôts (avec une recherche) : choisis-en un, « Connecter ». Un dépôt manque ? « Ajouter un dépôt » ouvre GitHub dans un nouvel onglet ; reviens dans la console, la liste se met à jour seule. Plus de choix de compte à faire avant : le compte se lit dans le nom du dépôt.",
+        "en": "In Settings › Git, “Connect GitHub” opens GitHub’s authorization screen and brings you straight back to the console, in front of the list of all your repositories (with search): pick one, “Connect”. A repository is missing? “Add a repository” opens GitHub in a new tab; come back to the console and the list refreshes by itself. No account to choose beforehand: the account shows in the repository name."
+      }
+    }
+  ]
+}
