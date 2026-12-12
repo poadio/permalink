@@ -1,0 +1,36 @@
+{
+  "version": "0.93.55",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Supprime un évènement en un clic, et des listes plus lisibles",
+    "en": "Delete an event in one click, and clearer lists"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Supprimer un gestionnaire d’évènement",
+        "en": "Delete an event handler"
+      },
+      "text": {
+        "fr": "Une corbeille apparaît au survol d’un évènement réglé, dans les propriétés comme dans le grand panneau, et sur chaque ligne de l’écran Évènements. Tu confirmes avant ; un gestionnaire partagé peut être détaché de ce seul évènement ou supprimé partout. Annuler (Cmd+Z ou Ctrl+Z) le remet en place.",
+        "en": "A bin shows when you hover a set event, in the properties and in the large panel, and on each row of the Events screen. You confirm first; a shared handler can be detached from this event only or deleted everywhere. Undo (Cmd+Z or Ctrl+Z) puts it back."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Listes de fonctions lisibles",
+        "en": "Readable function lists"
+      },
+      "text": {
+        "fr": "Le champ montre le nom de la fonction ; la liste donne son commentaire en petit, sans s’étaler sur le reste. Une seule entrée « Store » pour choisir une action de store : la méthode se choisit juste dessous. Les noms d’évènements ne sont plus coupés.",
+        "en": "The field shows the function’s name; the list gives its comment in small print, without spreading over the rest. A single “Store” entry to pick a store action: the method is chosen just below. Event names are no longer cut off."
+      }
+    }
+  ]
+}
