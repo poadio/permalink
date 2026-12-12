@@ -1,0 +1,27 @@
+{
+  "version": "0.93.43",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "En local, l'écran Git montre le dépôt de ton dossier",
+    "en": "Locally, the Git screen shows the repository of your folder"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": ["console", "mcp", "cli"],
+      "title": {
+        "fr": "L'historique de ton dossier, dès le premier poad start",
+        "en": "The history of your folder, from the first poad start"
+      },
+      "text": {
+        "fr": "En local, Livraison › Git montre le dépôt git de ton dossier : tout son historique (même graphe que sur poad.io, migrations comprises), tes branches et celles du remote, la branche courante, celle chargée dans ton environnement local et l'écart éventuel, ce qui est en avance ou en retard depuis ton dernier fetch, et ton remote sans jamais aucun identifiant. Un commit fait à l'instant se voit avec « Actualiser ». L'accueil dit la même branche. Le dépôt intégré et les jetons de déploiement, qui ne servaient à rien en local, n'y apparaissent plus. Ton assistant lit la même chose par le MCP.",
+        "en": "Locally, Delivery › Git shows the git repository of your folder: its whole history (same graph as on poad.io, migrations included), your branches and those of the remote, the current branch, the one loaded in your local environment and any gap, what is ahead or behind since your last fetch, and your remote without any credential. A commit made a second ago shows up with “Refresh”. The home page shows the same branch. The built-in repository and the deploy tokens, of no use locally, no longer show there. Your assistant reads the same through MCP."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.50 ou plus) : npm i -g poad@latest, puis relance poad start",
+        "en": "Update the CLI (2.81.50 or later): npm i -g poad@latest, then run poad start again"
+      }
+    }
+  ]
+}
