@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "title": {
-    "fr": "Organisations, et GitHub ne te laisse plus en plan",
-    "en": "Organizations, and GitHub no longer leaves you stranded"
+    "fr": "Organisations, environnements de travail, et GitHub ne te laisse plus en plan",
+    "en": "Organizations, work environments, and GitHub no longer leaves you stranded"
   },
   "entries": [
     {
@@ -43,6 +43,47 @@
         "why": {
           "fr": "Séparer tes projets perso de ceux d’un client ou d’une équipe, avant l’arrivée des membres et de la facturation par organisation.",
           "en": "Keep personal projects apart from a client’s or a team’s, ahead of members and per-organization billing."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "slug": "environnements-de-travail",
+      "title": {
+        "fr": "Environnements de travail et branches",
+        "en": "Work environments and branches"
+      },
+      "text": {
+        "fr": "Donne à une branche git son propre environnement : une copie de ta base prise au départ de la branche, jamais ta production. L’écran Branches de la console, le même en local et sur poad.io, montre tes branches et l’environnement qui porte chacune. La page Organisations suit les heures et le disque de tes environnements de travail du mois.",
+        "en": "Give a git branch its own environment: a copy of your database taken where the branch started, never your production. The console’s Branches screen, the same locally and on poad.io, shows your branches and the environment that runs each one. The Organizations page tracks this month’s hours and disk for your work environments."
+      },
+      "page": {
+        "what": {
+          "fr": "Un environnement de travail fait tourner une branche avec ses propres données, copiées du départ de la branche. Tu essaies tes migrations et ton code sans toucher la production.",
+          "en": "A work environment runs a branch with its own data, copied from where the branch started. You try your migrations and code without touching production."
+        },
+        "how": {
+          "fr": [
+            "Mets ton projet à jour (engine 0.93.44) depuis sa fiche.",
+            "Ouvre l’écran Branches de la console.",
+            "Sur une branche, crée son environnement : il démarre avec une copie des données du départ.",
+            "Il s’endort après 20 min sans requête et se réveille à la suivante."
+          ],
+          "en": [
+            "Update your project (engine 0.93.44) from its page.",
+            "Open the console’s Branches screen.",
+            "On a branch, create its environment: it starts with a copy of the data from the starting point.",
+            "It sleeps after 20 min without requests and wakes up on the next one."
+          ]
+        },
+        "why": {
+          "fr": "Tester une évolution avec de vraies données, sans risque pour la production. Offre Départ : 1 environnement de travail, 20 h actives et 3 Gio de disque par mois ; la production n’est jamais plafonnée.",
+          "en": "Test a change with real data, at no risk to production. Start plan: 1 work environment, 20 active hours and 3 GiB of disk per month; production is never capped."
         }
       }
     },
