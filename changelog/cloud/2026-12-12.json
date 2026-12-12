@@ -1,14 +1,106 @@
 {
   "date": "2026-12-12",
   "title": {
-    "fr": "GitHub ne te laisse plus en plan",
-    "en": "GitHub no longer leaves you stranded"
+    "fr": "Organisations, et GitHub ne te laisse plus en plan",
+    "en": "Organizations, and GitHub no longer leaves you stranded"
   },
   "entries": [
     {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "slug": "organisations",
+      "title": {
+        "fr": "Organisations",
+        "en": "Organizations"
+      },
+      "text": {
+        "fr": "Range tes projets par organisation : un sélecteur en haut de poad.io, une page Organisations pour en créer, les renommer ou supprimer celles qui sont vides, et le choix de l’organisation à la création d’un projet. Ton espace personnel s’appelle désormais « Espace personnel » et se renomme comme les autres.",
+        "en": "Group your projects by organization: a switcher at the top of poad.io, an Organizations page to create, rename or delete empty ones, and a choice of organization when you create a project. Your personal space is now called “Personal” and can be renamed like the others."
+      },
+      "page": {
+        "what": {
+          "fr": "Chaque projet appartient à une organisation. Ton espace personnel en est une ; tu peux en créer d’autres (offre Départ pour l’instant) et y déplacer tes projets.",
+          "en": "Each project belongs to an organization. Your personal space is one; you can create others (Start plan for now) and move your projects into them."
+        },
+        "how": {
+          "fr": [
+            "Ouvre le sélecteur en haut de poad.io, puis « Nouvelle organisation ».",
+            "Donne-lui un nom : il se change plus tard.",
+            "Crée un projet : l’organisation courante est proposée par défaut.",
+            "Pour déplacer un projet existant : menu « … » de sa carte, puis « Déplacer… »."
+          ],
+          "en": [
+            "Open the switcher at the top of poad.io, then “New organization”.",
+            "Give it a name: you can change it later.",
+            "Create a project: the current organization is selected by default.",
+            "To move an existing project: its card’s “…” menu, then “Move…”."
+          ]
+        },
+        "why": {
+          "fr": "Séparer tes projets perso de ceux d’un client ou d’une équipe, avant l’arrivée des membres et de la facturation par organisation.",
+          "en": "Keep personal projects apart from a client’s or a team’s, ahead of members and per-organization billing."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Le quota gratuit reste le tien",
+        "en": "The free quota stays yours"
+      },
+      "text": {
+        "fr": "L’offre Départ se compte sur l’ensemble de tes organisations : 2 projets allumés et 10 en tout, pause comprise, quel que soit leur rangement. Déplacer un projet ne change rien à ton quota.",
+        "en": "The Start plan counts across all your organizations: 2 running projects and 10 in total, paused ones included, however you group them. Moving a project leaves your quota unchanged."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Déplacer un projet relié à GitHub",
+        "en": "Moving a project linked to GitHub"
+      },
+      "text": {
+        "fr": "Si l’organisation d’arrivée n’a pas encore ton installation GitHub, poad te demande de choisir : la rattacher (recommandé, ton dépôt reste la référence) ou détacher GitHub. Rien ne change sans ton choix.",
+        "en": "If the target organization doesn’t have your GitHub installation yet, poad asks you to choose: attach it (recommended, your repository stays the source of truth) or unlink GitHub. Nothing changes until you choose."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "Organisations dans le CLI",
+        "en": "Organizations in the CLI"
+      },
+      "text": {
+        "fr": "`poad cloud orgs` liste tes organisations avec ton quota de projets, `poad cloud create --org <slug>` crée un projet directement dans l’une d’elles, et `poad cloud list` range tes projets sous le nom de leur organisation.",
+        "en": "`poad cloud orgs` lists your organizations with your project quota, `poad cloud create --org <slug>` creates a project straight in one of them, and `poad cloud list` groups your projects under their organization’s name."
+      },
+      "action": {
+        "fr": "Mets le CLI à jour : npm i -g poad",
+        "en": "Update the CLI: npm i -g poad"
+      }
+    },
+    {
       "type": "fixed",
       "scope": "cloud",
-      "areas": ["hosting"],
+      "areas": [
+        "hosting"
+      ],
       "title": {
         "fr": "Retour automatique de GitHub vers la console",
         "en": "Automatic return from GitHub to the console"
