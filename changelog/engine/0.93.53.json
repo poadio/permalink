@@ -1,0 +1,62 @@
+{
+  "version": "0.93.53",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les évènements, une case chacun et un grand panneau pour les écrire",
+    "en": "Events: one cell each and a large panel to write them"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Propriétés › Événements façon Delphi",
+        "en": "Properties › Events, Delphi style"
+      },
+      "text": {
+        "fr": "Chaque évènement du composant a sa case, toujours dans le même ordre. Une case remplie montre le nom du gestionnaire et s’il est en Actions ou en Code ; une case vide le crée d’un clic. Les évènements courants sont en tête, les autres dans un groupe replié, avec une recherche quand il y en a beaucoup.",
+        "en": "Every event of the component has its cell, always in the same order. A filled cell shows the handler’s name and whether it is in Actions or Code; an empty cell creates it in one click. Common events come first, the others in a collapsed group, with a search when there are many."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Un grand panneau pour écrire un gestionnaire",
+        "en": "A large panel to write a handler"
+      },
+      "text": {
+        "fr": "Il s’ouvre par-dessus les propriétés et laisse voir la page. Les actions se lisent comme des phrases, avec des boîtes Si / Sinon, et se réordonnent en les glissant. Survole un composant cité : il s’allume sur la page ; clique dessus : tu passes à ses évènements, avec « Retour ». Un gestionnaire partagé l’annonce. Échap referme tout tel que c’était, et un gestionnaire laissé vide disparaît.",
+        "en": "It opens over the properties and keeps the page in view. Actions read like sentences, with If / Else boxes, and are reordered by dragging. Hover a component you mention: it lights up on the page; click it: you switch to its events, with “Back”. A shared handler says so. Escape closes everything as it was, and a handler left empty goes away."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Écran Évènements de chaque application",
+        "en": "Events screen for each application"
+      },
+      "text": {
+        "fr": "Tous les gestionnaires, page par page, avec ce qui les appelle et leur type. Un clic ouvre la page sur le bon composant, panneau ouvert.",
+        "en": "Every handler, page by page, with what calls it and its type. One click opens the page on the right component, panel open."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "En-tête des propriétés aligné",
+        "en": "Properties header aligned"
+      },
+      "text": {
+        "fr": "L’icône, le nom et la corbeille sont sur une même ligne, pour tous les composants, stores et boîtes de dialogue compris.",
+        "en": "The icon, the name and the bin sit on one line, for every component, stores and dialogs included."
+      }
+    }
+  ]
+}
