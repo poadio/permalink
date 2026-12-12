@@ -1,0 +1,28 @@
+{
+  "version": "0.93.41",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les fichiers suivent tes branches",
+    "en": "Files follow your branches"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["storage", "cli"],
+      "title": {
+        "fr": "Une branche ne touche plus aux fichiers du tronc",
+        "en": "A branch no longer touches the files of the trunk"
+      },
+      "text": {
+        "fr": "Sur une branche, tu vois les fichiers de ton tronc, et ce que tu envoies, remplaces ou supprimes reste dans la branche : en revenant sur main, tes fichiers sont intacts et ceux de la branche n'y apparaissent pas. Repartir du départ ou supprimer une branche efface aussi ses fichiers, même rangés sur un stockage S3.",
+        "en": "On a branch, you see the files of your trunk, and what you upload, replace or delete stays in the branch: back on main, your files are intact and those of the branch do not show up. Starting a branch over or removing it also erases its files, even when they are kept on S3 storage."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.47 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI (2.81.47 or later): npm i -g poad@latest"
+      }
+    }
+  ]
+}
