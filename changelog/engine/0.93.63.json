@@ -1,0 +1,42 @@
+{
+  "version": "0.93.63",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Revenir à une version, historique de chaque objet",
+    "en": "Go back to a version, history of each object"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Revenir à cette version",
+        "en": "Go back to this version"
+      },
+      "text": {
+        "fr": "Dans Git › Historique, choisis un commit puis « Revenir à cette version » : un aperçu montre ce qui change, objet par objet, et les migrations gardées (la base garde les tables créées depuis). Un nouveau commit « Retour à … » remet les fichiers, l’historique reste entier. Sur poad.io, le déploiement habituel de la branche suit ; en local, refus clair si des fichiers ont changé hors console.",
+        "en": "In Git › History, pick a commit then “Go back to this version”: a preview shows what changes, object by object, and the migrations kept (the database keeps the tables created since). A new “Retour à …” commit puts the files back; the history stays whole. On poad.io, the branch’s usual deployment follows; locally, a clear refusal if files changed outside the console."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Historique d’une page, d’une fonction, d’un flow…",
+        "en": "History of a page, a function, a flow…"
+      },
+      "text": {
+        "fr": "Un bouton « Historique » sur les pages du designer, les tables, fonctions, flows et sources : les commits qui ont touché l’objet, ce qu’ils ont changé en phrases (composants, propriétés, gestionnaires) ou en diff coloré pour le code, et le retour à une version de cet objet seulement. Outils MCP : git_object_history, git_revert_preview, git_revert.",
+        "en": "A “History” button on designer pages, tables, functions, flows and sources: the commits that touched the object, what they changed in sentences (components, properties, handlers) or as a coloured diff for code, and going back to a version of that object only. MCP tools: git_object_history, git_revert_preview, git_revert."
+      }
+    }
+  ]
+}

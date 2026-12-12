@@ -1,0 +1,76 @@
+{
+  "version": "0.93.61",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Fusionner une branche depuis la console de poad.io",
+    "en": "Merge a branch from the poad.io console"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console",
+        "mcp",
+        "cli"
+      ],
+      "title": {
+        "fr": "Fusionner sur poad.io",
+        "en": "Merge on poad.io"
+      },
+      "text": {
+        "fr": "Git › Fusionner montre ce que ta branche apporte (pages, fonctions, réglages, migrations à rejouer), puis la fusionne et déploie l’environnement de la cible comme un push : tout ou rien, contrôles « Avant la mise en production » pour la production, approbation respectée. En cas de conflit, rien n’est appliqué et chaque fichier en cause est listé. Aussi avec poad merge <branche> et depuis ton assistant.",
+        "en": "Git › Merge shows what your branch brings (pages, functions, settings, migrations to replay), then merges it and deploys the target environment like a push: all or nothing, “Before going to production” checks for production, approval respected. On a conflict, nothing is applied and each file involved is listed. Also with poad merge <branch> and from your assistant."
+      },
+      "action": {
+        "fr": "Mets à jour l’engine du projet (console › Paramètres) et le CLI (npm i -g poad) pour poad merge.",
+        "en": "Update the project engine (console › Settings) and the CLI (npm i -g poad) for poad merge."
+      },
+      "slug": "fusionner-sur-poad-io",
+      "page": {
+        "what": {
+          "fr": "Tu travailles sur une branche avec son environnement ; quand c’est prêt, tu la fusionnes dans main sans quitter la console, et la production se met à jour d’un coup ou pas du tout.",
+          "en": "You work on a branch with its environment; when it is ready, you merge it into main without leaving the console, and production updates all at once or not at all."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Git › Fusionner (ou Branches › ⋯ › Fusionner) : ta branche vers main par défaut.",
+            "Lis l’aperçu : ce qui change, les migrations rejouées, l’environnement qui se déploie.",
+            "Clique sur « Fusionner dans main » : la fusion puis le déploiement se suivent étape par étape.",
+            "Ensuite, garde la branche ou « Supprimer la branche et son environnement » (tape son nom).",
+            "Code relié à GitHub, GitLab ou Bitbucket : le bouton ouvre la pull request ; le déploiement démarre quand la fusion y est poussée."
+          ],
+          "en": [
+            "Open Git › Merge (or Branches › ⋯ › Merge): your branch into main by default.",
+            "Read the preview: what changes, the migrations replayed, the environment that deploys.",
+            "Click “Merge into main”: the merge then the deploy are followed step by step.",
+            "Then keep the branch, or “Delete the branch and its environment” (type its name).",
+            "Code linked to GitHub, GitLab or Bitbucket: the button opens the pull request; the deploy starts when the merge is pushed there."
+          ]
+        },
+        "doc": "depot-git",
+        "why": {
+          "fr": "Un seul geste pour mettre une branche en production, avec les mêmes garde-fous qu’un push : rien de cassé à moitié, et tu vois avant ce qui va changer.",
+          "en": "One gesture to put a branch into production, with the same safeguards as a push: nothing half broken, and you see beforehand what will change."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Protéger main",
+        "en": "Protect main"
+      },
+      "text": {
+        "fr": "Nouveau réglage Git › Dépôt › « Push direct sur main ». Coupé, un push direct sur main est refusé avec un message clair : pousse une branche, puis fusionne-la. Il reste permis par défaut, pour que poad deploy et tes CI continuent de marcher.",
+        "en": "New setting Git › Repository › “Direct push to main”. Turned off, a direct push to main is refused with a clear message: push a branch, then merge it. It stays allowed by default, so poad deploy and your CI keep working."
+      }
+    }
+  ]
+}

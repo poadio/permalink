@@ -12,6 +12,53 @@
         "designer"
       ],
       "title": {
+        "fr": "Les boîtes de dialogue ont un contenu",
+        "en": "Dialogs have content"
+      },
+      "text": {
+        "fr": "Mets ton projet à jour (engine 0.93.60 ou plus) : au-dessus du canevas, un onglet par boîte de dialogue, panneau latéral ou bulle d’aide. Tu y poses des champs liés à tes stores, comme sur la page, et tu règles les boutons du pied (« Fermer », « Enregistrer »…) dans Propriétés.",
+        "en": "Update your project (engine 0.93.60 or later): above the canvas, one tab per dialog, side panel or help popover. You place fields bound to your stores there, like on the page, and set the footer buttons (“Close”, “Save”…) in Properties."
+      }
+    },
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "cloud",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Scène 3D",
+        "en": "3D scene"
+      },
+      "text": {
+        "fr": "Mets ton projet à jour (engine 0.93.68) : nouveau composant lié à un store, chaque ligne devient un objet (modèle .glb du Stockage ou forme simple) placé par ses colonnes x, y, z ; un clic rend sa ligne courante et lance tes actions.",
+        "en": "Update your project (engine 0.93.68): a new component bound to a store, each row becomes an object (.glb model from Storage or simple shape) placed by its x, y, z columns; a click makes its row current and runs your actions."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Revenir à une version, fusionner une branche",
+        "en": "Go back to a version, merge a branch"
+      },
+      "text": {
+        "fr": "Mets ton projet à jour : dans Git, « Revenir à cette version » et l’historique de chaque page, table, fonction ou flow. La fusion d’une branche depuis la console de poad.io devient utilisable une fois ton projet mis à jour ; la fusion intelligente (conflits tranchés objet par objet) arrive sur poad.io avec une prochaine mise à jour de l’hébergement, elle marche déjà en local.",
+        "en": "Update your project: in Git, “Go back to this version” and the history of each page, table, function or flow. Merging a branch from the poad.io console becomes usable once your project is updated; smart merge (conflicts settled object by object) comes to poad.io with an upcoming hosting update, and already works locally."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "designer"
+      ],
+      "title": {
         "fr": "Les actions se dessinent comme un flow",
         "en": "Actions are drawn as a flow"
       },
