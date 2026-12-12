@@ -1,10 +1,51 @@
 {
   "date": "2026-12-12",
   "title": {
-    "fr": "Organisations, environnements de travail, et GitHub ne te laisse plus en plan",
-    "en": "Organizations, work environments, and GitHub no longer leaves you stranded"
+    "fr": "Une branche = son environnement, organisations, et GitHub ne te laisse plus en plan",
+    "en": "One branch = its own environment, organizations, and GitHub no longer leaves you stranded"
   },
   "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "slug": "une-branche-son-environnement",
+      "title": {
+        "fr": "Une branche = son environnement",
+        "en": "One branch = its own environment"
+      },
+      "text": {
+        "fr": "« Nouvelle branche » crée la branche et son environnement en une fois, suivis pas à pas sur poad.io. Pour passer d’une branche à l’autre, un sélecteur en haut de la console t’emmène sur la même page dans son environnement. Un push ne déploie que l’environnement de sa branche, et une branche n’est plus jamais chargée dans l’environnement d’une autre ni dans la production.",
+        "en": "“New branch” creates the branch and its environment at once, tracked step by step on poad.io. To move between branches, a switcher at the top of the console takes you to the same page in its environment. A push deploys only its branch’s environment, and a branch is never loaded into another branch’s environment nor into production."
+      },
+      "page": {
+        "what": {
+          "fr": "Chaque branche a son propre environnement : ses données, copiées du départ (jamais la production), et son code. Il naît avec la branche et disparaît avec elle.",
+          "en": "Each branch has its own environment: its data, copied from the starting point (never production), and its code. It is born with the branch and goes away with it."
+        },
+        "how": {
+          "fr": [
+            "Mets ton projet à jour (engine 0.93.56) depuis sa fiche.",
+            "Dans la console, ouvre Branches puis « Nouvelle branche » : poad.io prépare son environnement et t’y ouvre.",
+            "Passe d’une branche à l’autre avec le sélecteur en haut de la console.",
+            "Une branche poussée avec git sans environnement : « Créer » sur sa ligne. Plus besoin d’une branche : « Supprimer »."
+          ],
+          "en": [
+            "Update your project (engine 0.93.56) from its page.",
+            "In the console, open Branches then “New branch”: poad.io prepares its environment and opens it.",
+            "Move between branches with the switcher at the top of the console.",
+            "A branch pushed with git without an environment: “Create” on its row. A branch you no longer need: “Delete”."
+          ]
+        },
+        "why": {
+          "fr": "Chaque branche se teste à part, avec ses propres données, sans jamais écraser le travail d’une autre ni la production.",
+          "en": "Each branch is tested on its own, with its own data, without ever overwriting another branch’s work or production."
+        }
+      }
+    },
     {
       "type": "new",
       "scope": "cloud",
