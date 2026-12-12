@@ -1,0 +1,28 @@
+{
+  "version": "0.93.40",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Un seul journal pour toutes tes branches",
+    "en": "One log for all your branches"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["logs", "cli"],
+      "title": {
+        "fr": "Tes journaux ne dépendent plus de la branche chargée",
+        "en": "Your logs no longer depend on the loaded branch"
+      },
+      "text": {
+        "fr": "Sur ta machine, les journaux de ton projet sont communs à toutes les branches : charger une autre branche ou repartir du départ ne les efface plus et ne les double pas. Chaque ligne dit sur quelle branche elle a été écrite, et « poad logs branch=feature/x » ne montre que celles-là.",
+        "en": "On your machine, the logs of your project are shared by all branches: loading another branch or starting over no longer erases or duplicates them. Each line says which branch it was written on, and “poad logs branch=feature/x” shows only those."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.46 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI (2.81.46 or later): npm i -g poad@latest"
+      }
+    }
+  ]
+}
