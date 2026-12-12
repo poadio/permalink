@@ -1,0 +1,42 @@
+{
+  "version": "0.93.42",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Tes branches dans la console",
+    "en": "Your branches in the console"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["console", "cli"],
+      "title": {
+        "fr": "Écran Branches",
+        "en": "Branches screen"
+      },
+      "text": {
+        "fr": "Livraison › Branches montre la branche chargée sur ta machine, l’écart avec la branche de ton dossier et la commande à copier pour charger, créer ou repartir du départ.",
+        "en": "Delivery › Branches shows the branch loaded on your machine, any gap with the branch of your folder, and the command to copy to load, create or start over."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.46 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI (2.81.46 or later): npm i -g poad@latest"
+      }
+    },
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant voit tes branches",
+        "en": "Your assistant sees your branches"
+      },
+      "text": {
+        "fr": "Trois outils pour lister les branches, en charger une et en créer une : sur ta machine, ils donnent la commande à lancer.",
+        "en": "Three tools to list branches, load one and create one: on your machine, they give the command to run."
+      }
+    }
+  ]
+}
