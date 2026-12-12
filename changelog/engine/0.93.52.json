@@ -1,0 +1,23 @@
+{
+  "version": "0.93.52",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Change l’apparence d’un composant en une ligne de code",
+    "en": "Change a component’s look in one line of code"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "ui.text1.text = \"Bonjour\"",
+        "en": "ui.text1.text = \"Hello\""
+      },
+      "text": {
+        "fr": "Dans le code d’un évènement, chaque propriété de présentation d’un composant se lit et s’écrit : le texte d’un texte, « Désactivé » d’un bouton, le titre d’une boîte de dialogue… Le changement s’affiche aussitôt, pour la page ouverte, sans toucher à ce que tu as dessiné. L’éditeur propose ces propriétés avec leur aide et leurs choix. Une propriété liée à un store reste en lecture seule : l’éditeur la souligne et te donne la bonne écriture, stores.store1.set(\"value\", …). Ton assistant reçoit les mêmes types.",
+        "en": "In an event’s code, every presentation property of a component can be read and written: a text’s text, a button’s “Disabled”, a dialog’s title… The change shows at once, for the open page, without touching what you designed. The editor offers these properties with their help and choices. A property bound to a store stays read-only: the editor underlines it and gives you the right write, stores.store1.set(\"value\", …). Your assistant gets the same types."
+      }
+    }
+  ]
+}
