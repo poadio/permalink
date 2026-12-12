@@ -1,0 +1,23 @@
+{
+  "version": "0.93.48",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Charger une branche : tu suis chaque étape jusqu’au bout",
+    "en": "Loading a branch: you follow every step to the end"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console", "hosting", "mcp"],
+      "title": {
+        "fr": "Charger une branche ne revient plus en silence sur main",
+        "en": "Loading a branch no longer silently falls back to main"
+      },
+      "text": {
+        "fr": "Après « Charger dans… », la console t’emmène sur poad.io, qui suit les vraies étapes (sauvegarde, copie de la base, fichiers, migrations, déploiement, démarrage, vérification) avec leur durée, puis rouvre la console sur la branche chargée. Si une étape échoue, tu vois laquelle, pourquoi, l’état exact laissé et la sauvegarde faite avant. La production ne redémarre plus qu’une fois, et ta liste de projets affiche « Chargement de <branche>… » au lieu d’un projet qui ne répond pas. L’écran Git marque comme production la branche réellement servie, et ton assistant suit le même avancement.",
+        "en": "After “Load into…”, the console takes you to poad.io, which follows the real steps (backup, database copy, files, migrations, deploy, start, check) with their duration, then reopens the console on the loaded branch. If a step fails, you see which one, why, the exact state left and the backup taken first. Production now restarts only once, and your project list shows “Loading <branch>…” instead of a project that does not answer. The Git screen marks as production the branch actually served, and your assistant follows the same progress."
+      }
+    }
+  ]
+}
