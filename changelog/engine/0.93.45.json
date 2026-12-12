@@ -1,0 +1,106 @@
+{
+  "version": "0.93.45",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Une console locale qui parle de ta machine, pas de poad.io",
+    "en": "A local console that talks about your machine, not poad.io"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": [
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "« Avant de pousser » : ce que ton code emporterait",
+        "en": "“Before you push”: what your code would carry"
+      },
+      "text": {
+        "fr": "En local, Livraison › Avant la mise en production devient « Avant de pousser » et ne vérifie que ton code : tables sans RLS, migrations en attente ou modifiées, surface de l'API changée depuis le dernier instantané des tests. Les réglages de la production (expéditeur, connexions) restent vérifiés au déploiement sur poad.io. Ton assistant lit la même chose avec l'outil release_checks.",
+        "en": "Locally, Delivery › Before going to production becomes “Before you push” and only checks your code: tables without RLS, pending or changed migrations, API surface changed since the last test snapshot. Production settings (sender, connections) are still checked when deploying on poad.io. Your assistant reads the same with the release_checks tool."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Accueil et panneau « Se connecter » au clair",
+        "en": "Home page and “Connect” panel made clear"
+      },
+      "text": {
+        "fr": "L'accueil local ne montre plus de ressources ni de sauvegarde de poad.io ; la clé service_role renvoie à « poad info --secrets ». Les exemples de « Se connecter » lisent une vraie table de ton projet (ou disent de remplacer « ma_table » s'il n'en a pas encore), et le code long revient à la ligne au lieu d'être coupé.",
+        "en": "The local home page no longer shows poad.io resources or backups; the service_role key points to “poad info --secrets”. The “Connect” examples read a real table of your project (or tell you to replace “my_table” when it has none yet), and long code wraps instead of being cut."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console",
+        "logs"
+      ],
+      "title": {
+        "fr": "Journaux sans fausse alerte ni bruit",
+        "en": "Logs without false alarms or noise"
+      },
+      "text": {
+        "fr": "Les lignes « fatal » d'authentification du collecteur de journaux au démarrage ont disparu : il attend que la base soit prête au lieu d'essayer trop tôt. L'écran Journaux masque par défaut les fichiers de la console (polices, éditeur…) ; la puce « Fichiers console » les remet. Plus de 404 dans Flows en local.",
+        "en": "The “fatal” authentication lines of the log collector at startup are gone: it waits until the database is ready instead of trying too early. The Logs screen hides the console files (fonts, editor…) by default; the “Console files” chip shows them again. No more 404 in Flows locally."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Un vrai sélecteur de date dans les filtres",
+        "en": "A real date picker in the filters"
+      },
+      "text": {
+        "fr": "Les filtres de date et de nombre des tables, et la date limite des répétitions d'une source ICS, utilisent maintenant le sélecteur de date et le champ nombre de la console, en clair comme en sombre, au lieu des champs du navigateur. Un filtre nombre s'applique à Entrée ou quand tu quittes le champ.",
+        "en": "The date and number filters of tables, and the end date of an ICS source's repetitions, now use the console's date picker and number field, in light and dark themes, instead of the browser's fields. A number filter applies on Enter or when you leave the field."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Tout en anglais en anglais, et le tutoiement partout",
+        "en": "All English in English, and a friendlier French"
+      },
+      "text": {
+        "fr": "La console anglaise n'affiche plus de texte français (menus, bulles d'aide, exemples GraphQL, usages des connexions). En français, la console te tutoie partout, et l'écran Credentials s'appelle Connexions dans tous les textes.",
+        "en": "The English console no longer shows French text (menus, tooltips, GraphQL examples, connection uses). The French console now speaks informally everywhere, and the Credentials screen is called Connections in every text."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "poad functions new dit les vrais défauts",
+        "en": "poad functions new states the real defaults"
+      },
+      "text": {
+        "fr": "À la création d'une fonction, le CLI annonce les vrais défauts (jeton exigé, pas de service_role) et présente function.json comme un fichier facultatif à créer pour les changer, au lieu de citer un fichier absent avec des valeurs contraires.",
+        "en": "When creating a function, the CLI states the real defaults (token required, no service_role) and presents function.json as an optional file to create to change them, instead of citing a missing file with opposite values."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.51 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI (2.81.51 or later): npm i -g poad@latest"
+      }
+    }
+  ]
+}
