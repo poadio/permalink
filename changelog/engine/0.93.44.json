@@ -1,0 +1,56 @@
+{
+  "version": "0.93.44",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Un seul écran Branches, sur ta machine comme sur poad.io",
+    "en": "One Branches screen, on your machine as on poad.io"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["console", "cli"],
+      "title": {
+        "fr": "Les branches de ton dossier, avec les mêmes boutons",
+        "en": "The branches of your folder, with the same buttons"
+      },
+      "text": {
+        "fr": "Livraison › Branches liste les branches du dépôt de ton dossier, montre celle qui est chargée, celle de ton code et l’écart entre les deux. Nouvelle branche, Charger dans… et Repartir du départ donnent la commande exacte à lancer dans ton terminal, avec un bouton Copier.",
+        "en": "Delivery › Branches lists the branches of your folder’s repository, shows the one loaded, the one of your code and any gap between them. New branch, Load into… and Reset to depart give the exact command to run in your terminal, with a Copy button."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.52 ou plus) : npm i -g poad@latest",
+        "en": "Update the CLI (2.81.52 or later): npm i -g poad@latest"
+      }
+    },
+    {
+      "type": "improved",
+      "maturity": "preview",
+      "scope": "local",
+      "areas": ["cli"],
+      "title": {
+        "fr": "Ta base suit ton code en une touche",
+        "en": "Your database follows your code in one key"
+      },
+      "text": {
+        "fr": "Quand la branche chargée n’est pas celle de ton dossier, poad start, poad migrate et poad db reset le disent et proposent de charger la bonne. Par défaut, rien n’est chargé ; x évite la question pour ce projet.",
+        "en": "When the loaded branch is not the one of your folder, poad start, poad migrate and poad db reset say so and offer to load the right one. By default nothing is loaded; x stops asking for this project."
+      }
+    },
+    {
+      "type": "improved",
+      "maturity": "preview",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant parle d’environnements",
+        "en": "Your assistant talks about environments"
+      },
+      "text": {
+        "fr": "Une branche ne consomme rien tant qu’aucun environnement ne la porte : la liste des branches ne montre plus de consommation, seulement si un plafond des environnements de ton organisation est atteint.",
+        "en": "A branch consumes nothing until an environment carries it: the branch list no longer shows consumption, only whether an environment cap of your organization is reached."
+      }
+    }
+  ]
+}
