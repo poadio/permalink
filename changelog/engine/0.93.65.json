@@ -1,0 +1,56 @@
+{
+  "version": "0.93.65",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Les actions en flow vertical, et un vrai « Si »",
+    "en": "Actions as a vertical flow, and a real “If”"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "title": {
+        "fr": "Flow des actions repris sur le composant commun",
+        "en": "Action flow rebuilt on the shared component"
+      },
+      "text": {
+        "fr": "La colonne d’étapes des évènements est maintenant le composant Flow de la bibliothèque : même rendu, glisser une étape pour la déplacer (ou Alt + ↑ / ↓), « + » entre deux étapes, réglage à droite ou en feuille basse sur téléphone.",
+        "en": "The events’ column of steps is now the library’s Flow component: same look, drag a step to move it (or Alt + ↑ / ↓), “+” between two steps, settings on the right or as a bottom sheet on a phone."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Constructeur de conditions pour « Si »",
+        "en": "Condition builder for “If”"
+      },
+      "text": {
+        "fr": "Une étape « Si » se règle ligne par ligne : champ, opérateur (égal, contient, commence par, est vrai, est vide…), valeur, et « et » / « ou ». Une expression reste possible pour les cas avancés.",
+        "en": "An “If” step is set row by row: field, operator (equals, contains, starts with, is true, is empty…), value, and “and” / “or”. An expression is still possible for advanced cases."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Composant Flow lié à un store",
+        "en": "Flow component bound to a store"
+      },
+      "text": {
+        "fr": "Dans vos applications, le composant Flow dessine des étapes et leurs branches depuis un store : une ligne = une étape (parent, branche, rang).",
+        "en": "In your applications, the Flow component draws steps and their branches from a store: one row = one step (parent, branch, rank)."
+      }
+    }
+  ]
+}
