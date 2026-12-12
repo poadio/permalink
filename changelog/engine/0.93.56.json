@@ -1,0 +1,94 @@
+{
+  "version": "0.93.56",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Une branche = son environnement, et git qui se fait tout seul en local",
+    "en": "One branch = its own environment, and git that takes care of itself locally"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Une branche = son environnement",
+        "en": "One branch = its own environment"
+      },
+      "text": {
+        "fr": "Sur poad.io, « Nouvelle branche » crée la branche et son environnement en une fois : ses propres données, copiées du départ, et le code de la branche, chargés une seule fois avec le suivi pas à pas. Pour passer d’une branche à l’autre, choisis-la dans le sélecteur en haut de la console : tu arrives sur la même page dans son environnement, sans attente ni copie. Un push sur une branche ne déploie que son environnement ; une branche n’est plus jamais chargée dans l’environnement d’une autre, ni dans la production.",
+        "en": "On poad.io, “New branch” creates the branch and its environment at once: its own data, copied from the starting point, and the branch’s code, loaded a single time with step-by-step tracking. To move between branches, pick one in the switcher at the top of the console: you land on the same page in its environment, with no wait and no copy. A push to a branch deploys only its environment; a branch is never loaded into another branch’s environment, nor into production."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Écran Branches plus simple",
+        "en": "A simpler Branches screen"
+      },
+      "text": {
+        "fr": "« Charger dans… » disparaît. Chaque branche montre son environnement (actif ou en veille) avec « Ouvrir ». Une branche poussée avec git qui n’a pas encore d’environnement propose « Créer ». « Supprimer », en tapant le nom de la branche, retire son environnement et ses données ; la branche git reste dans le dépôt.",
+        "en": "“Load into…” is gone. Each branch shows its environment (active or asleep) with “Open”. A branch pushed with git that has no environment yet offers “Create”. “Delete”, after typing the branch name, removes its environment and data; the git branch stays in the repository."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "local",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Tes modifications sont commitées toutes seules",
+        "en": "Your changes are committed on their own"
+      },
+      "text": {
+        "fr": "En local, ce que la console, l’assistant ou le MCP écrivent dans ton projet part dans un commit, sur la branche de ton dossier et à ton nom, regroupé en lots de quelques secondes avec un message clair. Un fichier que tu modifies dans ton éditeur n’est jamais commité à ta place : l’écran Git le montre à part.",
+        "en": "Locally, what the console, the assistant or the MCP writes into your project goes into a commit, on your folder’s branch and under your name, grouped in batches of a few seconds with a clear message. A file you edit in your own editor is never committed for you: the Git screen shows it separately."
+      },
+      "action": {
+        "fr": "Mets le CLI à jour (npm i -g poad) puis relance poad start.",
+        "en": "Update the CLI (npm i -g poad), then run poad start again."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "local",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Fusionner une branche",
+        "en": "Merge a branch"
+      },
+      "text": {
+        "fr": "Depuis l’écran Git, fusionne une branche dans une autre : tu vois d’abord ce qui change, objet par objet, et les migrations à rejouer, puis la fusion se fait en un clic, animée. Ton dossier de travail n’est jamais touché ; en cas de conflit rien ne change et les commandes du terminal sont proposées. Une nouvelle branche se crée aussi depuis l’écran Branches.",
+        "en": "From the Git screen, merge one branch into another: first you see what changes, object by object, and the migrations to replay, then the merge happens in one click, animated. Your working folder is never touched; on a conflict nothing changes and the terminal commands are offered. A new branch can also be created from the Branches screen."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "poad deploy ne se trompe plus de branche",
+        "en": "poad deploy no longer picks the wrong branch"
+      },
+      "text": {
+        "fr": "poad deploy envoie ta branche dans son propre environnement. Si ta branche n’en a pas encore, ou si tu vises l’environnement d’une autre branche, rien n’est envoyé et le message te dit quoi faire (créer son environnement, changer de branche, ou fusionner dans main pour la production). L’essai à blanc reste possible partout.",
+        "en": "poad deploy sends your branch to its own environment. If your branch has none yet, or if you target another branch’s environment, nothing is sent and the message tells you what to do (create its environment, switch branch, or merge into main for production). A dry run still works everywhere."
+      },
+      "action": {
+        "fr": "Mets le CLI à jour : npm i -g poad",
+        "en": "Update the CLI: npm i -g poad"
+      }
+    }
+  ]
+}
