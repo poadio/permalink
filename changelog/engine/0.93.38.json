@@ -1,0 +1,36 @@
+{
+  "version": "0.93.38",
+  "date": "2026-12-12",
+  "title": {
+    "fr": "Ton organisation dans la console",
+    "en": "Your organization in the console"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "hosting", "mcp"],
+      "title": {
+        "fr": "Le vrai nom de l’organisation en haut de la console",
+        "en": "The real name of the organization at the top of the console"
+      },
+      "text": {
+        "fr": "Le fil d’Ariane de la console montre l’organisation à qui appartient le projet, sous son nom : « Espace personnel » pour ton espace à toi, ou le nom que tu lui as donné. Un clic t’emmène aux projets de cette organisation sur poad.io, et « Nouveau projet » le crée chez elle.",
+        "en": "The console breadcrumb shows the organization that owns the project, by its name: “Personal” for your own space, or the name you gave it. One click takes you to that organization’s projects on poad.io, and “New project” creates the project there."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant sait à quelle organisation appartient le projet",
+        "en": "Your assistant knows which organization owns the project"
+      },
+      "text": {
+        "fr": "Par le MCP, la description de l’infrastructure d’un projet hébergé donne aussi son organisation (nom, espace personnel ou équipe, offre).",
+        "en": "Through MCP, the infrastructure of a hosted project now also gives its organization (name, personal space or team, plan)."
+      }
+    }
+  ]
+}
