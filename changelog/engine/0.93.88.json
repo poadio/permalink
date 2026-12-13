@@ -1,0 +1,57 @@
+{
+  "version": "0.93.88",
+  "since": "0.93.88",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "La Vue : regrouper, compter, additionner un store",
+    "en": "Views: group, count and sum a store"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Vue d’un store",
+        "en": "Store views"
+      },
+      "text": {
+        "fr": "Une Vue regroupe les lignes d’un autre store (par mois, par trimestre, par région…) et les mesure : somme, moyenne, nombre, minimum, maximum, valeurs distinctes, cumul, part du total, pivot, N premiers avec une ligne « Autres ». Sur une table, le calcul se fait au serveur, sur toutes les lignes et sous tes règles d’accès : deux utilisateurs voient chacun leurs totaux. Un graphique, un indicateur et une table peuvent lire la même Vue.",
+        "en": "A View groups the rows of another store (by month, by quarter, by region…) and measures them: sum, average, count, minimum, maximum, distinct values, running total, share of the total, pivot, top N with an “Others” row. On a table, it is computed by the server, over all the rows and under your access rules: two users each see their own totals. A chart, a KPI and a table can read the same View."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Calcul dans la liaison, « Regrouper par… »",
+        "en": "Calculation in the binding, “Group by…”"
+      },
+      "text": {
+        "fr": "Dans la section Données d’un graphique, « Calcul » transforme un champ en « montant → somme » ou « date → par mois » ; « En faire une Vue » la nomme pour d’autres composants. Un graphique lié à plus de 1 000 lignes propose « Regrouper par… » : un clic crée la Vue. Une Vue calculée dans le navigateur sur une partie des lignes le dit (« Incomplet ») au lieu d’afficher un faux total.",
+        "en": "In the Data section of a chart, “Calculation” turns a field into “amount → sum” or “date → by month”; “Make it a View” names it for other components. A chart bound to more than 1,000 rows offers “Group by…”: one click creates the View. A View computed in the browser on part of the rows says so (“Incomplete”) instead of showing a wrong total."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Ancien mode Totaux : « Convertir en Vue »",
+        "en": "Old Totals mode: “Convert to a View”"
+      },
+      "text": {
+        "fr": "Le mode Totaux d’un store marche toujours mais n’est plus proposé : un bouton le convertit en Vue, et les composants liés suivent. La vue SQL de l’API s’appelle désormais « Vue SQL ». Ton assistant crée, modifie et lit une Vue par le MCP.",
+        "en": "The Totals mode of a store still works but is no longer offered: a button converts it to a View, and bound components follow. The SQL view of the API is now called “SQL view”. Your assistant creates, changes and reads a View through the MCP."
+      }
+    }
+  ]
+}
