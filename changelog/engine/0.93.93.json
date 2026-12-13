@@ -1,0 +1,59 @@
+{
+  "version": "0.93.93",
+  "since": "0.93.93",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Des fonctions serveur qu’on appelle par leur nom",
+    "en": "Server functions you call by name"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "functions",
+        "designer",
+        "flows",
+        "console",
+        "mcp",
+        "logs"
+      ],
+      "title": {
+        "fr": "Les fonctions appelables",
+        "en": "Callable functions"
+      },
+      "text": {
+        "fr": "Une fonction serveur typée, appelée par son nom (trains.prochainsDeparts) depuis une page, une action sans code, un store, une fonction, un flow, client-js, le CLI ou le MCP. Arguments vérifiés, rôle de l’appelant contrôlé, clés des connexions gardées au serveur, cache et limite de débit en une ligne. Le journal note chaque appel, jamais ses données.",
+        "en": "A typed server function, called by its name (trains.prochainsDeparts) from a page, a no-code action, a store, a function, a flow, client-js, the CLI or the MCP. Arguments checked, caller's role enforced, connection keys kept on the server, cache and rate limit in one line. The log records each call, never its data."
+      },
+      "slug": "fonctions-appelables",
+      "page": {
+        "what": {
+          "fr": "Un appel au serveur aussi simple qu’une fonction locale : call('trains.prochainsDeparts', { uic }) dans ta page, et le résultat arrive typé.",
+          "en": "A server call as simple as a local function: call('trains.prochainsDeparts', { uic }) in your page, and the result comes back typed."
+        },
+        "how": {
+          "fr": [
+            "Console : Fonctions › Appelables, puis « Nouvelle » (par exemple trains.prochainsDeparts).",
+            "Décris les arguments (t.object({ uic: t.string() })), les rôles admis et les connexions utilisées, puis écris le code.",
+            "« Essayer » l’appelle avec « Voir comme » : un utilisateur, un anonyme ou service_role.",
+            "« Appeler » donne le code à copier : page, action, store, fonction, flow, client-js, CLI.",
+            "Dans un flow, l’étape Appelable s’exécute au nom de l’utilisateur qui a lancé le flow."
+          ],
+          "en": [
+            "Console: Functions › Callables, then \"New\" (for instance trains.prochainsDeparts).",
+            "Describe the arguments (t.object({ uic: t.string() })), the allowed roles and the connections used, then write the code.",
+            "\"Try\" calls it with \"View as\": a user, an anonymous visitor or service_role.",
+            "\"Call\" gives the code to copy: page, action, store, function, flow, client-js, CLI.",
+            "In a flow, the Callable step runs as the user who launched the flow."
+          ]
+        },
+        "doc": "fonctions",
+        "why": {
+          "fr": "La clé d’une API ne quitte jamais le serveur, et chaque appel est vérifié au même endroit, d’où qu’il vienne.",
+          "en": "An API key never leaves the server, and every call is checked in one place, wherever it comes from."
+        }
+      }
+    }
+  ]
+}
