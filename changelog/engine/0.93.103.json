@@ -1,0 +1,50 @@
+{
+  "version": "0.93.103",
+  "since": "0.93.102",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Une branche change dans l’environnement qui tourne",
+    "en": "A branch switches inside the running environment"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting", "database"],
+      "title": {
+        "fr": "Brancher un environnement sur une autre branche, sans second engine",
+        "en": "Point an environment at another branch, with no second engine"
+      },
+      "text": {
+        "fr": "Chaque branche a sa base dans le Postgres de l’environnement, et compte dans sa place. La première visite d’une branche crée sa base vierge en moins d’une seconde, ou la copie depuis une autre branche. Aucun engine, disque ou volume n’est créé pour une branche.",
+        "en": "Each branch has its database in the environment's Postgres, and counts in its space. The first visit to a branch creates its blank database in under a second, or copies it from another branch. No engine, disk or volume is created for a branch."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["logs"],
+      "title": {
+        "fr": "poad logs --env montre seulement l’environnement demandé",
+        "en": "poad logs --env shows only the requested environment"
+      },
+      "text": {
+        "fr": "Production et Recette partagent le puits du projet, mais chaque ligne porte désormais son environnement : poad logs --env recette ne montre plus les lignes de la production.",
+        "en": "Production and Staging share the project's log sink, but each line now carries its environment: poad logs --env recette no longer shows production lines."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Nom des environnements dans le sélecteur",
+        "en": "Environment names in the selector"
+      },
+      "text": {
+        "fr": "Le sélecteur montre le nom que tu as donné à l’environnement (« Recette »), plus son identifiant technique.",
+        "en": "The selector shows the name you gave the environment (\"Recette\"), no longer its technical identifier."
+      }
+    }
+  ]
+}
