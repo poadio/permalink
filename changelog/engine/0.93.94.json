@@ -1,0 +1,121 @@
+{
+  "version": "0.93.94",
+  "since": "0.93.94",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Du code écrit une fois, utilisé partout",
+    "en": "Code written once, used everywhere"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "functions",
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Une règle écrite une fois, vérifiée dans le navigateur et sur le serveur",
+        "en": "A rule written once, checked in the browser and on the server"
+      },
+      "text": {
+        "fr": "Le dossier poad/shared garde du code pur (calculs, validation, mise en forme) que tes pages et tes fonctions importent par @shared/<nom> : le formulaire refuse tout de suite, le serveur garantit quoi qu’envoie le navigateur. Un appel réseau ou une API propre à un côté y est refusé, avec le fichier et la ligne. Seuls les fichiers qu’une application importe partent dans le navigateur.",
+        "en": "The poad/shared folder holds pure code (calculations, validation, formatting) that your pages and your functions import with @shared/<name>: the form refuses at once, the server guarantees whatever the browser sends. A network call or an API that belongs to one side only is refused there, with the file and the line. Only the files an application imports are sent to the browser."
+      },
+      "slug": "code-partage",
+      "page": {
+        "what": {
+          "fr": "Du code commun aux deux côtés de ton projet : la même fonction de validation sert le formulaire de l’application et la fonction qui enregistre.",
+          "en": "Code shared by both sides of your project: the same validation function serves the application's form and the function that saves."
+        },
+        "how": {
+          "fr": [
+            "Console : Fonctions › Code partagé, puis « Fichier » (par exemple trains).",
+            "Écris des fonctions pures et exporte-les : export const codeUic = (s: string) => /^\\d{8}$/.test(s).",
+            "Dans une fonction ou dans le code d’une page : import { codeUic } from '@shared/trains'.",
+            "« Utilisé par » montre les fonctions et les applications qui l’importent ; un fichier encore importé ne se supprime pas par erreur.",
+            "Teste-le avec poad test, comme tes fonctions."
+          ],
+          "en": [
+            "Console: Functions › Shared code, then \"File\" (for instance trains).",
+            "Write pure functions and export them: export const codeUic = (s: string) => /^\\d{8}$/.test(s).",
+            "In a function or in a page's code: import { codeUic } from '@shared/trains'.",
+            "\"Used by\" shows the functions and applications that import it; a file still imported is not deleted by mistake.",
+            "Test it with poad test, like your functions."
+          ]
+        },
+        "doc": "fonctions",
+        "why": {
+          "fr": "Une règle recopiée finit toujours par diverger : écrite une fois, elle reste la même des deux côtés.",
+          "en": "A copied rule always ends up diverging: written once, it stays the same on both sides."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console",
+        "mcp",
+        "logs"
+      ],
+      "title": {
+        "fr": "Les fonctions de l’application, partagées par toutes ses pages",
+        "en": "Application functions, shared by all its pages"
+      },
+      "text": {
+        "fr": "Le designer gagne une Bibliothèque : des fichiers TypeScript que toutes les pages importent par @app/<nom>, avec l’interface, les stores, l’utilisateur et les fonctions appelables à portée de main (poad:app). Leurs lignes de journal et leurs erreurs arrivent dans les journaux avec le fichier et la ligne.",
+        "en": "The designer gains a Library: TypeScript files that every page imports with @app/<name>, with the interface, stores, user and callable functions at hand (poad:app). Their log lines and errors reach the logs with the file and the line."
+      },
+      "slug": "fonctions-application",
+      "page": {
+        "what": {
+          "fr": "Une fonction écrite une fois pour toute l’application, au lieu d’être recopiée dans chaque page.",
+          "en": "A function written once for the whole application, instead of being copied into each page."
+        },
+        "how": {
+          "fr": [
+            "Dans le designer, « Bibliothèque », puis « Fichier ».",
+            "Exporte tes fonctions ; import { ui, call } from 'poad:app' donne l’interface et les appels au serveur de la page en cours.",
+            "Dans le code d’un évènement : import { verifierGare } from '@app/affichage'.",
+            "« Utilisé par » montre les pages qui l’importent ; la complétion connaît chaque fonction exportée."
+          ],
+          "en": [
+            "In the designer, \"Library\", then \"File\".",
+            "Export your functions; import { ui, call } from 'poad:app' gives the interface and the server calls of the current page.",
+            "In an event's code: import { verifierGare } from '@app/affichage'.",
+            "\"Used by\" shows the pages that import it; completion knows every exported function."
+          ]
+        },
+        "doc": "fronts",
+        "why": {
+          "fr": "Une correction faite à un seul endroit vaut pour toutes les pages.",
+          "en": "A fix made in one place applies to every page."
+        }
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Aucune clé du coffre envoyée au navigateur",
+        "en": "No vault key sent to the browser"
+      },
+      "text": {
+        "fr": "Une valeur de ton coffre recopiée en clair dans le code d’une page, de la Bibliothèque ou du code partagé est signalée à l’enregistrement, et la publication est refusée : la clé reste au serveur.",
+        "en": "A value from your vault copied in clear into the code of a page, the Library or shared code is flagged when you save, and publishing is refused: the key stays on the server."
+      },
+      "action": {
+        "fr": "Rien à faire. Si une publication est refusée pour cette raison, retire la valeur du code et fais l’appel par une fonction appelable ou une fonction edge.",
+        "en": "Nothing to do. If a publish is refused for this reason, remove the value from the code and make the call through a callable function or an edge function."
+      }
+    }
+  ]
+}
