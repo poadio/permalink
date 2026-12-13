@@ -1,0 +1,49 @@
+{
+  "version": "0.93.104",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Les fichiers marchent sur toutes les branches",
+    "en": "Files work on every branch"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["storage", "database"],
+      "title": {
+        "fr": "Fichiers d’une branche neuve : plus d’accès refusé",
+        "en": "Files on a new branch: no more access denied"
+      },
+      "text": {
+        "fr": "Une branche née d’une base vierge refusait certaines opérations sur les fichiers. Les bases de branche existantes sont réparées à la mise à jour de l’environnement.",
+        "en": "A branch born from a blank database refused some file operations. Existing branch databases are repaired when the environment is updated."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting"],
+      "title": {
+        "fr": "« Repartir de zéro » sur la branche servie",
+        "en": "“Start over” on the branch being served"
+      },
+      "text": {
+        "fr": "Repartir de zéro prépare une base neuve à côté de l’ancienne, bascule dessus, puis retire l’ancienne : l’environnement répond pendant tout ce temps.",
+        "en": "Starting over prepares a new database next to the old one, switches to it, then removes the old one: the environment answers the whole time."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["logs"],
+      "title": {
+        "fr": "Moins de fausses erreurs au démarrage",
+        "en": "Fewer false errors at start-up"
+      },
+      "text": {
+        "fr": "Les messages attendus pendant la préparation de la base ne sortent plus en erreur dans les journaux.",
+        "en": "Expected messages while the database is prepared no longer show as errors in the logs."
+      }
+    }
+  ]
+}
