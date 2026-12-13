@@ -1,0 +1,49 @@
+{
+  "version": "0.93.105",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Changer de branche en quelques secondes, avec les données",
+    "en": "Switch branches in a few seconds, with the data"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting", "database", "console"],
+      "title": {
+        "fr": "Première visite d’une branche : les données de l’environnement suivent",
+        "en": "First visit to a branch: the environment's data comes along"
+      },
+      "text": {
+        "fr": "La première fois qu’un environnement sert une branche, sa base est copiée telle qu’elle est à cet instant, puis les migrations de la branche sont jouées. Les visites suivantes reprennent la base de la branche telle que tu l’as laissée.",
+        "en": "The first time an environment serves a branch, its database is copied as it is at that moment, then the branch's migrations run. Later visits pick up the branch's database as you left it."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Le changement se suit dans la console",
+        "en": "Follow the switch in the console"
+      },
+      "text": {
+        "fr": "Plus de détour par poad.io : la console montre chaque étape, dit ce que sont devenues les données (« Copie de main à 19:42 », « Données reprises ») et reste utilisable pendant le changement. Si la branche ne répond pas juste après, l’environnement revient sur la branche d’avant et la console te le dit, avec « Réessayer ».",
+        "en": "No more detour through poad.io: the console shows each step, says what happened to the data (“Copy of main at 19:42”, “Data picked up”) and stays usable during the switch. If the branch does not answer right after, the environment goes back to the previous branch and the console tells you, with “Try again”."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["hosting"],
+      "title": {
+        "fr": "Réglages appliqués plus vite",
+        "en": "Settings applied faster"
+      },
+      "text": {
+        "fr": "Un réglage changé à chaud est pris en compte par tous les services en quelques centièmes de seconde au lieu d’une seconde.",
+        "en": "A setting changed live is picked up by every service in a few hundredths of a second instead of one second."
+      }
+    }
+  ]
+}
