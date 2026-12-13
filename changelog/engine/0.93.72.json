@@ -1,0 +1,42 @@
+{
+  "version": "0.93.72",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Chaque écriture refusée se voit dans poad logs",
+    "en": "Every refused write shows in poad logs"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Écritures refusées : toujours une ligne",
+        "en": "Refused writes: always a line"
+      },
+      "text": {
+        "fr": "Quand tes règles d’accès ou une validation refusent une écriture dans une application (cellule d’une table, carte d’un tableau de tâches, champ d’un formulaire, action, code), poad logs le dit : app_store_write_error, avec le store, le code d’erreur et le champ en faute, jamais sa valeur.",
+        "en": "When your access rules or a validation refuse a write in an app (table cell, task board card, form field, action, code), poad logs says so: app_store_write_error, with the store, the error code and the faulty field, never its value."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Flow et formulaire : refus visibles, état enregistré rétabli",
+        "en": "Flow and form: refusals visible, saved state restored"
+      },
+      "text": {
+        "fr": "Une étape ajoutée, déplacée ou supprimée dans un flow et refusée revient à l’état enregistré, avec la ligne app_flow_write_error ; une étape rattachée à un parent absent ou en boucle laisse app_flow_parent_invalid. « Enregistrer » refusé dans un formulaire laisse app_form_write_error.",
+        "en": "A step added, moved or deleted in a flow and refused goes back to the saved state, with the app_flow_write_error line; a step attached to a missing or looping parent leaves app_flow_parent_invalid. A refused Save in a form leaves app_form_write_error."
+      }
+    }
+  ]
+}
