@@ -1,0 +1,31 @@
+{
+  "version": "0.93.83",
+  "since": "0.93.83",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Bilan de poad probe dans les journaux",
+    "en": "poad probe summary in the logs"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "cli",
+        "logs"
+      ],
+      "title": {
+        "fr": "Le bilan de poad probe arrive dans les journaux",
+        "en": "The poad probe summary reaches the logs"
+      },
+      "text": {
+        "fr": "Le bilan de poad probe (erreurs, plus long trou, latence) était refusé avant d’être écrit : il se lit maintenant avec poad logs probe, en local comme sur poad.io.",
+        "en": "The poad probe summary (errors, longest gap, latency) was refused before being written: it now shows with poad logs probe, locally and on poad.io."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (2.81.61 ou plus) et l’engine du projet.",
+        "en": "Update the CLI (2.81.61 or later) and the project engine."
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "0.93.81",
+  "since": "0.93.81",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Composants liés fidèles au store",
+    "en": "Bound components follow the store"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Composants liés fidèles au store",
+        "en": "Bound components follow the store"
+      },
+      "text": {
+        "fr": "Calendrier, planning, gantt, tableau de tâches, carte, graphique, organigramme, diagramme et canevas lisent leur store tel qu’il est décrit (maître-détail, filtres, tri, agrégats) et écrivent par lui : brouillon, Avant/Après, refus et Annuler marchent comme dans une grille.",
+        "en": "Calendar, schedule, gantt, task board, map, chart, org chart, diagram and canvas read their store as described (master-detail, filters, sort, aggregates) and write through it: draft, Before/After, refusals and Undo work as in a grid."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Lignes coupées visibles",
+        "en": "Cut rows are visible"
+      },
+      "text": {
+        "fr": "Au-delà de 1 000 lignes, le composant le dit (« 1 000 sur 2 500 ») et une ligne arrive dans les journaux de l’application.",
+        "en": "Beyond 1,000 rows, the component says so (“1,000 of 2,500”) and a line reaches the app logs."
+      }
+    }
+  ]
+}
