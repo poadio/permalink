@@ -1,0 +1,23 @@
+{
+  "version": "0.93.107",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "« Recopier depuis… » plus fiable",
+    "en": "More reliable “Recopy from…”"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Le résultat affiché est celui de ta recopie",
+        "en": "The result shown is the one of your recopy"
+      },
+      "text": {
+        "fr": "La console suit seulement la recopie que tu viens de lancer. Si rien n’a été recopié, elle le dit, au lieu de reprendre le résultat d’un changement précédent.",
+        "en": "The console only follows the recopy you just started. If nothing was recopied, it says so instead of showing the result of an earlier switch."
+      }
+    }
+  ]
+}
