@@ -1,0 +1,28 @@
+{
+  "version": "0.93.91",
+  "since": "0.93.91",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "En local, « Changer de branche » sait quelles branches ont des données",
+    "en": "Locally, \"Switch branch\" knows which branches have data"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": ["console", "cli"],
+      "title": {
+        "fr": "Données reprises, plus « part du départ »",
+        "en": "Data resumed, no longer \"starts from the trunk\""
+      },
+      "text": {
+        "fr": "Sur ton poste, « Changer de branche » annonçait qu’une branche partirait du départ du tronc même quand ses données étaient gardées. La console dit maintenant « données reprises » pour les branches déjà chargées ici.",
+        "en": "On your machine, \"Switch branch\" said a branch would start from the trunk even when its data was kept. The console now says \"data resumed\" for the branches already loaded here."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (npm i -g poad, 2.81.65 ou plus) ; la liste se remplit au prochain poad branch load.",
+        "en": "Update the CLI (npm i -g poad, 2.81.65 or later); the list fills in at the next poad branch load."
+      }
+    }
+  ]
+}
