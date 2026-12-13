@@ -1,0 +1,31 @@
+{
+  "version": "0.93.87",
+  "since": "0.93.87",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "La console garde tous tes réglages de config.toml",
+    "en": "The console keeps all your config.toml settings"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Un changement fait dans la console ne réécrit plus poad/config.toml",
+        "en": "A change made in the console no longer rewrites poad/config.toml"
+      },
+      "text": {
+        "fr": "Sur un projet hébergé, le commit d’un changement fait dans la console pouvait remplacer ton poad/config.toml par celui de l’hébergement : les sections [cloud], [auth], [graphql] et le nom du projet disparaissaient. Ce fichier n’est plus jamais touché par ces commits.",
+        "en": "On a hosted project, the commit of a change made in the console could replace your poad/config.toml with the hosting one: the [cloud], [auth], [graphql] sections and the project name disappeared. These commits never touch that file any more."
+      },
+      "action": {
+        "fr": "Si un de ces commits a déjà vidé ton poad/config.toml, remets les lignes perdues depuis l’historique git (git log -p poad/config.toml) et pousse.",
+        "en": "If one of these commits already emptied your poad/config.toml, restore the lost lines from the git history (git log -p poad/config.toml) and push."
+      }
+    }
+  ]
+}
