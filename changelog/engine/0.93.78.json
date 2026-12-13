@@ -1,0 +1,44 @@
+{
+  "version": "0.93.78",
+  "since": "0.93.77",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Un modèle par type de panneau sur le canevas",
+    "en": "One template per panel type on the canvas"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp", "logs"],
+      "title": {
+        "fr": "Des panneaux dessinés pour chaque type de nœud",
+        "en": "Designed panels for each node type"
+      },
+      "text": {
+        "fr": "Le canevas de nœuds prend une propriété Type : chaque valeur (Personnage, Arme…) a son propre modèle de panneau, que tu dessines dans un onglet au-dessus du canevas, à sa taille réelle, avec des composants liés aux champs de la ligne. Une saisie dans un panneau s’enregistre dans sa ligne, un bouton connaît la ligne de son panneau, et l’assistant pose des composants directement dans un modèle.",
+        "en": "The node canvas gets a Type property: each value (Character, Weapon…) has its own panel template, which you design in a tab above the canvas, at its real size, with components bound to the row's fields. Typing in a panel saves to its row, a button knows its panel's row, and the assistant places components straight into a template."
+      },
+      "slug": "modeles-de-panneau",
+      "page": {
+        "what": {
+          "fr": "Chaque nœud du canevas s’affiche avec le modèle de son type ; les types sans modèle prennent le modèle par défaut, et un canevas sans modèle reste tel quel.",
+          "en": "Each canvas node is shown with its type's template; types without one use the default template, and a canvas without templates stays as it was."
+        },
+        "how": {
+          "fr": ["Choisis la colonne Type du canevas.", "Ouvre l’onglet d’un type au-dessus du canevas, ou crée-le avec +.", "Pose tes composants et lie-les aux champs ; choisis une ligne pour l’aperçu.", "Publie : chaque panneau se remplit avec sa ligne."],
+          "en": ["Pick the canvas Type column.", "Open a type's tab above the canvas, or create it with +.", "Place your components and bind them to fields; pick a row for the preview.", "Publish: each panel fills in with its row."]
+        },
+        "example": {
+          "fr": "Un jeu de rôle : des fiches Personnage avec portrait et description modifiable, des fiches Arme avec leurs dégâts, reliées par des fils.",
+          "en": "A role-playing game: Character cards with a portrait and an editable description, Weapon cards with their damage, linked by wires."
+        },
+        "doc": "fronts",
+        "why": {
+          "fr": "Un graphe où chaque type de nœud a sa propre fiche, sans écrire de code.",
+          "en": "A graph where each node type has its own card, without writing code."
+        }
+      }
+    }
+  ]
+}
