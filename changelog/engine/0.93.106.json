@@ -28,7 +28,7 @@
         "en": "“Recopy from…”"
       },
       "text": {
-        "fr": "Dans le menu d’un environnement : refais les données de la branche qu’il sert à partir d’une copie de la production ou d’une autre branche qu’il garde. L’environnement passe sur la nouvelle base sans coupure, et le code ne change pas. Aussi dans le MCP, avec branch_recopy.",
+        "fr": "Dans le menu d’un environnement : refais les données de la branche qu’il sert à partir d’une copie de la production ou d’une autre branche qu’il garde. L’environnement passe sur la nouvelle base, et le code ne change pas. Aussi dans le MCP, avec branch_recopy.",
         "en": "In an environment's menu: rebuild the data of the branch it serves from a copy of production or of another branch it keeps. The environment moves to the new database without an outage, and the code does not change. Also in the MCP, with branch_recopy."
       }
     }
