@@ -1,0 +1,26 @@
+{
+  "version": "0.93.84",
+  "since": "0.93.84",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Bulle de la note « 1 000 sur 2 500 »",
+    "en": "Tooltip of the “1,000 of 2,500” note"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "La note des lignes coupées a sa bulle",
+        "en": "The cut rows note has its tooltip"
+      },
+      "text": {
+        "fr": "Au survol de la note « 1 000 sur 2 500 » d’un graphique, d’un gantt ou d’une frise, l’explication s’affichait en texte nu par-dessus le composant : elle s’ouvre maintenant dans une bulle.",
+        "en": "Hovering the “1,000 of 2,500” note of a chart, a gantt or a timeline showed the explanation as bare text over the component: it now opens in a tooltip."
+      }
+    }
+  ]
+}
