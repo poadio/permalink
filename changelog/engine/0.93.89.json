@@ -1,0 +1,59 @@
+{
+  "version": "0.93.89",
+  "since": "0.93.89",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Des environnements nommés qui changent de branche",
+    "en": "Named environments that switch branches"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "breaking": true,
+      "scope": "cloud",
+      "areas": ["console", "hosting", "cli", "mcp"],
+      "title": {
+        "fr": "Un environnement sert une branche, et peut en changer",
+        "en": "An environment serves a branch, and can switch to another"
+      },
+      "text": {
+        "fr": "Le sélecteur de la console ne liste plus que tes environnements : Production, et ceux que tu nommes librement (« Démo », « Recette »), chacun avec la branche qu’il sert. Un nouvel environnement naît vide et ne coûte rien tant qu’il ne sert aucune branche. « Changer de branche » lui fait servir une autre branche : ses données de chaque branche sont mises de côté puis reprises quand il y revient. La première fois, tu choisis d’où viennent ses données : une copie de la production (par défaut) ou d’un autre environnement, puis les migrations de la branche ; ou une base vide, migrations et seed rejoués. Son adresse ne change pas ; son engine redémarre, une courte coupure mesurée et annoncée avant le geste. Plusieurs environnements peuvent servir la même branche : un push les déploie tous. La production reste sur le tronc et avance par fusion.",
+        "en": "The console selector now lists only your environments: Production, and the ones you name freely (\"Demo\", \"Staging\"), each with the branch it serves. A new environment starts empty and costs nothing until it serves a branch. \"Switch branch\" makes it serve another branch: its data for each branch is set aside, then picked up again when it comes back. The first time, you choose where its data comes from: a copy of production (the default) or of another environment, then the branch's migrations; or an empty database, migrations and seed replayed. Its address does not change; its engine restarts, a short cut measured and announced before you confirm. Several environments can serve the same branch: a push deploys them all. Production stays on the trunk and moves by merge."
+      },
+      "action": {
+        "fr": "Rien à faire pour tes environnements existants : ils gardent leur nom, leur adresse, leur branche et leurs données. Pour mettre une branche en ligne, choisis un environnement (« Changer de branche », ou poad env switch <env> <branche>) ou crée-en un (« Nouvel environnement », ou poad env create <nom> --branch <branche>), avec le CLI 2.81.64 ou plus (npm i -g poad).",
+        "en": "Nothing to do for your existing environments: they keep their name, address, branch and data. To put a branch online, pick an environment (\"Switch branch\", or poad env switch <env> <branch>) or create one (\"New environment\", or poad env create <name> --branch <branch>), with CLI 2.81.64 or later (npm i -g poad)."
+      },
+      "slug": "environnements-nommes",
+      "page": {
+        "what": {
+          "fr": "Les environnements deviennent des lieux nommés (Production, « Démo »…) qui servent une branche. Tu changes la branche servie sans changer d’adresse, et chaque environnement retrouve ses propres données pour chaque branche.",
+          "en": "Environments become named places (Production, \"Demo\"…) that serve a branch. You change the branch served without changing the address, and each environment finds its own data again for each branch."
+        },
+        "how": {
+          "fr": [
+            "Dans la barre du haut, ouvre le sélecteur : chaque environnement montre la branche qu’il sert, ou « vide ».",
+            "« Nouvel environnement » : un nom court ; il naît vide, ou sert tout de suite une branche.",
+            "Sur un environnement, « Changer de branche » (« Choisir une branche » s’il est vide) : la branche, puis, la première fois, « Copier depuis » (Production, un autre environnement ou Vide). La coupure prévue est indiquée, confirme.",
+            "Si la source a des migrations que la branche n’a pas, le geste est refusé avant toute copie : choisis une autre source ou Vide.",
+            "« Tous les environnements » : état, branche, version d’engine, dernier déploiement et ressources (CPU, mémoire, disque).",
+            "En ligne de commande : poad env ls, poad env create <nom> [--branch <b>], poad env switch <env> <b> [--from <env> | --empty]."
+          ],
+          "en": [
+            "In the top bar, open the selector: each environment shows the branch it serves, or \"empty\".",
+            "\"New environment\": a short name; it starts empty, or serves a branch right away.",
+            "On an environment, \"Switch branch\" (\"Choose a branch\" when empty): the branch, then, the first time, \"Copy from\" (Production, another environment or Empty). The expected cut is shown, confirm.",
+            "If the source has migrations the branch lacks, the switch is refused before anything is copied: pick another source or Empty.",
+            "\"All environments\": state, branch, engine version, last deploy and resources (CPU, memory, disk).",
+            "From the command line: poad env ls, poad env create <name> [--branch <b>], poad env switch <env> <b> [--from <env> | --empty]."
+          ]
+        },
+        "doc": "git",
+        "why": {
+          "fr": "Montrer une branche à quelqu’un ne demande plus un nouvel environnement à chaque fois : tu gardes quelques environnements stables, avec des adresses qui ne bougent pas, et tu y fais passer les branches, chacun avec ses propres données.",
+          "en": "Showing a branch to someone no longer needs a new environment every time: you keep a few stable environments, with addresses that never move, and pass branches through them, each with its own data."
+        }
+      }
+    }
+  ]
+}
