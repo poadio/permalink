@@ -1,0 +1,54 @@
+{
+  "version": "0.93.97",
+  "since": "0.93.95",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Un environnement tourne dès sa création, une branche se sert d’un clic",
+    "en": "An environment runs as soon as it is created, a branch is served in one click"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "hosting", "cli", "mcp"],
+      "title": {
+        "fr": "Nouvel environnement, puis « Servir ici »",
+        "en": "New environment, then \"Serve here\""
+      },
+      "text": {
+        "fr": "Un nouvel environnement ne demande que son nom : son engine démarre aussitôt à son adresse, sur main, base vierge (migrations et seed rejoués ; si une migration a besoin de données, poad copie la production à la place). Dans Branches, « Servir ici » sur une branche fait passer l’environnement choisi en haut sur cette branche, après une confirmation courte ; ses données de chaque branche sont gardées et reprises au retour.",
+        "en": "A new environment only asks for its name: its engine starts at once at its address, on main, blank database (migrations and seed replayed; if a migration needs data, poad copies production instead). In Branches, \"Serve here\" on a branch makes the environment chosen at the top serve that branch, after a short confirmation; its data of each branch is kept and resumed when it comes back."
+      },
+      "action": {
+        "fr": "En ligne de commande, mets à jour le CLI (npm i -g poad, 2.81.69 ou plus) : poad env create démarre l’environnement sur main, poad env rm le supprime vraiment.",
+        "en": "From the command line, update the CLI (npm i -g poad, 2.81.69 or later): poad env create starts the environment on main, poad env rm really removes it."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Un changement de branche raté le dit en clair",
+        "en": "A failed branch switch says why, plainly"
+      },
+      "text": {
+        "fr": "Si le passage d’un environnement sur une branche échoue, sa carte et l’écran Branches disent pourquoi en clair (plus de message technique en anglais) et proposent « Réessayer ». Rien n’a changé dans ce cas : l’environnement sert toujours sa branche d’avant.",
+        "en": "If an environment fails to switch to a branch, its card and the Branches screen say why plainly and offer \"Try again\". Nothing changed in that case: the environment still serves its previous branch."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["functions"],
+      "title": {
+        "fr": "Une fonction retirée répond 404",
+        "en": "A removed function answers 404"
+      },
+      "text": {
+        "fr": "Sur une branche qui n’a plus une fonction, l’appel répond 404 « fonction inconnue » au lieu d’une erreur 500.",
+        "en": "On a branch that no longer has a function, calling it answers 404 \"unknown function\" instead of a 500 error."
+      }
+    }
+  ]
+}
