@@ -1,0 +1,31 @@
+{
+  "version": "0.93.85",
+  "since": "0.93.85",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Applications ouvertes et nouvelle version",
+    "en": "Open apps and new versions"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Une nouvelle version ne coupe pas les visiteurs",
+        "en": "A new version never cuts visitors off"
+      },
+      "text": {
+        "fr": "Quand tu publies une application, un visiteur qui l’a ouverte reste sur sa version et passe à la nouvelle à la page suivante. En option, un bandeau discret « Nouvelle version · Recharger » le prévient.",
+        "en": "When you publish an app, a visitor who has it open stays on their version and moves to the new one at the next page. Optionally, a discreet “New version · Reload” banner tells them."
+      },
+      "action": {
+        "fr": "Pour le bandeau : designer › Visibilité › Nouvelle version › Afficher le bandeau, puis publie.",
+        "en": "For the banner: designer › Visibility › New version › Show the banner, then publish."
+      }
+    }
+  ]
+}
