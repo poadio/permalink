@@ -1,0 +1,24 @@
+{
+  "version": "0.93.76",
+  "since": "0.93.75",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Réglages de l’auth et du stockage relus sans redémarrer",
+    "en": "Auth and storage settings reread without a restart"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": ["auth", "storage"],
+      "title": {
+        "fr": "Plus besoin de redémarrer après un git pull",
+        "en": "No restart needed after a git pull"
+      },
+      "text": {
+        "fr": "Quand poad/auth/manifest.json ou poad/storage/manifest.json change (git pull, autre branche), ton projet l’applique tout seul en quelques secondes, sans poad stop ni poad start : comme les fonctions, les flows et les migrations.",
+        "en": "When poad/auth/manifest.json or poad/storage/manifest.json changes (git pull, another branch), your project applies it on its own within seconds, without poad stop or poad start: just like functions, flows and migrations."
+      }
+    }
+  ]
+}
