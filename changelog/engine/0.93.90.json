@@ -1,0 +1,31 @@
+{
+  "version": "0.93.90",
+  "since": "0.93.90",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Fini le bandeau « nouvelle version » qui revient sans cesse",
+    "en": "No more “new version” banner that keeps coming back"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "hosting"
+      ],
+      "title": {
+        "fr": "« Une nouvelle version est disponible » ne revient plus après « Recharger »",
+        "en": "“A new version is available” no longer comes back after “Reload”"
+      },
+      "text": {
+        "fr": "Dans une application publiée, un fichier qui ne se chargeait pas était pris pour une nouvelle version : le bandeau revenait après chaque clic sur « Recharger », même après un rechargement forcé. L'application vérifie maintenant auprès du serveur qu'une nouvelle version existe vraiment avant de recharger ou de le proposer, et ne le repropose jamais si le rechargement ramène la même version. Le bandeau s'affiche désormais en bas à droite, sans recouvrir la barre de navigation.",
+        "en": "In a published application, a file that failed to load was taken for a new version: the banner came back after every click on “Reload”, even after a forced reload. The application now checks with the server that a new version really exists before reloading or offering to, and never offers it again if reloading brings back the same version. The banner now sits at the bottom right, without covering the navigation bar."
+      },
+      "action": {
+        "fr": "Mets à jour l'engine de ton projet : rien à republier, tes applications en profitent au prochain chargement.",
+        "en": "Update your project's engine: nothing to republish, your applications benefit on their next load."
+      }
+    }
+  ]
+}
