@@ -1,0 +1,56 @@
+{
+  "version": "0.93.86",
+  "since": "0.93.86",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Panneaux du canevas : pied, ports et saisie refusée",
+    "en": "Canvas panels: footer, ports and refused input"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Les boutons du pied d’une boîte de dialogue ont leur hauteur",
+        "en": "Dialog footer buttons have their height"
+      },
+      "text": {
+        "fr": "Un bouton posé dans le pied d’une boîte de dialogue, d’un panneau latéral ou d’une bulle d’aide était écrasé contre le bas du pied : il garde maintenant sa hauteur normale.",
+        "en": "A button placed in the footer of a dialog, a side panel or a help popover was squashed against the bottom of the footer: it now keeps its normal height."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Plus de bande vide sous l’en-tête d’un panneau",
+        "en": "No more empty band under a panel header"
+      },
+      "text": {
+        "fr": "Dans un canevas à modèles de panneau, les points d’accroche des liens sont posés sur les bords, à hauteur de l’en-tête : le contenu dessiné suit l’en-tête sans espace perdu.",
+        "en": "In a canvas with panel templates, the link anchors sit on the edges, level with the header: the drawn content follows the header with no wasted space."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Une saisie refusée revient à la valeur enregistrée",
+        "en": "A refused input goes back to the saved value"
+      },
+      "text": {
+        "fr": "Avec l’enregistrement immédiat, la saisie part quand tu fais une pause, plus à chaque touche. Si la base la refuse (une contrainte), le champ revient à la valeur enregistrée et affiche le message ; une seule ligne au journal par saisie refusée, au lieu d’une par touche.",
+        "en": "With immediate saving, your input is sent when you pause, no longer on every key. If the database refuses it (a constraint), the field goes back to the saved value and shows the message; a single log line per refused input instead of one per key."
+      }
+    }
+  ]
+}
