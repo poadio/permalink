@@ -1,0 +1,26 @@
+{
+  "version": "0.93.74",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Connexion réparée sur une branche",
+    "en": "Sign-in fixed on a branch"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "auth",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Connexion sur une branche réparée",
+        "en": "Sign-in on a branch fixed"
+      },
+      "text": {
+        "fr": "Sur une branche tout juste créée, la connexion des utilisateurs pouvait échouer (« signing key not ready ») : chaque branche a maintenant sa propre clé de signature, créée d’elle-même au premier besoin.",
+        "en": "On a freshly created branch, user sign-in could fail (“signing key not ready”): each branch now has its own signing key, created on its own when first needed."
+      }
+    }
+  ]
+}
