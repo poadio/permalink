@@ -1,0 +1,36 @@
+{
+  "version": "0.93.106",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Des environnements toujours copiés, jamais vides",
+    "en": "Environments are always copied, never empty"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting", "database", "console"],
+      "title": {
+        "fr": "Un nouvel environnement part d’une copie de la production",
+        "en": "A new environment starts from a copy of production"
+      },
+      "text": {
+        "fr": "Créer un environnement copie la base de la production (ou d’un autre environnement, si tu le choisis), puis joue les migrations de la branche qu’il sert. La production est seulement lue.",
+        "en": "Creating an environment copies the production database (or another environment's, if you pick one), then runs the migrations of the branch it serves. Production is only read."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["database", "console", "mcp"],
+      "title": {
+        "fr": "« Recopier depuis… »",
+        "en": "“Recopy from…”"
+      },
+      "text": {
+        "fr": "Dans le menu d’un environnement : refais les données de la branche qu’il sert à partir d’une copie de la production ou d’une autre branche qu’il garde. L’environnement passe sur la nouvelle base sans coupure, et le code ne change pas. Aussi dans le MCP, avec branch_recopy.",
+        "en": "In an environment's menu: rebuild the data of the branch it serves from a copy of production or of another branch it keeps. The environment moves to the new database without an outage, and the code does not change. Also in the MCP, with branch_recopy."
+      }
+    }
+  ]
+}
