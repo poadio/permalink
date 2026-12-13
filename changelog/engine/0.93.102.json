@@ -1,0 +1,50 @@
+{
+  "version": "0.93.102",
+  "since": "0.93.98",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "On passe d’un environnement à l’autre sans attendre",
+    "en": "Switch from one environment to another without waiting"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Sélecteur d’environnements instantané",
+        "en": "Instant environment selector"
+      },
+      "text": {
+        "fr": "Toutes les consoles d’un projet s’ouvrent à l’adresse de la production. Passer de Production à Recette ne recharge plus la page : la console de l’autre environnement est prête dès l’ouverture du sélecteur, et le passage prend une fraction de seconde.",
+        "en": "All consoles of a project open at the production address. Going from Production to Staging no longer reloads the page: the other environment's console is ready as soon as the selector opens, and the switch takes a fraction of a second."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Création et changement de branche suivis dans la carte",
+        "en": "Creation and branch switch followed in the card"
+      },
+      "text": {
+        "fr": "Dans l’écran Environnements, la carte d’un environnement qui naît ou change de branche montre ses vraies étapes, leur durée et le temps écoulé, sans quitter l’écran.",
+        "en": "In the Environments screen, the card of an environment being created or switching branch shows its real steps, their duration and the elapsed time, without leaving the screen."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Supprimer un environnement, toujours possible",
+        "en": "Removing an environment always works"
+      },
+      "text": {
+        "fr": "Un environnement se supprime même depuis sa propre console ; sa carte se grise tout de suite, puis disparaît. Un échec le dit en clair, avec « Réessayer ». Quand ton offre n’a plus de place pour un environnement, le dialogue dit lequel l’occupe et propose de le supprimer ou de changer d’offre.",
+        "en": "An environment can be removed even from its own console; its card greys out at once, then disappears. A failure says so plainly, with \"Try again\". When your plan has no room left for an environment, the dialog says which one uses it and offers to remove it or change plan."
+      }
+    }
+  ]
+}
