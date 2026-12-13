@@ -42,31 +42,65 @@
       "type": "new",
       "scope": "both",
       "areas": [
-        "designer"
+        "hosting",
+        "functions",
+        "flows"
       ],
       "title": {
-        "fr": "Les nœuds d’un diagramme se déplacent",
-        "en": "Diagram nodes can be moved"
+        "fr": "Déployer sans coupure",
+        "en": "Deploy without downtime"
       },
       "text": {
-        "fr": "Dans un diagramme (organigramme, schéma de données, logigramme, états, réseau), glisse un nœud à la souris ou au doigt, ou déplace-le avec Alt + flèches. Lie les champs x et y : la place est enregistrée dans ta table, et « Réorganiser » remet tout en ordre automatique. Une écriture refusée remet le nœud à sa place et se lit dans poad logs.",
-        "en": "In a diagram (org chart, data model, flowchart, states, network), drag a node with the mouse or a finger, or move it with Alt + arrows. Bind the x and y fields: the place is saved in your table, and “Reorganize” puts everything back in automatic order. A refused write puts the node back and shows up in poad logs."
+        "fr": "Un push applique la nouvelle version de ton application sans redémarrer : aucune requête refusée, les WebSocket restent ouverts. Une fonction en cours finit sur l’ancienne version, les appels suivants vont à la nouvelle ; un flow commencé finit avec la définition et les variables de son départ.",
+        "en": "A push applies the new version of your app without a restart: no request refused, WebSockets stay open. A running function finishes on the old version, the next calls go to the new one; a started flow finishes with the definition and variables it started with."
       }
     },
     {
       "type": "improved",
       "scope": "both",
       "areas": [
-        "designer",
-        "console"
+        "hosting",
+        "auth"
       ],
       "title": {
-        "fr": "Le designer sur téléphone",
-        "en": "The designer on a phone"
+        "fr": "Secrets et réglages changés à chaud",
+        "en": "Secrets and settings changed live"
       },
       "text": {
-        "fr": "Sur un écran de téléphone, les propriétés s’ouvrent en feuille du bas, pleine largeur, et le bouton Page reste dans la barre.",
-        "en": "On a phone screen, properties open as a full-width bottom sheet, and the Page button stays in the bar."
+        "fr": "E-mail, sortie, clés du projet et config.toml sont relus en une seconde par chaque service, sans redémarrage ; un secret changé est vu à l’appel suivant. En local, poad start sur un projet lancé applique ce qui a changé dans [smtp], [egress] et secrets.toml.",
+        "en": "Email, outbound access, project keys and config.toml are reread within a second by every service, without a restart; a changed secret is seen on the next call. Locally, poad start on a running project applies what changed in [smtp], [egress] and secrets.toml."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database",
+        "cli"
+      ],
+      "title": {
+        "fr": "Migrations qui cassent l’ancienne version : prévenu",
+        "en": "Migrations that break the old version: warned"
+      },
+      "text": {
+        "fr": "Une migration qui casserait le code encore en service (colonne retirée ou renommée…) est signalée dans la console, le CLI et le MCP, avec un découpage en deux pushs : élargir d’abord, resserrer ensuite.",
+        "en": "A migration that would break the code still running (a column removed or renamed…) is flagged in the console, the CLI and the MCP, with a split into two pushes: widen first, narrow next."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "cli",
+        "logs"
+      ],
+      "title": {
+        "fr": "poad probe : mesurer une bascule",
+        "en": "poad probe: measure a cut-over"
+      },
+      "text": {
+        "fr": "Pendant un déploiement, poad probe interroge tes adresses et garde un WebSocket ouvert : erreurs, coupures, plus long trou et latence, avec un bilan dans les journaux.",
+        "en": "During a deploy, poad probe calls your addresses and keeps a WebSocket open: errors, cuts, longest gap and latency, with a summary in the logs."
       }
     }
   ]
