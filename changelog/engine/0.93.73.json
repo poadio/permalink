@@ -1,0 +1,42 @@
+{
+  "version": "0.93.73",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Écritures refusées : suppressions et stores de l’application",
+    "en": "Refused writes: deletions and app-wide stores"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Une suppression refusée laisse sa ligne, une seule fois",
+        "en": "A refused deletion leaves its line, once"
+      },
+      "text": {
+        "fr": "Une suppression refusée par tes règles d’accès apparaît maintenant dans poad logs (app_store_write_error), même quand l’écran revient aussitôt à l’état enregistré, et elle n’est plus envoyée deux fois.",
+        "en": "A deletion refused by your access rules now shows in poad logs (app_store_write_error), even when the screen goes straight back to the saved state, and it is no longer sent twice."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Stores de l’application aussi dans poad logs",
+        "en": "App-wide stores in poad logs too"
+      },
+      "text": {
+        "fr": "Les écritures refusées des stores déclarés pour toute l’application laissent elles aussi app_store_write_error, avec scope front (scope page pour ceux d’une page).",
+        "en": "Refused writes of stores declared for the whole app also leave app_store_write_error, with scope front (scope page for a page’s stores)."
+      }
+    }
+  ]
+}
