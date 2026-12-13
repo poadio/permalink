@@ -1,0 +1,42 @@
+{
+  "version": "0.93.82",
+  "since": "0.93.82",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Cartes du schéma plus fluides",
+    "en": "Smoother schema maps"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database",
+        "console"
+      ],
+      "title": {
+        "fr": "Cartes du schéma plus fluides, sans bibliothèque tierce",
+        "en": "Smoother schema maps, without a third-party library"
+      },
+      "text": {
+        "fr": "La carte des tables et la carte du schéma d’une table sont redessinées sur le canevas de poad : rangées par colonne, liens à angles droits avec flèches et cardinalités, un cadre par schéma, voisins en évidence au survol, double clic pour ouvrir une table, tirer un champ vers une autre table pour les lier. Une base de 300 tables se parcourt à 60 images par seconde.",
+        "en": "The tables map and a table’s schema map are redrawn on poad’s canvas: one row per column, right-angled links with arrows and cardinalities, one frame per schema, neighbours highlighted on hover, double-click to open a table, drag a field onto another table to link them. A 300-table database pans at 60 frames per second."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Canevas : fils à angles droits et voisins en évidence",
+        "en": "Canvas: right-angled links and highlighted neighbours"
+      },
+      "text": {
+        "fr": "Dans le designer d’applications, le Canevas gagne des fils à angles droits, la mise en évidence des voisins au survol, une molette qui déplace la vue, et des panneaux qu’on déplace sans tirer de fil.",
+        "en": "In the application designer, the Canvas gets right-angled links, neighbours highlighted on hover, a wheel that pans the view, and panels you move without drawing links."
+      }
+    }
+  ]
+}
