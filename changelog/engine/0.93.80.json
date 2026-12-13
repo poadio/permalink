@@ -1,0 +1,42 @@
+{
+  "version": "0.93.80",
+  "since": "0.93.79",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Diagrammes à nœuds déplaçables, designer sur téléphone",
+    "en": "Diagrams with movable nodes, designer on a phone"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Les nœuds d’un diagramme se déplacent",
+        "en": "Diagram nodes can be moved"
+      },
+      "text": {
+        "fr": "Dans un diagramme (organigramme, schéma de données, logigramme, états, réseau), glisse un nœud à la souris ou au doigt, ou déplace-le avec Alt + flèches. Lie les champs x et y : la place est enregistrée dans ta table, et « Réorganiser » remet tout en ordre automatique. Une écriture refusée remet le nœud à sa place et se lit dans poad logs.",
+        "en": "In a diagram (org chart, data model, flowchart, states, network), drag a node with the mouse or a finger, or move it with Alt + arrows. Bind the x and y fields: the place is saved in your table, and “Reorganize” puts everything back in automatic order. A refused write puts the node back and shows up in poad logs."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "title": {
+        "fr": "Le designer sur téléphone",
+        "en": "The designer on a phone"
+      },
+      "text": {
+        "fr": "Sur un écran de téléphone, les propriétés s’ouvrent en feuille du bas, pleine largeur, et le bouton Page reste dans la barre.",
+        "en": "On a phone screen, properties open as a full-width bottom sheet, and the Page button stays in the bar."
+      }
+    }
+  ]
+}
