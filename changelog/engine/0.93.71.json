@@ -1,0 +1,42 @@
+{
+  "version": "0.93.71",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "Canevas et diagrammes : les refus se voient",
+    "en": "Canvas and diagrams: refusals now show"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Canevas de panneaux : écriture refusée, plus d’état trompeur",
+        "en": "Node canvas: refused writes no longer mislead"
+      },
+      "text": {
+        "fr": "Quand tes règles d’accès refusent un déplacement, un nouveau fil ou une suppression, le canevas revient à l’état enregistré (le fil refusé disparaît, le panneau reparaît) et poad logs le dit : app_node_canvas_write_error, avec le composant, l’opération, le store et le code d’erreur.",
+        "en": "When your access rules refuse a move, a new wire or a deletion, the canvas goes back to the saved state (the refused wire disappears, the panel comes back) and poad logs says so: app_node_canvas_write_error, with the component, the operation, the store and the error code."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "logs"
+      ],
+      "title": {
+        "fr": "Liens orphelins et mise en page introuvable dans poad logs",
+        "en": "Orphan links and missing layout engine in poad logs"
+      },
+      "text": {
+        "fr": "Un lien de ton store de liens qui ne mène à aucun panneau ou nœud affiché laisse une ligne (app_node_canvas_link_invalid, app_diagram_link_invalid, avec les liens concernés) ; un diagramme dont le moteur de mise en page ne se charge pas laisse app_diagram_engine_error.",
+        "en": "A link of your links store that leads to no displayed panel or node leaves a line (app_node_canvas_link_invalid, app_diagram_link_invalid, with the links concerned); a diagram whose layout engine fails to load leaves app_diagram_engine_error."
+      }
+    }
+  ]
+}
