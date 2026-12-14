@@ -1,0 +1,17 @@
+{
+  "version": "0.93.118",
+  "date": "2026-12-14",
+  "title": { "fr": "Git depuis n'importe quel environnement", "en": "Git from any environment" },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console", "mcp"],
+      "title": { "fr": "Git marche dans la console de chaque environnement", "en": "Git works in every environment's console" },
+      "text": {
+        "fr": "Historique, Fusionner et Dépôt montrent le dépôt du projet, commun à tous les environnements, depuis Recette comme depuis la Production. Si la Production ne répond pas, un message clair et un bouton Réessayer.",
+        "en": "History, Merge and Repository show the project repository, shared by all environments, from Staging as from Production. If Production doesn't answer, a clear message and a Retry button."
+      }
+    }
+  ]
+}
