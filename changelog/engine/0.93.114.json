@@ -1,0 +1,80 @@
+{
+  "version": "0.93.114",
+  "since": "0.93.112",
+  "date": "2026-12-14",
+  "title": {
+    "fr": "Secrets gardés en PostgreSQL 18, assistant réparé, changement de branche suivi pas à pas",
+    "en": "Secrets kept on PostgreSQL 18, assistant fixed, branch switch followed step by step"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["database", "ai", "console"],
+      "title": {
+        "fr": "Tes secrets restent lisibles après la montée en PostgreSQL 18",
+        "en": "Your secrets stay readable after the move to PostgreSQL 18"
+      },
+      "text": {
+        "fr": "La montée en PostgreSQL 18 garde désormais la clé du coffre des secrets. Un projet déjà monté la retrouve tout seul tant que l’ancienne base est gardée. Un secret illisible n’empêche plus de lire les autres : il est signalé « illisible, ressaisis-le », et une nouvelle valeur le remplace.",
+        "en": "The move to PostgreSQL 18 now keeps the secrets vault key. A project that already moved gets it back on its own while the previous database is kept. An unreadable secret no longer blocks the others: it is flagged “unreadable, enter it again”, and a new value replaces it."
+      },
+      "action": {
+        "fr": "Si une clé IA ou une connexion est marquée « illisible », ressaisis sa valeur.",
+        "en": "If an AI key or a connection is marked “unreadable”, enter its value again."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["ai", "console"],
+      "title": {
+        "fr": "L’assistant remarche avec tous les fournisseurs",
+        "en": "The assistant works again with every provider"
+      },
+      "text": {
+        "fr": "« Discuter avec ton projet » ne charge plus que les outils dont il a besoin : il marche avec Claude, OpenAI, Mistral et Gemini, et coûte moins cher. Sur un écran (Tables, SQL, Journaux…), il se concentre sur cet écran, et son périmètre s’affiche en haut du panneau. Depuis l’Accueil, il couvre tout ton projet. Le panneau pousse la page au lieu de la recouvrir.",
+        "en": "“Chat with your project” now loads only the tools it needs: it works with Claude, OpenAI, Mistral and Gemini, and costs less. On a screen (Tables, SQL, Logs…), it focuses on that screen, and its scope shows at the top of the panel. From Home, it covers your whole project. The panel pushes the page aside instead of covering it."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Changer de branche, étape par étape",
+        "en": "Switching branches, step by step"
+      },
+      "text": {
+        "fr": "Une fenêtre te montre chaque étape réelle (copie ou reprise de la base, migrations, bascule, vérification) et se ferme seule une fois la branche servie. En cas d’échec, tu vois l’étape en cause et sa raison, avec Réessayer. « Nouvel environnement » reste toujours visible et te dit pourquoi il est indisponible.",
+        "en": "A window shows you each real step (database copy or reuse, migrations, switch, check) and closes on its own once the branch is served. If something fails, you see the step and the reason, with Retry. “New environment” is always visible and tells you why it is unavailable."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console"],
+      "title": {
+        "fr": "Variables en tableau",
+        "en": "Variables as a table"
+      },
+      "text": {
+        "fr": "Nom et valeur côte à côte, la valeur entière en bulle et un bouton pour la copier ; les valeurs par application s’affichent sous leur variable.",
+        "en": "Name and value side by side, the full value in a tooltip and a button to copy it; per-application values show under their variable."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Le lien de la console ne montre plus son jeton",
+        "en": "The console link no longer shows its token"
+      },
+      "text": {
+        "fr": "Le jeton d’ouverture de la console voyage dans la partie de l’adresse que le navigateur garde pour lui, puis s’échange contre une session : les proxys d’entreprise et leurs journaux ne le voient plus dans l’adresse.",
+        "en": "The console opening token travels in the part of the address the browser keeps to itself, then is exchanged for a session: corporate proxies and their logs no longer see it in the address."
+      }
+    }
+  ]
+}
