@@ -1,0 +1,27 @@
+{
+  "version": "0.93.120",
+  "date": "2026-12-14",
+  "title": { "fr": "Ce qui tourne vraiment, et une pause par environnement", "en": "What really runs, and a pause per environment" },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "hosting"],
+      "title": { "fr": "Chaque environnement dit ce qui tourne vraiment", "en": "Each environment shows what really runs" },
+      "text": {
+        "fr": "Commit, date et auteur sont les mêmes dans Environnements, Git › Historique et le MCP. Les gestes faits dans la console et les mises à jour d’engine ne comptent plus comme « en attente ». Un environnement Automatique n’attend jamais : il se met à jour, ou dit pourquoi il n’a pas pu, avec Réessayer. Le suivi d’un changement montre chaque étape.",
+        "en": "Commit, date and author are the same in Environments, Git › History and the MCP. Console changes and engine updates no longer count as “pending”. An Automatic environment never waits: it updates, or says why it could not, with Retry. A change in progress shows every step."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "cli", "hosting"],
+      "title": { "fr": "Pause réglable, réveil à la première requête", "en": "Adjustable pause, wake on first request" },
+      "text": {
+        "fr": "Chaque environnement, Production comprise, a son réglage Pause (de 10 min à 7 jours sans requête ; Toujours allumé avec l’offre Pro) et se réveille seul à la première requête. Mettre en pause, Reprendre et Supprimer se font depuis chaque carte d’Environnements, le MCP et poad env pause|resume.",
+        "en": "Every environment, Production included, has its Pause setting (10 min to 7 days without requests; Always on with the Pro plan) and wakes up by itself on the first request. Pause, Resume and Delete are on each Environments card, in the MCP and with poad env pause|resume."
+      }
+    }
+  ]
+}
