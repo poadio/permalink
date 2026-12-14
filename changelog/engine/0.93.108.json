@@ -1,0 +1,49 @@
+{
+  "version": "0.93.108",
+  "date": "2026-12-13",
+  "title": {
+    "fr": "PostgreSQL 18",
+    "en": "PostgreSQL 18"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["database"],
+      "title": {
+        "fr": "Les projets passent en PostgreSQL 18",
+        "en": "Projects move to PostgreSQL 18"
+      },
+      "text": {
+        "fr": "Un nouveau projet naît en PostgreSQL 18. Un projet existant y monte à la mise à jour de son engine, sans rien faire de ton côté. S’il manque de place, il reste en 17 et Paramètres › Ressources dit pourquoi. Le retour à l’engine d’avant reste possible.",
+        "en": "A new project starts on PostgreSQL 18. An existing project moves to it when its engine is updated, with nothing to do on your side. If space is short, it stays on 17 and Settings › Resources says why. Going back to the previous engine stays possible."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["database"],
+      "title": {
+        "fr": "Copies de base plus rapides sur poad.io",
+        "en": "Faster database copies on poad.io"
+      },
+      "text": {
+        "fr": "Sur poad.io, le disque de la base passe en XFS à la mise à jour. Changer de branche ou recopier une base dans un environnement clone les fichiers au lieu de les recopier un à un. L’ancien disque est gardé.",
+        "en": "On poad.io, the database disk moves to XFS when the engine is updated. Switching branch or recopying a database in an environment clones the files instead of copying them one by one. The previous disk is kept."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["api"],
+      "title": {
+        "fr": "Types GraphQL générés",
+        "en": "Generated GraphQL types"
+      },
+      "text": {
+        "fr": "Les champs xxxCollection de Query deviennent non nuls dans les types générés (pg_graphql 1.5.12).",
+        "en": "The xxxCollection fields of Query become non-null in the generated types (pg_graphql 1.5.12)."
+      }
+    }
+  ]
+}
