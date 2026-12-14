@@ -1,0 +1,78 @@
+{
+  "version": "0.93.117",
+  "since": "0.93.115",
+  "date": "2026-12-14",
+  "title": {
+    "fr": "Retours de qualification : flux, transformations, designer et fusion",
+    "en": "Qualification feedback: streams, transformations, designer and merge"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["realtime", "console"],
+      "title": { "fr": "Nouveau flux : changer de modèle recharge tout, rien n’est écrasé sans toi", "en": "New stream: switching templates reloads everything, nothing is overwritten without you" },
+      "text": {
+        "fr": "Choisir un autre modèle recharge le nom, la description et la déclaration. Un flux du même nom n’est remplacé qu’après confirmation, et deux flux ne partagent une table que si tu le confirmes. Nouvelle option de colonne as: html pour ranger un texte HTML en texte lisible ; le modèle SNCF alertes s’en sert.",
+        "en": "Picking another template reloads the name, description and declaration. A stream with the same name is only replaced after confirmation, and two streams only share a table if you confirm it. New column option as: html stores HTML as readable text; the SNCF alerts template uses it."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["data", "console"],
+      "title": { "fr": "Nouvelle source : la molette défile, « unique » est vérifié partout", "en": "New source: the mouse wheel scrolls, “unique” is checked everywhere" },
+      "text": {
+        "fr": "L’étape des champs défile à la molette et ses boutons restent visibles. « unique » est vérifié sur toutes les lignes lues, et la console dit sur combien.",
+        "en": "The fields step scrolls with the mouse wheel and its buttons stay in view. “unique” is checked on every row read, and the console says how many."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["data", "console", "mcp"],
+      "title": { "fr": "Tables calculées : Enregistrer les construit, et elles vont dans git", "en": "Computed tables: Save builds them, and they go to git" },
+      "text": {
+        "fr": "Enregistrer construit la table tout de suite, sans Lancer. Sur poad.io, elles sont commitées dans ton dépôt comme les flows et les flux. L’éditeur donne l’adresse exacte de l’API (GET /rest/v1/<table>) à copier, propose un recalcul planifié, montre les géométries en clair et arrondit les décimaux. Joindre part d’une autre table et ajoute ses colonnes ; les calculs ne proposent que les colonnes de leur type.",
+        "en": "Save builds the table right away, no Run needed. On poad.io they are committed to your repository like flows and streams. The editor gives the exact API address (GET /rest/v1/<table>) to copy, offers a scheduled refresh, shows geometries as text and rounds decimals. Join starts from another table and adds its columns; aggregates only offer columns of a matching type."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": { "fr": "Applications : temps réel par défaut, pastille « En direct »", "en": "Applications: realtime by default, “Live” badge" },
+      "text": {
+        "fr": "Un store sur une table en temps réel se met à jour seul, et une table calculée en mode vue se relit quand ses tables changent. Les composants concernés montrent « En direct ». Les tables calculées se choisissent directement comme source d’un store.",
+        "en": "A store on a realtime table updates by itself, and a view-mode computed table re-reads when its tables change. The components involved show “Live”. Computed tables can be picked directly as a store source."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Designer : cartes, colonnes et dépôts", "en": "Designer: maps, columns and drops" },
+      "text": {
+        "fr": "Les cartes ne restent plus sur « Chargement de la carte… » et colorent ou dimensionnent leurs points selon un champ. Le tableau d’un gabarit montre toutes ses colonnes. Un composant déposé se place là où tu vises, « Voir comme » s’ouvre au premier clic, un bouton Modifier est sur chaque page du canevas, et la palette distingue « Carte (mise en page) » et « Carte géographique ».",
+        "en": "Maps no longer stay on “Loading map…” and colour or size their points by a field. A template’s table shows all its columns. A dropped component lands where you aim, “View as” opens on the first click, each canvas page has an Edit button, and the palette tells “Card (layout)” from “Geographic map”."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console", "mcp"],
+      "title": { "fr": "Git › Fusionner refait", "en": "Git › Merge redesigned" },
+      "text": {
+        "fr": "Tes branches, tes environnements et la Production en colonnes. Un clic sur une branche dit ce qui part en mots : tables calculées, applications et leurs pages, flux, migrations. En cas de conflit, tu choisis entre les deux versions, avec qui les a changées et quand. L’envoi avance en trois étapes.",
+        "en": "Your branches, environments and Production in columns. Click a branch to see what leaves, in plain words: computed tables, applications and their pages, streams, migrations. On a conflict, you choose between both versions, with who changed them and when. Sending runs in three steps."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": { "fr": "Le lien d’ouverture de la console ne reste plus dans l’adresse", "en": "The console opening link no longer stays in the address bar" },
+      "text": { "fr": "Même quand la console était déjà ouverte.", "en": "Even when the console was already open." }
+    }
+  ]
+}
