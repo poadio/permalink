@@ -1,0 +1,36 @@
+{
+  "version": "0.93.115",
+  "date": "2026-12-14",
+  "title": {
+    "fr": "Où chaque branche est fusionnée, et des panneaux à remplir",
+    "en": "Where each branch is merged, and panels you can fill"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["console", "mcp"],
+      "title": {
+        "fr": "Chaque branche dit où elle est fusionnée",
+        "en": "Each branch tells where it is merged"
+      },
+      "text": {
+        "fr": "« Recette ✓ », « Production ✓ », ou « Fusionnée » quand elle l’est partout, avec la date au survol ; sinon, combien de commits restent à fusionner. Une branche fusionnée partout se supprime en un clic. Dans l’écran Branches, le sélecteur de branche, l’écran Environnements et le MCP. Une fusion en squash ou un rebase n’est pas reconnu.",
+        "en": "“Staging ✓”, “Production ✓”, or “Merged” when it is merged everywhere, with the date on hover; otherwise, how many commits are left to merge. A branch merged everywhere is deleted in one click. In the Branches screen, the branch picker, the Environments screen and the MCP. Squash merges and rebases are not recognized."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": {
+        "fr": "Des composants dans les panneaux redimensionnables et le carrousel",
+        "en": "Components inside resizable panels and the carousel"
+      },
+      "text": {
+        "fr": "Tu déposes enfin des composants dans chaque panneau, horizontal ou vertical ; ils suivent la taille du panneau quand tu le redimensionnes, et la poignée règle les tailles de départ dans le designer. Chaque diapositive d’un carrousel devient aussi une zone à remplir. Panneaux et diapositives se nomment, s’ajoutent, se réordonnent et se retirent comme des onglets. Le MCP sait y placer des composants.",
+        "en": "You can now drop components into each panel, horizontal or vertical; they follow the panel’s size when you resize it, and the handle sets the initial sizes in the designer. Each carousel slide also becomes an area to fill. Panels and slides are named, added, reordered and removed like tabs. The MCP can place components there."
+      }
+    }
+  ]
+}
