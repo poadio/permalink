@@ -1,0 +1,27 @@
+{
+  "version": "0.93.119",
+  "date": "2026-12-14",
+  "title": { "fr": "Chaque environnement se met à jour quand tu le décides", "en": "Each environment updates when you decide" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "cli", "hosting"],
+      "title": { "fr": "Mise à jour : Automatique ou À la demande", "en": "Update: Automatic or On demand" },
+      "text": {
+        "fr": "Dans Environnements, chaque carte a son réglage Mise à jour. La Production démarre À la demande : une fusion dans main ne la change plus, elle affiche les changements en attente, objet par objet, et attend ton « Mettre à jour ». Tu peux aussi planifier la mise à jour ou revenir à une version servie, depuis la console, le MCP ou poad deploy --again.",
+        "en": "In Environments, each card has its Update setting. Production starts On demand: a merge into main no longer changes it, it lists pending changes, object by object, and waits for your “Update”. You can also schedule the update or go back to a served version, from the console, the MCP or poad deploy --again."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": { "fr": "Fusionner dit qui suit", "en": "Merge says who follows" },
+      "text": {
+        "fr": "Avant une fusion, chaque environnement qui suit la branche cible dit s’il se met à jour ou s’il attend.",
+        "en": "Before a merge, each environment following the target branch says whether it updates or waits."
+      }
+    }
+  ]
+}
