@@ -1,0 +1,23 @@
+{
+  "version": "0.93.111",
+  "date": "2026-12-14",
+  "title": {
+    "fr": "Retour arrière plus clair",
+    "en": "Clearer rollback"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "hosting"],
+      "title": {
+        "fr": "Tu sais ce que fait un retour avant de confirmer",
+        "en": "You know what a rollback does before confirming"
+      },
+      "text": {
+        "fr": "Revenir à un engine en PostgreSQL 17 reprend le disque d’avant le passage en 18 : la console te prévient que les écritures faites depuis ne seront pas servies. Paramètres › Ressources liste les disques gardés pour le retour et leur date de retrait. Après un retour interrompu, tu peux remonter vers la version d’où tu venais. Aussi dans le MCP.",
+        "en": "Going back to a PostgreSQL 17 engine takes back the disk from before the move to 18: the console warns you that writes made since then will not be served. Settings › Resources lists the disks kept for a rollback and when they will be removed. After an interrupted rollback, you can move back up to the version you came from. Also in the MCP."
+      }
+    }
+  ]
+}
