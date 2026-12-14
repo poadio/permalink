@@ -1,0 +1,36 @@
+{
+  "version": "0.93.110",
+  "date": "2026-12-14",
+  "title": {
+    "fr": "Passage en PostgreSQL 18 plus sûr",
+    "en": "Safer move to PostgreSQL 18"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["database"],
+      "title": {
+        "fr": "La montée en 18 demande une place à la taille de la base",
+        "en": "The move to 18 asks for space sized to the database"
+      },
+      "text": {
+        "fr": "La place demandée pour passer en PostgreSQL 18 suit maintenant la taille de ta base. Une petite base sur un petit disque monte en 18 au lieu de rester en 17.",
+        "en": "The space needed to move to PostgreSQL 18 now follows the size of your database. A small database on a small disk moves to 18 instead of staying on 17."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["database", "console", "mcp"],
+      "title": {
+        "fr": "L’ancienne base 17 est retirée après 24 h",
+        "en": "The old 17 database is removed after 24 h"
+      },
+      "text": {
+        "fr": "Après le passage en PostgreSQL 18, l’ancienne base est gardée 24 h pour un retour arrière, puis retirée automatiquement pour libérer le disque. Paramètres › Ressources montre la date, et le MCP aussi.",
+        "en": "After the move to PostgreSQL 18, the old database is kept 24 h for a rollback, then removed automatically to free the disk. Settings › Resources shows the date, and so does the MCP."
+      }
+    }
+  ]
+}
