@@ -26,7 +26,7 @@
     {
       "type": "new",
       "scope": "both",
-      "areas": ["console", "git"],
+      "areas": ["console", "database"],
       "title": { "fr": "L'écran Modifications", "en": "The Changes screen" },
       "text": {
         "fr": "Dans Livraison, tout ce qui a changé dans le projet, en phrases (« Table clients : colonne actif ajoutée »), avec le détail et « Revenir à avant ». La vue « Cette branche » liste objet par objet ce qu'une branche change, annonce les conflits avant la fusion et laisse choisir quoi garder. Une carte « Derniers changements » arrive sur l'Accueil.",
