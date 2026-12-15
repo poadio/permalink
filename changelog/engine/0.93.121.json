@@ -1,0 +1,37 @@
+{
+  "version": "0.93.121",
+  "date": "2026-12-15",
+  "title": { "fr": "Des KPI justes, calculés par le serveur", "en": "Correct KPIs, computed by the server" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "data", "api", "mcp"],
+      "title": { "fr": "Chaque liaison déclare son calcul", "en": "Each binding declares its calculation" },
+      "text": {
+        "fr": "Un KPI ou un graphique choisit son calcul dans la section Calcul : Nombre, Somme, Moyenne, Médiane, Min, Max, Valeurs distinctes, avec condition, regroupement, top N et comparaison à la période précédente. Le serveur calcule sur tout le résultat filtré, sous les droits de celui qui regarde, et le composant affiche « moyenne sur 2 190 lignes ». Changer de page ne change jamais un calcul. Aussi dans data-js (calc()) et le MCP (db_calc).",
+        "en": "A KPI or a chart picks its calculation in the Calculation section: Count, Sum, Average, Median, Min, Max, Distinct values, with a condition, grouping, top N and comparison with the previous period. The server computes over the whole filtered result, with the viewer's rights, and the component shows “average over 2,190 rows”. Changing page never changes a calculation. Also in data-js (calc()) and the MCP (db_calc)."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Compter sans colonne, et des formules filtrables", "en": "Count without a column, and filterable formulas" },
+      "text": {
+        "fr": "Un graphique compte les lignes par libellé sans colonne numérique, et le groupe vide s'affiche « (vide) ». Les formules du store sont calculées par le serveur : elles se filtrent et se trient comme une vraie colonne.",
+        "en": "A chart counts rows per label without a numeric column, and the empty group shows “(empty)”. Store formulas are computed by the server: they can be filtered and sorted like a real column."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "console", "realtime"],
+      "title": { "fr": "Un réglage faux ne casse plus la page", "en": "A wrong setting no longer breaks the page" },
+      "text": {
+        "fr": "Une formule en cours de saisie ne refuse plus toute la page : l'erreur reste sur son champ, le brouillon est gardé, et Publier liste ce qu'il faut corriger. Plus de frappe perdue dans les champs du designer. Enregistrer un flux temps réel dit ce qui s'est passé (migration écrite, flux redémarré). Le designer prévient quand une page ouverte à tous lit une source réservée aux membres.",
+        "en": "A formula being typed no longer rejects the whole page: the error stays on its field, the draft is kept, and Publish lists what to fix. No more lost keystrokes in designer fields. Saving a realtime stream says what happened (migration written, stream restarted). The designer warns when a page open to everyone reads a members-only source."
+      }
+    }
+  ]
+}
