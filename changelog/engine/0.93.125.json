@@ -1,0 +1,47 @@
+{
+  "version": "0.93.125",
+  "date": "2026-12-15",
+  "title": { "fr": "Des erreurs claires pour vos utilisateurs", "en": "Clear errors for your users" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["data", "api", "database", "mcp", "logs", "cli"],
+      "title": { "fr": "Erreurs traduites et lisibles", "en": "Translated, readable errors" },
+      "text": {
+        "fr": "Quand une écriture échoue, votre application reçoit une phrase claire, en français ou en anglais selon la langue du visiteur : « La valeur de « E-mail » est déjà utilisée. », « Impossible de supprimer : 3 lignes de « commandes » y sont liées. »… Plus jamais de message technique de la base, ni de nom de contrainte, ni la valeur saisie. Chaque erreur porte sa famille (doublon, champ obligatoire, accès refusé, session expirée…) et un numéro de demande qui la retrouve dans les journaux (poad logs data error_kind=duplicate). Vous pouvez écrire votre propre message pour une règle d'accès ou une contrainte, dans une migration ou par l'assistant.",
+        "en": "When a write fails, your app gets a clear sentence, in French or English depending on the visitor's language: “The value of “E-mail” is already used.”, “Cannot delete: 3 rows of “orders” are linked to it.”… Never again a technical database message, a constraint name or the value entered. Each error carries its family (duplicate, required field, access denied, session expired…) and a request number that finds it in the logs (poad logs data error_kind=duplicate). You can write your own message for an access rule or a constraint, in a migration or through the assistant."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["api", "data"],
+      "title": { "fr": "Modifier ou supprimer une ligne absente répond 403", "en": "Updating or deleting a missing row answers 403" },
+      "text": {
+        "fr": "Changement de comportement : une modification ou une suppression qui vise une ligne par sa clé (id = 4) et ne touche aucune ligne répond désormais 403, au lieu d'un succès vide. La ligne n'existe pas, ou vos règles d'accès vous la cachent. Une modification de plusieurs lignes par un autre filtre qui ne touche rien reste un succès. Si votre code comptait sur l'ancien succès vide, traitez ce 403.",
+        "en": "Behaviour change: an update or a delete that targets one row by its key (id = 4) and changes no row now answers 403 instead of an empty success. The row does not exist, or your access rules hide it from you. A bulk update with another filter that changes nothing is still a success. If your code relied on the old empty success, handle this 403."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "« Quand une erreur survient » dans vos applications", "en": "“When an error occurs” in your apps" },
+      "text": {
+        "fr": "Chaque composant, chaque page et l'application ont un événement « Quand une erreur survient ». Une erreur remonte du composant à la page puis à l'application, jusqu'au premier qui la traite ; l'action « Laisser remonter » la passe au niveau suivant. Sans rien régler, l'utilisateur voit la phrase traduite, l'écran de connexion quand sa session a expiré, et jamais un écran blanc.",
+        "en": "Every component, every page and the app have a “When an error occurs” event. An error bubbles up from the component to the page then to the app, to the first one that handles it; the “Let it bubble up” action passes it to the next level. With nothing set, the user sees the translated sentence, the sign-in screen when their session has expired, and never a blank screen."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "flows", "console", "mcp"],
+      "title": { "fr": "Designer plus fluide", "en": "Smoother designer" },
+      "text": {
+        "fr": "Une formule tapée vite ne perd plus de caractère et « ( » après une fonction accepte la suggestion. « Relier » rattache d'un coup les colonnes introuvables d'une page à celles de votre table. Les valeurs JSON d'un flow ne se remettent plus en forme pendant la frappe. Les liens directs vers un flow, une fonction ou une page d'application ouvrent bien cette page. Le bandeau « réglages à corriger » disparaît : une ancienne forme est signalée sur son champ, avec ce qu'il faut écrire à la place, et un texte à calcul garde son texte.",
+        "en": "A formula typed fast no longer loses characters and “(” after a function accepts the suggestion. “Connect” maps a page's missing columns to your table's columns in one go. A flow's JSON values are no longer reformatted while you type. Direct links to a flow, a function or an app page open that page. The “settings to fix” banner is gone: an old form is flagged on its field, with what to write instead, and a calculated text keeps its text."
+      }
+    }
+  ]
+}
