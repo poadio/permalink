@@ -1,0 +1,47 @@
+{
+  "version": "0.93.122",
+  "date": "2026-12-15",
+  "title": { "fr": "Tableaux justes, formules partout, actions qui écrivent", "en": "Correct tables, formulas everywhere, actions that write" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Graphiques et tableaux calculés par le serveur", "en": "Charts and tables computed by the server" },
+      "text": {
+        "fr": "La barre « Autres » reste grise et en dernier, un graphique peut porter plusieurs mesures, et le tableau croisé arrive. Le pied d'un tableau totalise tout le résultat filtré, ou seulement les lignes cochées (« 2 lignes sélectionnées · sur 12 lignes »). Les anciens totaux de store et les Vues disparaissent : tout se règle dans la section Calcul.",
+        "en": "The “Others” bar stays grey and last, a chart can carry several measures, and the pivot table arrives. A table footer totals the whole filtered result, or only the checked rows (“2 rows selected · of 12 rows”). The old store totals and Views are gone: everything is set in the Calculation section."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "mcp"],
+      "title": { "fr": "Des formules dans {{ }}, avec complétion", "en": "Formulas inside {{ }}, with completion" },
+      "text": {
+        "fr": "Écrivez « Bonjour {{ upper(client.nom) }} » : ce qui n'est pas un simple chemin est une formule, sans « = ». La complétion propose chemins et fonctions ensemble, un aperçu montre la valeur sous le champ. Nouvelles fonctions : format_number, format_date (dans la langue de la page), matches. Une formule fonctionne maintenant sur toutes les propriétés.",
+        "en": "Write “Hello {{ upper(client.name) }}”: anything that is not a plain path is a formula, no “=” needed. Completion offers paths and functions together, a preview shows the value under the field. New functions: format_number, format_date (in the page language), matches. A formula now works on every property."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "flows"],
+      "title": { "fr": "Actions et flows plus complets", "en": "More complete actions and flows" },
+      "text": {
+        "fr": "« Selon une valeur » s'exécute vraiment, le message de confirmation affiche les valeurs (« Fermer le ticket Imprimante HS ? »), un paramètre de store peut être ignoré quand il est vide. Les flows gagnent l'étape « Pour chaque » et une étape PostgreSQL sur la base du projet sans connexion à créer.",
+        "en": "“Depending on a value” really runs, the confirmation message shows values (“Close ticket Printer down?”), a store parameter can be skipped when empty. Flows gain a “For each” step and a PostgreSQL step on the project database with no connection to create."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "console"],
+      "title": { "fr": "Une page ancienne ne bloque plus rien", "en": "An old page no longer blocks anything" },
+      "text": {
+        "fr": "Après la mise à jour, une page qui utilise une forme retirée s'affiche sans ce réglage et le reste de l'application s'enregistre normalement. L'Accueil signale « N pages ont des réglages à corriger » et « Convertir » (ou « Tout convertir ») les réécrit en un clic, à l'identique à l'écran. Une colonne générée sur une table en temps réel ne bloque plus les écritures.",
+        "en": "After the update, a page using a removed form displays without that setting and the rest of the app saves normally. Home shows “N pages have settings to fix” and “Convert” (or “Convert all”) rewrites them in one click, identical on screen. A generated column on a realtime table no longer blocks writes."
+      }
+    }
+  ]
+}
