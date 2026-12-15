@@ -1,0 +1,37 @@
+{
+  "version": "0.93.123",
+  "date": "2026-12-15",
+  "title": { "fr": "Cartes de 100 000 points, panneau Logique, écran Modifications", "en": "100,000-point maps, Logic panel, Changes screen" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "data", "api"],
+      "title": { "fr": "Des cartes chargées par le serveur", "en": "Maps loaded by the server" },
+      "text": {
+        "fr": "Une carte affiche 100 000 points et plus : le serveur ne renvoie que la partie visible, regroupée en grappes selon le zoom, sous les droits de celui qui regarde. Un texte peut lire la valeur d'un KPI ({{ retardMoyen.value }}) et la mettre en forme. Nouvel onglet Calculs dans l'inspecteur.",
+        "en": "A map shows 100,000 points and more: the server only returns the visible part, grouped into clusters by zoom, with the viewer's rights. A text can read a KPI value ({{ avgDelay.value }}) and format it. New Calculations tab in the inspector."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Le panneau Logique", "en": "The Logic panel" },
+      "text": {
+        "fr": "Visible, Désactivé et les autres réglages oui/non se règlent en Toujours · Jamais · Si… ; Si… ouvre un grand panneau en étapes (Quand, Si, Oui/Non) ou en formule, avec les valeurs lues en direct. « Testé avec » essaie la règle sur une ligne du store ou un rôle (Membre · admin, Visiteur) et le canevas suit. Le même panneau sert aux politiques et à l'étape Si des actions.",
+        "en": "Visible, Disabled and the other yes/no settings become Always · Never · If…; If… opens a large panel in steps (When, If, Yes/No) or as a formula, with live values. “Tested with” tries the rule on a store row or a role (Member · admin, Visitor) and the canvas follows. The same panel serves policies and the If step of actions."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["console", "git"],
+      "title": { "fr": "L'écran Modifications", "en": "The Changes screen" },
+      "text": {
+        "fr": "Dans Livraison, tout ce qui a changé dans le projet, en phrases (« Table clients : colonne actif ajoutée »), avec le détail et « Revenir à avant ». La vue « Cette branche » liste objet par objet ce qu'une branche change, annonce les conflits avant la fusion et laisse choisir quoi garder. Une carte « Derniers changements » arrive sur l'Accueil.",
+        "en": "In Delivery, everything that changed in the project, in sentences (“Table clients: column active added”), with details and “Go back”. The “This branch” view lists object by object what a branch changes, announces conflicts before merging and lets you choose what to keep. A “Latest changes” card arrives on Home."
+      }
+    }
+  ]
+}
