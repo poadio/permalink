@@ -1,0 +1,37 @@
+{
+  "version": "0.93.124",
+  "date": "2026-12-15",
+  "title": { "fr": "Les retours des démos corrigés", "en": "Demo feedback fixed" },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Consulter le code ne convertit plus les actions", "en": "Viewing the code no longer converts actions" },
+      "text": {
+        "fr": "L'onglet Code d'un événement montre le code généré en lecture seule. Seul « Passer en code », avec confirmation, convertit ; « Revenir aux actions » est possible tant que le code n'a pas été modifié. Plus de faux « n'existe pas ici » dans les paramètres d'un store, plus de mot inséré après un chemin, Échap ne ferme plus tout l'éditeur, le menu de l'Aperçu change de page. Le panneau Logique lit la valeur des composants ({{ kpi.value }}).",
+        "en": "An event's Code tab shows the generated code read-only. Only “Switch to code”, with confirmation, converts; “Back to actions” works as long as the code was not edited. No more false “does not exist here” in store parameters, no more word inserted after a path, Escape no longer closes the whole editor, the Preview menu changes page. The Logic panel reads component values ({{ kpi.value }})."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "database"],
+      "title": { "fr": "Gabarits reliés à vos tables, contraintes lisibles", "en": "Templates bound to your tables, readable constraints" },
+      "text": {
+        "fr": "En ajoutant un gabarit, « Relier aux tables » propose une colonne pour chaque colonne de l'exemple ; une colonne absente est signalée sur le canevas. Dans une application, une contrainte refusée donne une phrase claire (« L'adresse e-mail n'a pas le bon format »), sans renvoyer la valeur saisie.",
+        "en": "When adding a template, “Bind to tables” suggests a column for each example column; a missing column is flagged on the canvas. In an app, a rejected constraint gives a clear sentence (“The e-mail address is not valid”), without echoing the value entered."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["flows", "logs", "cli"],
+      "title": { "fr": "Flows plus lisibles", "en": "More readable flows" },
+      "text": {
+        "fr": "}} se ferme tout seul, une seule erreur par faute, la sortie de chaque étape s'affiche après un test, et chaque itération de « Pour chaque » a sa ligne dans le journal (poad logs … index=3).",
+        "en": "}} closes by itself, one error per mistake, each step's output shows after a test, and each “For each” iteration has its own log line (poad logs … index=3)."
+      }
+    }
+  ]
+}
