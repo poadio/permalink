@@ -1,0 +1,120 @@
+{
+  "version": "0.93.130",
+  "date": "2026-12-16",
+  "title": {
+    "fr": "Salons de jeu en temps réel, et des corrections",
+    "en": "Real-time game rooms, and fixes"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "realtime",
+        "functions",
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Salons : des parties à plusieurs en direct",
+        "en": "Rooms: live multiplayer sessions"
+      },
+      "text": {
+        "fr": "Un salon fait tourner une partie partagée (jeu, compteur, tableau commun) : chaque joueur s'y relie directement, voit qui est là et reçoit les changements dans l'instant. Vous écrivez le salon dans votre projet, avec qui peut en ouvrir ou en rejoindre un, et combien de joueurs au plus. Un salon qui se bloque est arrêté seul, sans gêner les autres, et le joueur lit pourquoi. L'écran Salons montre les parties ouvertes, leurs joueurs et leurs journaux ; « Partir d'un gabarit » donne un Compteur partagé prêt à l'emploi, et l'assistant IA sait en créer un.",
+        "en": "A room runs a shared session (a game, a counter, a common board): each player connects to it directly, sees who is there and gets changes instantly. You write the room in your project, with who may open or join one and how many players at most. A room that gets stuck is stopped on its own, without disturbing the others, and the player reads why. The Rooms screen shows open sessions, their players and their logs; “Start from a template” gives a ready-to-use Shared counter, and the AI assistant can create one."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Une ouverture de la console soignée",
+        "en": "A polished console opening"
+      },
+      "text": {
+        "fr": "Pendant que la console s'ouvre, un écran aux couleurs de poad s'affiche, dans votre langue et votre thème, au lieu d'un texte brut puis d'une page vide. Si l'attente dure, il le dit ; si l'ouverture échoue, un message clair propose de réessayer.",
+        "en": "While the console opens, a screen in poad's colours shows up, in your language and theme, instead of plain text and then a blank page. If the wait goes on, it says so; if opening fails, a clear message offers to try again."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Formulaires : toute la largeur, aucun champ coupé",
+        "en": "Forms: full width, no field cut off"
+      },
+      "text": {
+        "fr": "Les formulaires rangés en sections reprennent toute leur largeur : plus de champs étroits ni de date coupée. Un formulaire plus haut que sa place grandit ou défile, mais ne cache jamais le bas de ses champs.",
+        "en": "Forms arranged in sections use their full width again: no more narrow fields or cut-off dates. A form taller than its space grows or scrolls, but never hides the bottom of its fields."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "« Relier » ne casse plus la page",
+        "en": "“Link” no longer breaks the page"
+      },
+      "text": {
+        "fr": "Relier un Répéteur ou une liste à de nouvelles colonnes ne crée plus de champ en double et ne rend plus la page invalide : la console vérifie tout avant d'enregistrer, et Annuler remet la page comme avant.",
+        "en": "Linking a Repeater or a list to new columns no longer creates a duplicate field or makes the page invalid: the console checks everything before saving, and Undo puts the page back as it was."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Migrations enregistrées qui se rejouent partout",
+        "en": "Saved migrations that replay everywhere"
+      },
+      "text": {
+        "fr": "Une migration enregistrée depuis la console pouvait appeler une fonction avant de la créer, et échouer sur une base neuve (autre poste, nouvelle branche, reprise). Les fonctions passent désormais avant ce qui les utilise, et poad vérifie que la migration se rejoue sur une base vide avant de l'écrire.",
+        "en": "A migration saved from the console could call a function before creating it, and fail on a fresh database (another computer, a new branch, a restore). Functions now come before what uses them, and poad checks that the migration replays on an empty database before writing it."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "ai"
+      ],
+      "title": {
+        "fr": "Composants : micro, scanner, Chat IA, listes liées",
+        "en": "Components: microphone, scanner, AI chat, linked lists"
+      },
+      "text": {
+        "fr": "Le lecteur du micro affiche la durée de la prise, le scanner garde son résultat dans sa case, et un Chat IA sans fournisseur dit qu'il n'est pas encore configuré au lieu de « Réessayez ». Une liste liée à une table vide accepte sa première ligne, et « Selon une valeur » fonctionne de nouveau dans les pages passées en code.",
+        "en": "The microphone player shows the take's length, the scanner keeps its result inside its box, and an AI chat with no provider says it is not set up yet instead of “Try again”. A list linked to an empty table accepts its first row, and “Depending on a value” works again in pages switched to code."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Votre heure, partout",
+        "en": "Your time, everywhere"
+      },
+      "text": {
+        "fr": "« Revenir à cette version » date le retour à votre heure, depuis la console comme depuis l'assistant IA. L'historique montre aussi les changements de types, et les éditeurs de code n'ont plus qu'un seul cadre.",
+        "en": "“Go back to this version” dates the change in your own time, from the console as from the AI assistant. The history also shows type changes, and code editors now have a single frame."
+      }
+    }
+  ]
+}
