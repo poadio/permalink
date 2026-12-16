@@ -1,0 +1,77 @@
+{
+  "version": "0.93.128",
+  "date": "2026-12-16",
+  "title": { "fr": "Une seule façon d'écrire, partout", "en": "One way to write things, everywhere" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "flows", "data", "auth", "api", "console"],
+      "title": { "fr": "Les mêmes formules dans tout poad", "en": "The same formulas across poad" },
+      "text": {
+        "fr": "Les pages, les flows, les transformations, les e-mails, les connexions et les filtres d'API lisent les {{ }} et les formules exactement de la même façon : mêmes fonctions, mêmes messages d'erreur, même correction proposée. Une formule copiée d'une page vers un flow ou une transformation donne le même résultat.",
+        "en": "Pages, flows, transformations, e-mails, connections and API filters read {{ }} and formulas in exactly the same way: same functions, same error messages, same suggested fix. A formula copied from a page into a flow or a transformation gives the same result."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "flows", "data", "auth", "api", "console"],
+      "title": { "fr": "Le panneau Logique derrière chaque </>", "en": "The Logic panel behind every </>" },
+      "text": {
+        "fr": "Le bouton </> ouvre le même panneau Logique partout : propriétés et éléments de liste du designer, champs des étapes de flow (JSON compris), transformations, modèles d'e-mail, connexions et filtres d'API. On y voit le résultat avec des valeurs d'essai, et Annuler remet la valeur d'avant.",
+        "en": "The </> button opens the same Logic panel everywhere: designer properties and list items, flow step fields (JSON included), transformations, e-mail templates, connections and API filters. You see the result with sample values, and Cancel puts back the previous value."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "flows", "auth"],
+      "title": { "fr": "Un texte qui commence par = reste un texte", "en": "A text starting with = stays a text" },
+      "text": {
+        "fr": "Une seule règle, partout : dans un champ de texte (libellé, message, sujet ou corps d'un e-mail, paramètre d'une action), un = au début s'affiche tel quel et un calcul s'écrit entre {{ }}. Dans un champ de valeur (nombre, couleur, condition, valeur d'un « Définir »), = … reste une formule. Avant, le corps d'un e-mail de flow qui commençait par = était calculé. Si un libellé de vos pages commence par = pour calculer, écrivez le calcul entre {{ }}.",
+        "en": "One rule, everywhere: in a text field (label, message, e-mail subject or body, action parameter), a leading = shows as is and a computation goes inside {{ }}. In a value field (number, colour, condition, value of a “Set”), = … stays a formula. Before, a flow e-mail body starting with = was computed. If a label in your pages starts with = to compute something, write the computation inside {{ }}."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["console", "flows"],
+      "title": { "fr": "Vos modifications en cours ne se perdent plus", "en": "Your unsaved changes are no longer lost" },
+      "text": {
+        "fr": "Ce que vous modifiez dans un éditeur (un flow, une transformation…) est gardé comme brouillon par le projet. Si vous quittez la page, rechargez ou changez d'ordinateur, la console propose de reprendre là où vous en étiez. Quitter un écran avec des changements non enregistrés demande toujours confirmation, de la même façon partout.",
+        "en": "What you change in an editor (a flow, a transformation…) is kept as a draft by the project. If you leave the page, reload or switch computers, the console offers to pick up where you left off. Leaving a screen with unsaved changes always asks for confirmation, the same way everywhere."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console"],
+      "title": { "fr": "Un seul éditeur pour le code et les données", "en": "One editor for code and data" },
+      "text": {
+        "fr": "Partout où la console montre ou fait saisir du JSON, du SQL, du YAML, du HTML ou du code, c'est le même éditeur : coloration, numéros de ligne, erreur indiquée à la ligne et à la colonne près, « Mettre en forme » à la demande, complétion des tables et colonnes en SQL, et « Agrandir » pour travailler en grand.",
+        "en": "Wherever the console shows or asks for JSON, SQL, YAML, HTML or code, it is the same editor: highlighting, line numbers, errors pointed to the exact line and column, “Format” on demand, table and column completion in SQL, and “Expand” to work full size."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Relier, sur tous les composants liés", "en": "Relink, on every bound component" },
+      "text": {
+        "fr": "Quand un composant cite des champs que sa table n'a pas (un gabarit branché sur vos données, par exemple), « Relier » est proposé pour tous les composants liés à un store : listes, formulaires, tableaux de tâches, graphiques… pas seulement les tableaux. L'Aperçu signale discrètement les champs introuvables ; une application publiée ne montre rien.",
+        "en": "When a component cites fields its table does not have (a template plugged into your data, for example), “Relink” is offered on every component bound to a store: lists, forms, task boards, charts… not only tables. The Preview discreetly flags the missing fields; a published app shows nothing."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["data", "api"],
+      "title": { "fr": "Des erreurs TypeScript qu'on comprend", "en": "TypeScript errors you can read" },
+      "text": {
+        "fr": "Dans votre code, une colonne ou une relation mal tapée dans select, where ou include donne un message court et clair, par exemple « unknown column 'sujett' in 'tickets' », au lieu d'une longue erreur illisible (@poadio/data-js 0.9.1, @poadio/data 0.2.53). Les bibliothèques sont aussi vérifiées ensemble, dans un projet Next.js, Vue, Angular et sans framework, avant chaque publication.",
+        "en": "In your code, a mistyped column or relation in select, where or include gives a short, clear message such as “unknown column 'sujett' in 'tickets'”, instead of a long unreadable error (@poadio/data-js 0.9.1, @poadio/data 0.2.53). The libraries are also checked together, in a Next.js, Vue, Angular and plain project, before each release."
+      }
+    }
+  ]
+}
