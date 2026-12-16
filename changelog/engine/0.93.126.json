@@ -1,0 +1,77 @@
+{
+  "version": "0.93.126",
+  "date": "2026-12-16",
+  "title": { "fr": "Temps réel : messages et présence", "en": "Real-time: messages and presence" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["realtime", "api", "functions", "console", "mcp", "logs"],
+      "title": { "fr": "Diffusion et présence", "en": "Broadcast and presence" },
+      "text": {
+        "fr": "Vos utilisateurs s'échangent des messages en direct sur des canaux nommés, publics ou privés, et voient qui est connecté : arrivées et départs arrivent au fur et à mesure. Un envoi peut attendre la confirmation du serveur (« ok », « trop de messages », « délai dépassé »). Une fonction diffuse un message avec poad.broadcast. Le nouvel écran Temps réel montre les canaux actifs, les connexions et les limites ; l'assistant sait lister les canaux et diffuser. Chaque arrivée, départ et refus est dans les journaux.",
+        "en": "Your users exchange live messages on named channels, public or private, and see who is online: arrivals and departures come in as they happen. A send can wait for the server's confirmation (“ok”, “too many messages”, “timed out”). A function broadcasts a message with poad.broadcast. The new Real-time screen shows the active channels, the connections and the limits; the assistant can list channels and broadcast. Every arrival, departure and refusal is in the logs."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["designer", "realtime"],
+      "title": { "fr": "Un chat dans vos applications", "en": "A chat in your apps" },
+      "text": {
+        "fr": "Dans le designer, l'action « Diffuser » envoie un message sur un canal, l'événement « Quand un message arrive » de la page ou de l'application le reçoit, et un store « Présence » donne la liste des personnes connectées. Le catalogue propose un chat complet, prêt à poser sur une page.",
+        "en": "In the designer, the “Broadcast” action sends a message on a channel, the page's or app's “When a message arrives” event receives it, and a “Presence” store lists the people online. The catalogue offers a complete chat, ready to drop on a page."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["data", "functions", "mcp"],
+      "title": { "fr": "Lire avec select(…), tables liées comprises", "en": "Read with select(…), linked tables included" },
+      "text": {
+        "fr": "poad.from('commandes').select('id, titre, client(nom), lignes(qte)').where({ payee: false }).order('id', 'desc').limit(20) : les colonnes et les tables liées s'écrivent comme avec Supabase, les filtres dans .where({ … }). Une colonne inconnue est soulignée dans l'éditeur. Cela marche aussi dans vos fonctions ; find reste disponible. Les extraits « Connect » de la console utilisent cette forme.",
+        "en": "poad.from('orders').select('id, title, customer(name), lines(qty)').where({ paid: false }).order('id', 'desc').limit(20): columns and linked tables are written as with Supabase, filters go in .where({ … }). An unknown column is underlined in the editor. It works in your functions too; find is still available. The console's “Connect” snippets use this form."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["data", "designer", "realtime"],
+      "title": { "fr": "Vos utilisateurs sont vouvoyés", "en": "Your users are addressed formally" },
+      "text": {
+        "fr": "Toutes les phrases que voient les utilisateurs de vos applications (accès refusé, doublon, session expirée, messages du temps réel…) les vouvoient et sont regroupées par langue, en français et en anglais. La console répond dans la langue que vous y avez choisie.",
+        "en": "Every sentence the users of your apps see (access denied, duplicate, session expired, real-time messages…) uses the formal French “vous” and is grouped by language, in French and English. The console answers in the language you chose in it."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Heures, saisies et suppressions refusées", "en": "Times, refused entries and deletions" },
+      "text": {
+        "fr": "Une date et heure s'affiche à l'heure locale du visiteur (11:03 à Paris, plus 10:03) et une heure choisie s'enregistre avec son fuseau. Une saisie refusée (adresse e-mail invalide…) reste dans le champ pour être corrigée. Une suppression refusée remet la ligne dans la liste, avec un seul envoi et un seul message. « Voir comme » est en lecture seule : une écriture y est annoncée comme non envoyée, sans message trompeur.",
+        "en": "A date and time shows in the visitor's local time (11:03 in Paris, no longer 10:03) and a chosen time is saved with its time zone. A refused entry (invalid e-mail address…) stays in the field to be fixed. A refused deletion puts the row back in the list, with a single request and a single message. “View as” is read-only: a write there is reported as not sent, without a misleading message."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "logs"],
+      "title": { "fr": "« Relier » garde votre mise en page", "en": "“Connect” keeps your layout" },
+      "text": {
+        "fr": "Relier les colonnes d'une page à votre table garde les en-têtes (« N° », « Date »), les largeurs et les formats de la page ; une date va d'office vers la seule colonne date de la table. Chaque « Relier » est dans les journaux, comme depuis l'assistant.",
+        "en": "Connecting a page's columns to your table keeps the page's headers (“No.”, “Date”), widths and formats; a date goes straight to the table's only date column. Every “Connect” is in the logs, as from the assistant."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["hosting"],
+      "title": { "fr": "Pas de commit pour les seuls types générés", "en": "No commit for generated types alone" },
+      "text": {
+        "fr": "Quand seuls les types générés changent, plus de commit automatique « Types » dans le dépôt du projet : ils partent avec votre prochain changement.",
+        "en": "When only the generated types change, there is no more automatic “Types” commit in the project repository: they go with your next change."
+      }
+    }
+  ]
+}
