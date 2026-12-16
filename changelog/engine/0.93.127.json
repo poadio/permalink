@@ -1,0 +1,27 @@
+{
+  "version": "0.93.127",
+  "date": "2026-12-16",
+  "title": { "fr": "Démarrage fiable du temps réel", "en": "Reliable real-time startup" },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["realtime", "data", "api"],
+      "title": { "fr": "L'API ne tombe plus si le bus temps réel tarde", "en": "The API no longer goes down when the real-time bus is late" },
+      "text": {
+        "fr": "Depuis la 0.93.126, un projet pouvait démarrer avec une API qui répondait 502 quand le bus temps réel n'était pas encore prêt. L'API répond maintenant tout de suite ; le temps réel fonctionne en attendant le bus, puis bascule dessus, et se réabonne seul si le bus est coupé puis relancé. Les flows et les fonctions suivent la même règle.",
+        "en": "Since 0.93.126, a project could start with an API answering 502 when the real-time bus was not ready yet. The API now answers right away; real-time works while waiting for the bus, then switches to it, and resubscribes on its own if the bus is cut and restarted. Flows and functions follow the same rule."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["logs", "cli"],
+      "title": { "fr": "Chaque service a ses journaux, poad start vérifie vraiment", "en": "Each service has its logs, poad start really checks" },
+      "text": {
+        "fr": "Les erreurs de chaque service apparaissent sous son propre nom dans les journaux (poad logs data montre data). poad start (CLI 2.81.79) n'annonce « prêt » que lorsque l'API, l'authentification, le stockage et le temps réel répondent ; sinon il nomme le service en cause et la commande pour comprendre.",
+        "en": "Each service's errors appear under its own name in the logs (poad logs data shows data). poad start (CLI 2.81.79) only says “ready” once the API, auth, storage and real-time answer; otherwise it names the failing service and the command to find out why."
+      }
+    }
+  ]
+}
