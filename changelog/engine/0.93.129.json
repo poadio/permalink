@@ -1,0 +1,196 @@
+{
+  "version": "0.93.129",
+  "date": "2026-12-16",
+  "title": {
+    "fr": "Nouveaux composants : voix, caméra, PDF, tableau blanc",
+    "en": "New components: voice, camera, PDF, whiteboard"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Votre propre HTML dans une page",
+        "en": "Your own HTML in a page"
+      },
+      "text": {
+        "fr": "Le composant HTML affiche le HTML que vous écrivez, avec {{ }} pour y mettre vos données. Il est nettoyé à l'affichage (ni script, ni formulaire, ni lien dangereux) et son style ne déborde pas sur le reste de la page. Le composant « Page intégrée » montre la page d'un autre site dans un cadre, avec ce qu'elle a le droit de faire réglé case par case.",
+        "en": "The HTML component shows the HTML you write, with {{ }} to put your data in it. It is cleaned when displayed (no script, no form, no dangerous link) and its style does not spill over the rest of the page. The “Embedded page” component shows a page from another site in a frame, with what it is allowed to do set box by box."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Scanner un QR code ou un code-barres",
+        "en": "Scan a QR code or a barcode"
+      },
+      "text": {
+        "fr": "Le Scanner lit un QR code ou un code-barres (EAN, UPC, Code 128…) avec la caméra du téléphone ou de l'ordinateur et met le code lu dans un champ ou déclenche une action, par exemple retrouver la fiche qui porte ce code. Il fonctionne aussi dans les navigateurs qui n'ont pas de lecteur intégré.",
+        "en": "The Scanner reads a QR code or a barcode (EAN, UPC, Code 128…) with the phone or computer camera, and puts the code in a field or runs an action, for example finding the record that carries that code. It also works in browsers without a built-in reader."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "ai"
+      ],
+      "title": {
+        "fr": "Enregistrer la voix et la transcrire",
+        "en": "Record a voice and transcribe it"
+      },
+      "text": {
+        "fr": "Le composant Micro enregistre la voix d'un bouton (ou en maintenant appuyé), montre le niveau sonore et le temps qui reste, fait réécouter la prise et l'envoie au Stockage. L'action « Transcrire un fichier audio » le change en texte par l'IA du projet ; la dictée du navigateur écrit en direct dans un champ. Un refus du micro est expliqué clairement.",
+        "en": "The Microphone component records a voice with one button (or by holding it), shows the sound level and the time left, plays the take back and sends it to Storage. The “Transcribe an audio file” action turns it into text with the project AI; browser dictation writes live into a field. A blocked microphone is explained clearly."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "ai"
+      ],
+      "title": {
+        "fr": "Chat IA dans vos pages",
+        "en": "AI chat in your pages"
+      },
+      "text": {
+        "fr": "Le Chat IA pose une conversation avec l'IA du projet dans une page : réponses qui s'affichent au fil de l'eau, bouton Arrêter, pièces jointes, Copier, Régénérer, avis pouce haut ou bas, et question dictée au micro. Vous choisissez le modèle, la consigne et qui y a accès ; la conversation peut être gardée dans une table.",
+        "en": "The AI chat puts a conversation with the project AI in a page: answers shown as they arrive, a Stop button, attachments, Copy, Regenerate, thumbs up or down, and a question dictated through the microphone. You choose the model, the instructions and who can use it; the conversation can be kept in a table."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "realtime",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Tableau blanc à plusieurs",
+        "en": "Shared whiteboard"
+      },
+      "text": {
+        "fr": "Le Tableau blanc permet de dessiner à plusieurs en même temps : post-it, formes, flèches, texte, images, avec le curseur et le nom de chacun. Les éléments sont rangés dans une table de votre projet, l'assistant IA peut lire et remplir un tableau, et le gabarit « Atelier post-it » donne un tableau prêt à l'emploi.",
+        "en": "The Whiteboard lets several people draw at the same time: sticky notes, shapes, arrows, text, images, with everyone's cursor and name. Items are kept in a table of your project, the AI assistant can read and fill a board, and the “Sticky-note workshop” template gives a board ready to use."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Formulaire depuis un schéma JSON",
+        "en": "Form from a JSON schema"
+      },
+      "text": {
+        "fr": "Le Formulaire JSON se dessine tout seul à partir d'un schéma JSON : champs, groupes, listes répétées, valeurs permises et contrôles de saisie, avec les mêmes messages d'erreur que vos autres formulaires. Le schéma peut venir du commentaire d'une colonne JSON de votre table.",
+        "en": "The JSON form draws itself from a JSON schema: fields, groups, repeated lists, allowed values and input checks, with the same error messages as your other forms. The schema can come from the comment of a JSON column in your table."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Lire un PDF dans la page",
+        "en": "Read a PDF in the page"
+      },
+      "text": {
+        "fr": "La Visionneuse PDF affiche un document dans la page, même de plusieurs centaines de pages : miniatures, zoom, rotation, recherche surlignée, texte sélectionnable, téléchargement et impression. Elle lit un fichier du Stockage ou une adresse.",
+        "en": "The PDF viewer shows a document in the page, even one of several hundred pages: thumbnails, zoom, rotation, highlighted search, selectable text, download and print. It reads a file from Storage or an address."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "data"
+      ],
+      "title": {
+        "fr": "Formulaires : sections, onglets et tables liées",
+        "en": "Forms: sections, tabs and linked tables"
+      },
+      "text": {
+        "fr": "Un formulaire se range en sections et en onglets, sur une à trois colonnes. Une clé vers une autre table devient d'office une liste avec recherche (avec Ouvrir et Créer), une table de liaison des puces, et les lignes liées une liste. La fiche et ses lignes liées s'enregistrent ensemble, en une seule fois. Chaque utilisateur peut, si vous l'autorisez, réordonner ou masquer des champs pour lui seul.",
+        "en": "A form is arranged in sections and tabs, on one to three columns. A key to another table becomes a searchable list (with Open and Create), a link table becomes chips, and linked rows become a list. The record and its linked rows are saved together, in one go. Each user can, if you allow it, reorder or hide fields just for themselves."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Le Répéteur, fiche par fiche",
+        "en": "The Repeater, card by card"
+      },
+      "text": {
+        "fr": "La vue en fiches devient le Répéteur : chaque ligne se dessine avec vos propres composants, ou avec votre HTML et {{ item.champ }}, et des répéteurs peuvent s'imbriquer. Un clic sur un élément d'une fiche lance l'action que vous avez choisie. « Dessiner la fiche » part des champs de la table.",
+        "en": "The card view becomes the Repeater: each row is drawn with your own components, or with your HTML and {{ item.field }}, and repeaters can be nested. A click on an element of a card runs the action you chose. “Draw the card” starts from the table fields."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Graphiques : vingt types et une galerie",
+        "en": "Charts: twenty types and a gallery"
+      },
+      "text": {
+        "fr": "Le graphique propose vingt types (barres empilées, aires, nuage de points, bulles, carte de chaleur, calendrier, boîtes à moustaches, arbre de surfaces…), des formats de nombres et de monnaie, un deuxième axe, et l'export en image ou en tableau. La console et l'assistant IA proposent le type qui répond le mieux à vos données, et une galerie montre un exemple de chaque.",
+        "en": "Charts come in twenty types (stacked bars, areas, scatter, bubbles, heat map, calendar, box plots, treemap…), number and currency formats, a second axis, and export as an image or a table. The console and the AI assistant suggest the type that best fits your data, and a gallery shows an example of each."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Caméra et micro seulement pour vos pages",
+        "en": "Camera and microphone only for your pages"
+      },
+      "text": {
+        "fr": "Vos applications publiées peuvent demander la caméra et le micro pour elles-mêmes, et pour rien d'autre : une page intégrée d'un autre site n'y a pas accès. Le navigateur demande toujours l'accord de l'utilisateur.",
+        "en": "Your published apps can ask for the camera and the microphone for themselves, and nothing else: an embedded page from another site has no access to them. The browser always asks the user for permission."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Un seul contrôle des données JSON",
+        "en": "One check for JSON data"
+      },
+      "text": {
+        "fr": "Le Formulaire JSON, la vérification de vos pages et les colonnes JSON se contrôlent de la même façon : même règle, mêmes messages. Le schéma d'un Formulaire JSON se modifie dans le même éditeur que le reste du code de la console.",
+        "en": "The JSON form, the check of your pages and JSON columns are validated the same way: same rule, same messages. The schema of a JSON form is edited in the same editor as the rest of the console code."
+      }
+    }
+  ]
+}
