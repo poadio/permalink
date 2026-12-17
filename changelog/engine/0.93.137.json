@@ -1,0 +1,100 @@
+{
+  "version": "0.93.137",
+  "date": "2026-12-17",
+  "milestone": true,
+  "title": {
+    "fr": "Équipe : travaille à plusieurs sur poad.io",
+    "en": "Team: work together on poad.io"
+  },
+  "intro": {
+    "fr": "Une organisation Équipe réunit plusieurs personnes : chacune ne voit que les projets qu'on lui confie, avec le rôle qu'on lui donne.",
+    "en": "A Team organization brings several people together: each sees only the projects entrusted to them, with the role they are given."
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["hosting", "console"],
+      "slug": "equipe-membres-et-roles",
+      "title": {
+        "fr": "Membres, rôles et invitations",
+        "en": "Members, roles and invitations"
+      },
+      "text": {
+        "fr": "Dans une organisation Équipe, invite des personnes par e-mail et donne-leur un rôle (Propriétaire, Admin, Facturation, Membre) et des projets, chacun avec son rôle (Admin, Mainteneur, Développeur, Lecture). Un Membre ne voit que ses projets.",
+        "en": "In a Team organization, invite people by e-mail and give them a role (Owner, Admin, Billing, Member) and projects, each with its own role (Admin, Maintainer, Developer, Read). A Member only sees their projects."
+      },
+      "page": {
+        "what": {
+          "fr": "L'écran Membres de ton organisation liste les personnes, leurs rôles et leurs projets. Une invitation dure 7 jours ; la personne crée son compte depuis le lien et entre tout de suite. Retirer quelqu'un coupe immédiatement ses accès, ses postes liés et ses jetons ; son historique reste signé de son nom.",
+          "en": "Your organization's Members screen lists people, their roles and their projects. An invitation lasts 7 days; the person creates their account from the link and gets in right away. Removing someone cuts their access, linked machines and tokens at once; their history stays signed with their name."
+        },
+        "how": {
+          "fr": ["Demande le passage de ton organisation en Équipe.", "Ouvre Organisations › Membres et clique sur Inviter.", "Choisis le rôle et les projets, puis envoie."],
+          "en": ["Ask for your organization to move to Team.", "Open Organizations › Members and click Invite.", "Pick the role and projects, then send."]
+        },
+        "doc": "equipe",
+        "why": {
+          "fr": "Chacun accède à ce dont il a besoin, rien de plus : le moindre privilège, vérifié à chaque porte (console, git, CLI, assistant).",
+          "en": "Everyone gets what they need and nothing more: least privilege, checked at every door (console, git, CLI, assistant)."
+        }
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console"],
+      "title": {
+        "fr": "Console en lecture seule selon le rôle",
+        "en": "Read-only console by role"
+      },
+      "text": {
+        "fr": "Un compte Lecture ouvre la console en lecture seule ; un Développeur voit la production sans pouvoir la modifier. Les boutons hors de ton rôle sont cachés, et le serveur les refuse de toute façon.",
+        "en": "A Read account opens the console read-only; a Developer sees production without changing it. Buttons outside your role are hidden, and the server refuses them anyway."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["auth", "hosting"],
+      "title": {
+        "fr": "Une adresse, un seul compte",
+        "en": "One address, one account"
+      },
+      "text": {
+        "fr": "Que tu te connectes par mot de passe, Google ou GitHub, la même adresse mène au même compte, dès que le fournisseur certifie l'adresse vérifiée.",
+        "en": "Whether you sign in with a password, Google or GitHub, the same address leads to the same account, as long as the provider certifies the address as verified."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["cli"],
+      "title": {
+        "fr": "Plusieurs comptes dans le CLI",
+        "en": "Several accounts in the CLI"
+      },
+      "text": {
+        "fr": "Avec le CLI 2.81.85, poad login ajoute un compte sans déconnecter les autres ; chaque projet retient celui de son poad link, et poad whoami dit lequel sert dans le dossier.",
+        "en": "With CLI 2.81.85, poad login adds an account without signing out the others; each project remembers the one used by its poad link, and poad whoami tells which one applies in the folder."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI : npm i -g poad",
+        "en": "Update the CLI: npm i -g poad"
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant connaît l'équipe",
+        "en": "Your assistant knows the team"
+      },
+      "text": {
+        "fr": "Le MCP lit les membres et tes propres droits. Inviter, retirer ou changer un rôle reste un geste humain.",
+        "en": "MCP reads the members and your own rights. Inviting, removing or changing a role stays a human action."
+      }
+    }
+  ]
+}

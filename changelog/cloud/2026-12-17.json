@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Ton offre et ses limites, en vue",
+    "en": "Your plan and its limits, in view"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Ton offre et ses limites dans Mon compte",
+        "en": "Your plan and its limits in My account"
+      },
+      "text": {
+        "fr": "Mon compte montre ton offre (Départ ou Pro), tes projets actifs et au total face à leurs limites ; une organisation Équipe montre les siennes. Un refus de création nomme l'offre en cause.",
+        "en": "My account shows your plan (Starter or Pro) and your active and total projects against their limits; a Team organization shows its own. A creation refusal names the plan involved."
+      }
+    }
+  ]
+}
