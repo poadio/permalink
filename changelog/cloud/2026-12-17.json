@@ -34,6 +34,36 @@
         "fr": "En Pro et en Équipe, Mon compte › Consommation montre le calcul du mois par projet et par environnement, le crédit inclus, l'estimation de fin de mois et ton plafond de dépense, activé par défaut. Chaque environnement a une taille, de Micro à XL.",
         "en": "On Pro and Team, My account › Usage shows the month's compute per project and environment, the included credit, the end-of-month estimate and your spending cap, on by default. Each environment has a size, from Micro to XL."
       }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Connexion avec Google",
+        "en": "Sign in with Google"
+      },
+      "text": {
+        "fr": "Tu peux te connecter à poad.io avec ton compte Google, en plus de GitHub et du mot de passe. Une même adresse donne toujours le même compte, quelle que soit la porte.",
+        "en": "You can sign in to poad.io with your Google account, alongside GitHub and password. The same address always leads to the same account, whichever way you sign in."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Confidentialité et conditions",
+        "en": "Privacy and terms"
+      },
+      "text": {
+        "fr": "poad.io a ses pages Confidentialité et Conditions d'utilisation, en lien en bas de l'accueil : quelles données, pour quoi faire, où elles sont hébergées.",
+        "en": "poad.io now has Privacy and Terms of use pages, linked at the bottom of the home page: which data, what for, where it is hosted."
+      }
     }
   ]
 }
