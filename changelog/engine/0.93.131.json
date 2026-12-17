@@ -1,0 +1,86 @@
+{
+  "version": "0.93.131",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Des applications plus justes à l'usage",
+    "en": "Apps that behave as expected"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "title": {
+        "fr": "Le Répéteur ouvre la fiche cliquée",
+        "en": "The repeater opens the clicked record"
+      },
+      "text": {
+        "fr": "Dans une application, cliquer un élément d'un Répéteur relié à une table en fait la fiche courante, comme une ligne de Tableau : un formulaire relié au même store l'affiche aussitôt. Cela vaut aussi dans vos propres applications Vue, React, Angular et composants web.",
+        "en": "In an app, clicking an item of a repeater bound to a table makes it the current record, just like a table row: a form bound to the same store shows it right away. This also works in your own Vue, React, Angular and web-component apps."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Une liste ne montre jamais une valeur refusée",
+        "en": "A list never shows a rejected value"
+      },
+      "text": {
+        "fr": "Quand un formulaire refuse une saisie (un email invalide, par exemple), le tableau à côté garde la valeur enregistrée. Le message et la saisie à corriger restent dans le formulaire.",
+        "en": "When a form rejects an entry (an invalid email, for instance), the table next to it keeps the saved value. The message and the entry to fix stay in the form."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Les formulaires entiers dans le designer",
+        "en": "Whole forms in the designer"
+      },
+      "text": {
+        "fr": "Sur le canevas du designer, un formulaire prend la hauteur dont il a besoin : tous ses champs et ses boutons se voient, comme dans l'Aperçu.",
+        "en": "On the designer canvas, a form takes the height it needs: all its fields and buttons show, as in the preview."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Un flow dit qu'il a un brouillon",
+        "en": "A flow says it has a draft"
+      },
+      "text": {
+        "fr": "Un flow dont vous avez gardé un brouillon l'indique d'un « Brouillon », dans son en-tête et dans la liste des flows.",
+        "en": "A flow whose draft you kept shows a “Draft” tag in its header and in the list of flows."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "La barre de l'Aperçu à sa place",
+        "en": "The preview bar in its place"
+      },
+      "text": {
+        "fr": "La barre Design / Inspecteur / Voir comme de l'Aperçu a sa propre bande et ne recouvre plus le bas du menu.",
+        "en": "The Design / Inspector / View as bar of the preview has its own strip and no longer covers the bottom of the menu."
+      }
+    }
+  ]
+}
