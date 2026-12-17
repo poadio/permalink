@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "title": {
-    "fr": "Ton offre et ses limites, en vue",
-    "en": "Your plan and its limits, in view"
+    "fr": "Ton offre, ta consommation, en vue",
+    "en": "Your plan and usage, in view"
   },
   "entries": [
     {
@@ -18,6 +18,21 @@
       "text": {
         "fr": "Mon compte montre ton offre (Départ ou Pro), tes projets actifs et au total face à leurs limites ; une organisation Équipe montre les siennes. Un refus de création nomme l'offre en cause.",
         "en": "My account shows your plan (Starter or Pro) and your active and total projects against their limits; a Team organization shows its own. A creation refusal names the plan involved."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting"
+      ],
+      "title": {
+        "fr": "Consommation et plafond de dépense",
+        "en": "Usage and spending cap"
+      },
+      "text": {
+        "fr": "En Pro et en Équipe, Mon compte › Consommation montre le calcul du mois par projet et par environnement, le crédit inclus, l'estimation de fin de mois et ton plafond de dépense, activé par défaut. Chaque environnement a une taille, de Micro à XL.",
+        "en": "On Pro and Team, My account › Usage shows the month's compute per project and environment, the included credit, the end-of-month estimate and your spending cap, on by default. Each environment has a size, from Micro to XL."
       }
     }
   ]
