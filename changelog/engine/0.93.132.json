@@ -1,0 +1,77 @@
+{
+  "version": "0.93.132",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Des salons sans code",
+    "en": "Rooms without code"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "both",
+      "areas": ["realtime", "console"],
+      "title": {
+        "fr": "Un salon se déclare, sans écrire de code",
+        "en": "Declare a room without writing code"
+      },
+      "text": {
+        "fr": "Un salon est un petit serveur de partie : tu déclares son état, ses règles d'entrée, ses minuteries et ce qu'il fait à l'arrivée d'un joueur, d'un message ou à la fin d'un délai, avec des actions et des formules {{ }}. Le code reste possible quand ça devient trop complexe, en passant le salon en code.",
+        "en": "A room is a small game server: you declare its state, who may join, its timers and what it does when a player arrives, a message comes in or a timer fires, with actions and {{ }} formulas. Code is still there when things get complex, by switching the room to code."
+      }
+    },
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "both",
+      "areas": ["realtime", "api"],
+      "title": {
+        "fr": "L'état du salon arrive tout seul chez les joueurs",
+        "en": "Room state reaches players on its own"
+      },
+      "text": {
+        "fr": "Les champs d'état déclarés sont envoyés à chaque joueur à son arrivée, puis seulement ce qui change. Dans ton application, room.state() et l'événement « state » du client JavaScript les donnent.",
+        "en": "Declared state fields are sent to each player on arrival, then only what changes. In your app, room.state() and the \"state\" event of the JavaScript client give them to you."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["realtime", "auth"],
+      "title": {
+        "fr": "Entrée refusée avant d'entrer, et salons démarrés à la demande",
+        "en": "Joins refused up front, rooms started on demand"
+      },
+      "text": {
+        "fr": "Un joueur refusé l'apprend tout de suite, avec la raison, sans jamais entrer dans la partie. Un salon peut démarrer seul au premier joueur, ou attendre « Démarrer le salon » ; il s'arrête quand il est vide ou sur « Arrêter le salon ». Les arrivées en rafale sont freinées sans gêner les parties en cours.",
+        "en": "A refused player learns it right away, with the reason, without ever entering the game. A room can start by itself with the first player, or wait for \"Start room\"; it stops when empty or on \"Stop room\". Bursts of joins are slowed down without disturbing running games."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["database", "realtime"],
+      "title": {
+        "fr": "Un salon écrit en base sous tes règles RLS",
+        "en": "A room writes to the database under your RLS rules"
+      },
+      "text": {
+        "fr": "Un salon écrit dans les tables comme un utilisateur connecté, jamais avec tous les droits : tes politiques RLS s'appliquent. Le modèle de politique « Écrit par un salon » autorise exactement le salon voulu.",
+        "en": "A room writes to tables as a signed-in user, never with full rights: your RLS policies apply. The \"Written by a room\" policy template allows exactly the room you choose."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant sait créer et piloter un salon",
+        "en": "Your assistant can create and run a room"
+      },
+      "text": {
+        "fr": "Par le MCP, un assistant vérifie la déclaration d'un salon, en lit le format, le démarre, l'arrête et le passe en code.",
+        "en": "Through MCP, an assistant checks a room declaration, reads its format, starts it, stops it and switches it to code."
+      }
+    }
+  ]
+}
