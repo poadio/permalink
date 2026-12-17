@@ -1,0 +1,53 @@
+{
+  "version": "0.93.136",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Les contrôles de mise en production, là où tu décides",
+    "en": "Release checks where you decide"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console", "hosting"],
+      "title": {
+        "fr": "Les contrôles s'affichent au moment de décider",
+        "en": "Checks show up when you decide"
+      },
+      "text": {
+        "fr": "L'écran « Avant la mise en production » disparaît du menu. Ses contrôles (expéditeur des e-mails, clés de test, RLS, migrations…) s'affichent dans la demande de fusion vers une branche protégée et dans le déploiement en attente vers la production, avec un bouton « Régler » pour chacun.",
+        "en": "The \"Before going to production\" screen leaves the menu. Its checks (e-mail sender, test keys, RLS, migrations…) now show in a merge request to a protected branch and in a pending production deployment, each with a \"Fix\" button."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting", "mcp", "cli"],
+      "title": {
+        "fr": "Un point bloquant empêche d'approuver la production",
+        "en": "A blocking item stops production approval"
+      },
+      "text": {
+        "fr": "Tant qu'un point bloque, la production ne peut être ni approuvée, ni planifiée, ni mise à jour, depuis la console, ton assistant ou le CLI. Le refus dit quoi régler.",
+        "en": "While an item blocks, production cannot be approved, scheduled or updated, from the console, your assistant or the CLI. The refusal says what to fix."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["cli"],
+      "title": {
+        "fr": "poad push montre les contrôles avant d'envoyer",
+        "en": "poad push shows the checks before sending"
+      },
+      "text": {
+        "fr": "Avec le CLI 2.81.84, poad push et poad deploy affichent les mêmes contrôles avant l'envoi vers la production, et n'envoient rien si un point bloque.",
+        "en": "With CLI 2.81.84, poad push and poad deploy show the same checks before sending to production, and send nothing if an item blocks."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI : npm i -g poad",
+        "en": "Update the CLI: npm i -g poad"
+      }
+    }
+  ]
+}
