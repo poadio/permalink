@@ -1,0 +1,67 @@
+{
+  "version": "0.93.134",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Salons à portée de main, et des yeux pour ton assistant en local",
+    "en": "Rooms at hand, and eyes for your assistant locally"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["realtime", "console"],
+      "title": {
+        "fr": "Un groupe Temps réel : Canaux et Salons",
+        "en": "A Realtime group: Channels and Rooms"
+      },
+      "text": {
+        "fr": "Le menu de la console a un groupe Temps réel. Canaux sert à la diffusion et à la présence : les clients s'envoient des messages et voient qui est là. Salons sert aux parties : un serveur tient l'état et applique les règles. Chaque écran dit la différence et renvoie vers l'autre.",
+        "en": "The console menu has a Realtime group. Channels is for broadcast and presence: clients send each other messages and see who is there. Rooms is for games: a server holds the state and applies the rules. Each screen explains the difference and links to the other."
+      }
+    },
+    {
+      "type": "new",
+      "maturity": "preview",
+      "scope": "both",
+      "areas": ["realtime", "console"],
+      "title": {
+        "fr": "Chaque salon a sa fiche, sans code",
+        "en": "Each room has its own page, without code"
+      },
+      "text": {
+        "fr": "Un salon s'ouvre sur une fiche en onglets : Règles, État partagé, Événements (le même panneau d'actions que les pages), Minuteries et Tables. Tu le modifies sans voir de fichier, et tu le supprimes avec confirmation : ses parties ouvertes se terminent. « Nouveau salon » crée un salon sans code ; le code reste une option.",
+        "en": "A room opens on a tabbed page: Rules, Shared state, Events (the same action panel as pages), Timers and Tables. You edit it without seeing a file, and delete it after confirming: its open games end. \"New room\" creates a room without code; code stays an option."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["realtime"],
+      "title": {
+        "fr": "Les salons « status » et « docs » sont acceptés",
+        "en": "Rooms named \"status\" and \"docs\" are accepted"
+      },
+      "text": {
+        "fr": "Seul « api » est un nom réservé pour un salon ; les autres noms valides marchent.",
+        "en": "Only \"api\" is a reserved room name; other valid names work."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "local",
+      "areas": ["mcp", "cli"],
+      "title": {
+        "fr": "Ton assistant voit tes pages en local sans rien lancer",
+        "en": "Your assistant sees your pages locally with nothing to start"
+      },
+      "text": {
+        "fr": "Avec le CLI 2.81.82, poad start lance le moteur de capture, un seul pour tous tes projets. Il ne charge son navigateur que pendant une capture et le ferme après 5 minutes sans capture. On peut le couper dans config.toml.",
+        "en": "With CLI 2.81.82, poad start launches the capture engine, a single one for all your projects. It only loads its browser during a capture and closes it after 5 idle minutes. You can turn it off in config.toml."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI : npm i -g poad",
+        "en": "Update the CLI: npm i -g poad"
+      }
+    }
+  ]
+}
