@@ -1,0 +1,52 @@
+{
+  "version": "0.93.138",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Équipe : connexion par le SSO de l'entreprise",
+    "en": "Team: sign in with your company SSO"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "auth"
+      ],
+      "slug": "equipe-sso-entreprise",
+      "title": {
+        "fr": "SSO d'entreprise",
+        "en": "Company SSO"
+      },
+      "text": {
+        "fr": "Une organisation Équipe vérifie son domaine par un enregistrement DNS, branche son fournisseur OIDC (Entra, Okta, Google Workspace, Keycloak…) et peut exiger le SSO : les adresses du domaine n'entrent plus que par l'entreprise, et une personne qui quitte l'entreprise perd l'accès.",
+        "en": "A Team organization verifies its domain with a DNS record, connects its OIDC provider (Entra, Okta, Google Workspace, Keycloak…) and can require SSO: addresses of the domain only get in through the company, and someone who leaves the company loses access."
+      },
+      "page": {
+        "what": {
+          "fr": "À la connexion, l’adresse e-mail suffit pour basculer vers l’entreprise. Une personne qui arrive par le SSO entre comme Membre, sans projet ; un compte existant de la même adresse est rattaché. Exiger le SSO coupe les sessions et jetons du CLI ouverts autrement ; les jetons du CLI durent au plus la durée de session SSO. Une personne retirée n’y revient pas par le SSO sans nouvelle invitation. Les Propriétaires gardent un accès de secours par mot de passe et code e-mail.",
+          "en": "At sign-in, the e-mail address is enough to switch to your company. Someone arriving through SSO joins as a Member, with no project; an existing account with the same address is linked. Requiring SSO ends sessions and CLI tokens opened another way; CLI tokens last at most the SSO session length. Someone removed does not come back through SSO without a new invitation. Owners keep an emergency access by password and e-mail code."
+        },
+        "why": {
+          "fr": "Une entreprise veut que l'accès à ses projets suive son annuaire : arrivée, départ et durée de session décidés chez elle, pas dans un mot de passe de plus.",
+          "en": "A company wants access to its projects to follow its directory: arrivals, departures and session length decided on its side, not in yet another password."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Réglages › SSO de ton organisation Équipe et déclare ton domaine.",
+            "Publie l’enregistrement TXT indiqué, puis clique sur Vérifier.",
+            "Saisis l’émetteur, l’identifiant client et le secret de ton fournisseur, puis Tester.",
+            "Active le SSO ; « Exiger le SSO » est coché par défaut."
+          ],
+          "en": [
+            "Open your Team organization’s Settings › SSO and declare your domain.",
+            "Publish the TXT record shown, then click Verify.",
+            "Enter your provider’s issuer, client ID and secret, then Test.",
+            "Turn SSO on; \"Require SSO\" is checked by default."
+          ]
+        }
+      },
+      "doc": "equipe/sso-entreprise"
+    }
+  ]
+}
