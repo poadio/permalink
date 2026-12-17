@@ -1,0 +1,53 @@
+{
+  "version": "0.93.135",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Tu sais qui pousse, et depuis quel poste",
+    "en": "Know who pushes, and from which machine"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "cli", "hosting"],
+      "title": {
+        "fr": "Postes liés",
+        "en": "Linked machines"
+      },
+      "text": {
+        "fr": "Chaque poad link enregistre le poste qui se lie au projet : la personne, le nom de la machine et la version du CLI. Paramètres › Postes liés les montre avec leur dernier push, et « Révoquer » coupe un poste pour ce projet seulement : la personne garde ses autres postes.",
+        "en": "Each poad link records the machine linked to the project: the person, the machine name and the CLI version. Settings › Linked machines lists them with their last push, and \"Revoke\" cuts off one machine for this project only: the person keeps their other machines."
+      },
+      "action": {
+        "fr": "Mets à jour le CLI (npm i -g poad) pour que ton poste soit reconnu ; un poste plus ancien apparaît « inconnu ».",
+        "en": "Update the CLI (npm i -g poad) so your machine is recognised; an older one shows as \"unknown\"."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "logs"],
+      "title": {
+        "fr": "« Poussé par » sur chaque envoi",
+        "en": "\"Pushed by\" on every push"
+      },
+      "text": {
+        "fr": "Chaque push montre le compte qui l'a envoyé, à part des auteurs déclarés des commits : dans Modifications, Git, l'historique des déploiements et les journaux. Pour un dépôt GitHub, c'est le compte annoncé par GitHub.",
+        "en": "Each push shows the account that sent it, apart from the declared commit authors: in Changes, Git, the deployment history and the logs. For a GitHub repository, it is the account GitHub reports."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["mcp"],
+      "title": {
+        "fr": "Ton assistant lit les postes liés",
+        "en": "Your assistant reads linked machines"
+      },
+      "text": {
+        "fr": "Le MCP liste les postes liés d'un projet. Révoquer un poste reste un geste de la console : un assistant ne coupe jamais l'accès d'une personne.",
+        "en": "MCP lists a project's linked machines. Revoking one stays a console action: an assistant never cuts off a person's access."
+      }
+    }
+  ]
+}
