@@ -1,0 +1,49 @@
+{
+  "version": "0.93.133",
+  "date": "2026-12-17",
+  "title": {
+    "fr": "Le designer ne touche à rien sans toi",
+    "en": "The designer changes nothing without you"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Ouvrir une page dans le designer ne la modifie plus",
+        "en": "Opening a page in the designer no longer changes it"
+      },
+      "text": {
+        "fr": "Un composant plus haut que sa case n'est plus agrandi tout seul à l'ouverture : il est signalé par une marque, et c'est toi qui cliques « Agrandir ». La modification passe alors par le brouillon et s'annule comme les autres. Ton assistant voit aussi ce débordement et peut agrandir.",
+        "en": "A component taller than its cell is no longer grown on its own when the page opens: a mark shows it, and you click \"Grow\". The change then goes through the draft and can be undone like any other. Your assistant sees the overflow too and can grow it."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": {
+        "fr": "Une page avec un grand formulaire défile",
+        "en": "A page with a tall form scrolls"
+      },
+      "text": {
+        "fr": "Dans l'Aperçu comme dans l'application publiée, la molette au-dessus d'un formulaire fait défiler la page : ses boutons ne restent plus cachés en bas de l'écran.",
+        "en": "In the preview and in the published app, the mouse wheel over a form scrolls the page: its buttons no longer stay hidden at the bottom of the screen."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["console", "functions"],
+      "title": {
+        "fr": "Une colonne mal écrite propose la bonne",
+        "en": "A misspelled column suggests the right one"
+      },
+      "text": {
+        "fr": "Dans les éditeurs de code de la console, une colonne ou une relation inconnue propose le nom le plus proche, à appliquer d'un clic.",
+        "en": "In the console code editors, an unknown column or relation suggests the closest name, applied in one click."
+      }
+    }
+  ]
+}
