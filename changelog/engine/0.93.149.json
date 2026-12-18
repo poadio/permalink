@@ -1,0 +1,73 @@
+{
+  "version": "0.93.149",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Toute la page dans chaque formule, onglets Actions · Code",
+    "en": "The whole page in every formula, Actions · Code tabs"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "portee-unique",
+      "doc": "valeurs-a-formules",
+      "title": {
+        "fr": "Chaque formule voit toute la page",
+        "en": "Every formula sees the whole page"
+      },
+      "text": {
+        "fr": "Le défaut d’un champ, une formule calculée ou une règle de store ne proposaient que la ligne et l’utilisateur ; ils voient désormais toute la page, comme le reste du designer.",
+        "en": "A field default, a computed formula or a store rule only offered the row and the user; they now see the whole page, like the rest of the designer."
+      },
+      "page": {
+        "what": {
+          "fr": "Partout où une valeur s’écrit — puces, vue Formule, code — la même liste : stores de la page et de l’application, composants, route (:params, ?query), variables, utilisateur complet (e-mail vérifié, domaine, organisation…), application, page. Chaque endroit n’y ajoute que ce qui lui est propre, comme les colonnes de la ligne. Le front calcule ces valeurs avec la même liste : un défaut qui lit {{ route.params.id }} ou un autre store donne la bonne valeur.",
+          "en": "Wherever a value is written — chips, Formula view, code — the same list: page and application stores, components, route (:params, ?query), variables, the full user (verified email, domain, organization…), application, page. Each place only adds what is its own, such as the row columns. The front computes these values with the same list: a default reading {{ route.params.id }} or another store gives the right value."
+        },
+        "why": {
+          "fr": "Le même champ ne voyait pas la même chose selon l’écran : incohérent et bloquant.",
+          "en": "The same field did not see the same things depending on the screen: inconsistent and blocking."
+        },
+        "how": {
+          "fr": "Rien à faire : ouvrez le défaut d’un champ et tapez {{ pour voir toute la page. En code, user a maintenant tous ses champs et le code généré n’est plus jamais souligné en rouge.",
+          "en": "Nothing to do: open a field default and type {{ to see the whole page. In code, user now has all its fields and generated code is never underlined in red."
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "slug": "onglets-actions-code",
+      "doc": "evenements-applications",
+      "title": {
+        "fr": "Actions · Code : deux onglets, sans confirmation",
+        "en": "Actions · Code: two tabs, no confirmation"
+      },
+      "text": {
+        "fr": "Plus de fenêtre « Passer en code ? » : on passe des actions au code et retour, librement, comme Étapes · Formule.",
+        "en": "No more “Switch to code?” window: move from actions to code and back freely, like Steps · Formula."
+      },
+      "page": {
+        "what": {
+          "fr": "Les évènements d’un composant ont deux onglets, Actions et Code. Revenir aux actions relit le code et retrouve ce qu’il reconnaît (actions, si/sinon, changements de champ) ; le reste devient une étape « Code » qui le garde tel quel, avec la raison. Un ↶ à côté des onglets annule le passage. Les salons ont les mêmes onglets (le retour aux actions y demande un code inchangé ; sinon le salon reste en code, sans rien perdre).",
+          "en": "A component’s events have two tabs, Actions and Code. Going back to actions reads the code again and finds what it recognizes (actions, if/else, field changes); the rest becomes a “Code” step that keeps it as is, with the reason. A ↶ next to the tabs undoes the switch. Rooms have the same tabs (going back to actions needs unchanged code; otherwise the room stays in code, nothing lost)."
+        },
+        "why": {
+          "fr": "Un aller sans retour qu’il fallait confirmer freinait l’essai ; le panneau Logique fait déjà l’aller-retour librement.",
+          "en": "A one-way trip to confirm held people back; the Logic panel already goes back and forth freely."
+        },
+        "how": {
+          "fr": "Ouvrez les évènements d’un composant et cliquez sur Code, puis Actions. L’assistant suit : room_to_actions ramène un salon aux actions.",
+          "en": "Open a component’s events and click Code, then Actions. The assistant follows: room_to_actions brings a room back to actions."
+        }
+      }
+    }
+  ]
+}
