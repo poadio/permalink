@@ -1,0 +1,167 @@
+{
+  "version": "0.93.147",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Time Machine, assistant en plein écran, colonnes du store",
+    "en": "Time Machine, full-screen assistant, store columns"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "slug": "time-machine",
+      "title": {
+        "fr": "« Revenir à… » : la Time Machine",
+        "en": "“Go back to…”: the Time Machine"
+      },
+      "text": {
+        "fr": "Dans Modifications, « Revenir à… » puis un clic sur un moment remet le projet comme juste après ce changement, avec un aperçu avant de valider.",
+        "en": "In Changes, “Go back to…” then a click on a moment puts the project back as it was right after that change, with a preview before confirming."
+      },
+      "page": {
+        "what": {
+          "fr": "Le bouton « Revenir à… » en haut du fil passe en mode retour : au survol, le moment est marqué « Revenir ici » et les changements plus récents sont barrés « sera défait ». L’aperçu dit, objet par objet, ce qui change ; la base garde ses données et ses migrations. Le retour crée un nouveau changement « Retour à … » : rien n’est effacé, on peut revenir encore. Les filtres (Flows, Pages…) limitent le retour à ces objets. La fiche d’un objet liste ses versions, y compris un objet supprimé (« Objets supprimés »), et propose « Revenir à cette version ». Pour une table, la fiche propose « Écrire la migration inverse ».",
+          "en": "The “Go back to…” button at the top of the feed enters go-back mode: on hover, the moment is marked “Go back here” and newer changes are struck through “will be undone”. The preview lists, object by object, what changes; the database keeps its data and migrations. Going back creates a new “Back to …” change: nothing is erased, you can go back again. Filters (Flows, Pages…) limit the go-back to those objects. An object’s page lists its versions, including a deleted object (“Deleted objects”), and offers “Go back to this version”. For a table, it offers “Write the reverse migration”."
+        },
+        "why": {
+          "fr": "« Revenir avant » un changement, objet par objet, était déroutant : on veut choisir un moment et voir ce qui se passera.",
+          "en": "“Undo before” a change, object by object, was confusing: you want to pick a moment and see what will happen."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Modifications.",
+            "Clique « Revenir à… », puis sur le moment voulu.",
+            "Vérifie l’aperçu, puis valide."
+          ],
+          "en": [
+            "Open Changes.",
+            "Click “Go back to…”, then the moment you want.",
+            "Check the preview, then confirm."
+          ]
+        }
+      },
+      "doc": "modifications"
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console",
+        "functions",
+        "flows"
+      ],
+      "slug": "retour-a-jour-tout-de-suite",
+      "title": {
+        "fr": "Un objet remis revient tout de suite",
+        "en": "A restored object is back right away"
+      },
+      "text": {
+        "fr": "Après un retour, chaque service relit ses fichiers avant la réponse : un flow, une fonction, une source ou une application supprimés réapparaissent sans attente ni redémarrage.",
+        "en": "After going back, each service rereads its files before answering: a deleted flow, function, source or application reappears with no wait and no restart."
+      },
+      "page": {
+        "what": {
+          "fr": "Un retour remettait bien les fichiers, mais les services ne les voyaient qu’à leur prochain passage (jusqu’à 10 s) : un flow remis n’apparaissait pas dans la liste. Une application revient maintenant entière, avec ses pages, et un salon peut être remis. Sur poad.io, quand le déploiement attend une approbation, la console le dit au lieu d’annoncer un retour fait.",
+          "en": "Going back restored the files, but services only saw them on their next pass (up to 10 s): a restored flow did not show in the list. An application now comes back whole, with its pages, and a room can be restored. On poad.io, when the deployment awaits approval, the console says so instead of announcing it is done."
+        },
+        "why": {
+          "fr": "Revenir à un état doit se voir tout de suite, partout.",
+          "en": "Going back must show at once, everywhere."
+        },
+        "how": {
+          "fr": [
+            "Supprime un flow, puis reviens au moment d’avant dans Modifications.",
+            "Il est dans la liste des flows dès la fin du retour."
+          ],
+          "en": [
+            "Delete a flow, then go back to the moment before in Changes.",
+            "It is in the flows list as soon as the go-back ends."
+          ]
+        }
+      },
+      "doc": "modifications"
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "flows",
+        "ai"
+      ],
+      "slug": "assistant-plein-ecran",
+      "title": {
+        "fr": "L’assistant dans le designer et les flows en plein écran",
+        "en": "The assistant in the full-screen designer and flows"
+      },
+      "text": {
+        "fr": "Un bouton « Assistant » (⌘ J) au bout de la barre de l’éditeur ouvre l’assistant à droite, avec la page ou le flow ouvert pour périmètre.",
+        "en": "An “Assistant” button (⌘ J) at the end of the editor bar opens the assistant on the right, scoped to the open page or flow."
+      },
+      "page": {
+        "what": {
+          "fr": "En plein écran, la barre de la console disparaît, et avec elle le bouton de l’assistant. Il est maintenant dans la barre du designer et de l’éditeur de flows. Le panneau s’ouvre à droite et pousse le contenu ; dans le designer, l’inspecteur revient à la fermeture. L’assistant lit la page ou le flow ; ce qu’il propose ne s’applique qu’avec « Appliquer ». ⌘ J ouvre et ferme l’assistant partout dans la console.",
+          "en": "In full screen, the console bar disappears, and the assistant button with it. It is now in the designer and flow editor bar. The panel opens on the right and pushes the content; in the designer, the inspector comes back on close. The assistant reads the page or flow; what it proposes only applies with “Apply”. ⌘ J opens and closes the assistant anywhere in the console."
+        },
+        "why": {
+          "fr": "L’assistant doit rester à portée de main là où l’on travaille.",
+          "en": "The assistant must stay at hand where you work."
+        },
+        "how": {
+          "fr": [
+            "Ouvre une page dans le designer ou un flow.",
+            "Clique « Assistant » ou tape ⌘ J.",
+            "Demande, puis « Appliquer » ce qui te convient."
+          ],
+          "en": [
+            "Open a page in the designer, or a flow.",
+            "Click “Assistant” or press ⌘ J.",
+            "Ask, then “Apply” what suits you."
+          ]
+        }
+      },
+      "doc": "assistants"
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "colonnes-du-store",
+      "title": {
+        "fr": "Colonnes du store : l’affichage suit tes cases",
+        "en": "Store columns: display follows your ticks"
+      },
+      "text": {
+        "fr": "Les colonnes cochées d’un store règlent l’affichage ; le store lit en plus la clé et les colonnes utilisées dans la page, jamais tout.",
+        "en": "A store’s ticked columns set the display; the store also reads the key and the columns used in the page, never everything."
+      },
+      "page": {
+        "what": {
+          "fr": "Un tableau en « toutes les colonnes du store » affichait aussi la clé (id) non cochée : il n’affiche plus que les colonnes cochées, dans leur ordre, comme les listes, grilles et formulaires automatiques. Une colonne décochée reste utilisable dans une formule, une action ou un filtre : le store la lit quand même. Dans l’inspecteur, la clé apparaît cochée en gris « clé », une colonne utilisée en gris « utilisée » avec qui l’utilise. Une colonne inconnue ou un nom calculé est signalé au lieu de faire échouer la lecture. Les modes s’appellent Liste · Enregistrement · Détail, et une table n’a plus de second réglage de forme.",
+          "en": "A table set to “all store columns” also showed the unticked key (id): it now shows only ticked columns, in order, like lists, grids and automatic forms. An unticked column stays usable in a formula, an action or a filter: the store still reads it. In the inspector, the key shows ticked in grey “key”, a used column in grey “used” with what uses it. An unknown column or a computed name is flagged instead of breaking the read. Modes are named List · Record · Detail, and a table no longer has a second shape setting."
+        },
+        "why": {
+          "fr": "Décocher une colonne ne doit jamais empêcher de s’en servir.",
+          "en": "Unticking a column must never stop you using it."
+        },
+        "how": {
+          "fr": [
+            "Dans un store, coche les colonnes à afficher.",
+            "Utilise les autres librement dans tes formules et actions."
+          ],
+          "en": [
+            "In a store, tick the columns to show.",
+            "Use the others freely in your formulas and actions."
+          ]
+        }
+      },
+      "doc": "base-de-donnees"
+    }
+  ]
+}
