@@ -1,0 +1,165 @@
+{
+  "version": "0.93.148",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Droits sans SQL, requête nommée, valeurs à formules en puces",
+    "en": "Rights without SQL, named queries, formula values as chips"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "database",
+        "auth"
+      ],
+      "slug": "droits-sans-sql",
+      "title": {
+        "fr": "Les droits d’une table sans écrire de SQL",
+        "en": "Table rights without writing SQL"
+      },
+      "text": {
+        "fr": "Politiques RLS : une matrice rôles × Lire/Créer/Modifier/Supprimer, une case par droit avec sa portée (Tous, Ses lignes, Son groupe, Condition).",
+        "en": "RLS policies: a roles × Read/Create/Update/Delete matrix, one cell per right with its scope (Everyone, Own rows, Their group, Condition)."
+      },
+      "page": {
+        "what": {
+          "fr": "Chaque cellule allume le droit et choisit sa portée ; poad écrit les politiques avec les bons réflexes ((select auth.uid()), WITH CHECK) et relit celles qui existent (une politique écrite à la main reste telle quelle). « Toujours exiger » ajoute des règles qui s’imposent à tous les rôles. Une condition s’écrit en étapes dans le panneau Logique, avec l’objet Utilisateur : e-mail, e-mail vérifié, domaine, double authentification, organisation, application d’où vient la session… Les contrôles signalent un index manquant (« Créer l’index ») et évitent la boucle infinie d’une politique qui relit sa propre table. À la création d’une table, les colonnes de suivi (created_at, created_by en auteur automatique, updated_at/by, request_id) sont proposées. Tout devient une migration.",
+          "en": "Each cell turns the right on and picks its scope; poad writes the policies the right way ((select auth.uid()), WITH CHECK) and reads existing ones back (a hand-written policy is kept as is). “Always require” adds rules every role must meet. A condition is written in steps in the Logic panel, with the User object: email, verified email, domain, two-factor, organization, the application the session comes from… Checks flag a missing index (“Create the index”) and avoid the infinite loop of a policy reading its own table. When creating a table, tracking columns (created_at, created_by as automatic author, updated_at/by, request_id) are offered. Everything becomes a migration."
+        },
+        "why": {
+          "fr": "Écrire des politiques RLS demandait du SQL dès qu’on sortait de « ses lignes ».",
+          "en": "Writing RLS policies required SQL as soon as you went beyond “own rows”."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Base de données → Politiques RLS, choisis la table.",
+            "Vue Matrice : coche un droit, choisis sa portée.",
+            "Enregistre : une migration est créée."
+          ],
+          "en": [
+            "Open Database → RLS policies, pick the table.",
+            "Matrix view: tick a right, pick its scope.",
+            "Save: a migration is created."
+          ]
+        }
+      },
+      "doc": "base-de-donnees/droits-sans-sql"
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "database",
+        "api"
+      ],
+      "slug": "requete-nommee",
+      "title": {
+        "fr": "Une requête devient une fonction",
+        "en": "A query becomes a function"
+      },
+      "text": {
+        "fr": "Fonctions SQL : écris une requête avec :paramètres, poad en déduit les types et crée la fonction Postgres appelable par l’API.",
+        "en": "SQL functions: write a query with :parameters, poad infers the types and creates the Postgres function callable through the API."
+      },
+      "page": {
+        "what": {
+          "fr": "Le panneau Déduit montre les paramètres et colonnes typés (lus par Postgres), lecture seule ou non, la colonne comparée à chaque paramètre et l’adresse /rest/v1/rpc. Onglets Essai, SQL généré et Utilisations. La fonction est toujours security invoker : elle respecte le RLS.",
+          "en": "The Inferred panel shows typed parameters and columns (read from Postgres), read-only or not, the column each parameter is compared to and the /rest/v1/rpc address. Tabs Try, Generated SQL and Usages. The function is always security invoker: it respects RLS."
+        },
+        "why": {
+          "fr": "Une fonction Postgres demandait d’écrire sa signature et ses types à la main.",
+          "en": "A Postgres function required writing its signature and types by hand."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Base de données → Fonctions SQL, « Nouvelle ».",
+            "Écris la requête avec :paramètres.",
+            "Essaie, puis « Créer la fonction »."
+          ],
+          "en": [
+            "Open Database → SQL functions, “New”.",
+            "Write the query with :parameters.",
+            "Try it, then “Create the function”."
+          ]
+        }
+      },
+      "doc": "base-de-donnees/requete-nommee"
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "flows",
+        "console"
+      ],
+      "slug": "valeurs-a-formules",
+      "title": {
+        "fr": "Valeurs à formules : des puces, un seul champ partout",
+        "en": "Formula values: chips, one field everywhere"
+      },
+      "text": {
+        "fr": "Une valeur à {{ }} s’affiche en puces au repos et s’ouvre en grand au clic, avec le type attendu ; c’est le même champ dans le designer, les flows, les e-mails, les transformations et les sources.",
+        "en": "A {{ }} value shows as chips at rest and opens large on click, with the expected type; it is the same field in the designer, flows, emails, transformations and sources."
+      },
+      "page": {
+        "what": {
+          "fr": "Au repos, chaque morceau ({{ route.params.id }}, {{ user.email }}…) est une puce nommée, jamais coupée. Un clic ouvre le grand éditeur (vue Formule du panneau Logique) qui dit si le type convient. Un store attend qu’une valeur de son filtre soit connue au lieu d’envoyer une valeur vide. Les cartes d’actions et les conditions en étapes montrent les mêmes puces.",
+          "en": "At rest, each piece ({{ route.params.id }}, {{ user.email }}…) is a named chip, never cut. A click opens the large editor (Formula view of the Logic panel) which tells whether the type fits. A store waits for a value of its filter to be known instead of sending an empty one. Action cards and step conditions show the same chips."
+        },
+        "why": {
+          "fr": "Plusieurs expressions dans une petite case étaient illisibles, et chaque écran avait son propre champ.",
+          "en": "Several expressions in a small box were unreadable, and each screen had its own field."
+        },
+        "how": {
+          "fr": [
+            "Sélectionne un composant ou un store.",
+            "Clique sur une valeur à puces pour l’ouvrir en grand."
+          ],
+          "en": [
+            "Select a component or a store.",
+            "Click a chip value to open it large."
+          ]
+        }
+      },
+      "doc": "valeurs-a-formules"
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "hosting"
+      ],
+      "slug": "publication-apres-retour",
+      "title": {
+        "fr": "Publier une application après un retour en arrière",
+        "en": "Publishing an application after going back"
+      },
+      "text": {
+        "fr": "Publier une application après un « Revenir à… » échouait (numéro de version déjà pris) ; le numéro suit maintenant la plus grande version gardée.",
+        "en": "Publishing an application after a “Go back to…” failed (version number already taken); the number now follows the highest kept version."
+      },
+      "page": {
+        "what": {
+          "fr": "La publication prend la plus grande version publiée ou gardée, plus un. Deux publications simultanées donnent un message clair au lieu d’une erreur de base.",
+          "en": "Publishing takes the highest published or kept version, plus one. Two simultaneous publications give a clear message instead of a database error."
+        },
+        "why": {
+          "fr": "Après un retour en arrière, « Publier » renvoyait une erreur 23505.",
+          "en": "After going back, “Publish” returned a 23505 error."
+        },
+        "how": {
+          "fr": [
+            "Publie ton application comme d’habitude."
+          ],
+          "en": [
+            "Publish your application as usual."
+          ]
+        }
+      },
+      "doc": "modifications"
+    }
+  ]
+}
