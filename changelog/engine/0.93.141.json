@@ -1,0 +1,51 @@
+{
+  "version": "0.93.141",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Pages : les paramètres de l'adresse en variables",
+    "en": "Pages: address parameters as variables"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "parametres-adresse-pages",
+      "title": {
+        "fr": "Paramètres d'adresse des pages",
+        "en": "Page address parameters"
+      },
+      "text": {
+        "fr": "Une page déclare les paramètres de son adresse (/partie/:id, ?tour=3) dans l'inspecteur : type, défaut, aide. Ils deviennent des variables proposées partout, et route est disponible dans tous les événements.",
+        "en": "A page declares its address parameters (/game/:id, ?turn=3) in the inspector: type, default, help. They become variables offered everywhere, and route is available in every event."
+      },
+      "page": {
+        "what": {
+          "fr": "Dans l’inspecteur de page, la section Paramètres reprend ceux du chemin, tirés de l’adresse, et ceux de requête qu’on ajoute (?x=). Chacun a un type (texte, nombre, oui/non), un défaut et une aide. Un clic insère route.params.id ou route.query.tour dans une formule, un filtre de store, une action ou une condition. Une valeur illisible prend le défaut et laisse une ligne au journal, sans la valeur reçue. Un uuid se compare comme du texte : route.params.id filtre directement une colonne uuid.",
+          "en": "In the page inspector, the Parameters section lists path parameters, taken from the address, and query parameters you add (?x=). Each has a type (text, number, yes/no), a default and help. One click inserts route.params.id or route.query.turn into a formula, a store filter, an action or a condition. An unreadable value falls back to the default and leaves a log line, without the value received. A uuid compares as text: route.params.id filters a uuid column directly."
+        },
+        "why": {
+          "fr": "Une page de détail (/partie/:id) doit pouvoir filtrer ses données sur l’adresse sans code ni fonction avant chargement.",
+          "en": "A detail page (/game/:id) should filter its data on the address without code or before-load functions."
+        },
+        "how": {
+          "fr": [
+            "Ouvre la page dans le designer, puis Propriétés de la page.",
+            "Écris l’adresse avec ses paramètres, par exemple /partie/:id.",
+            "Ajoute au besoin un paramètre ?x= avec son type et son défaut.",
+            "Dans un store, filtre une colonne sur la puce Adresse :id."
+          ],
+          "en": [
+            "Open the page in the designer, then Page properties.",
+            "Write the address with its parameters, for example /game/:id.",
+            "Add a ?x= parameter with its type and default if needed.",
+            "In a store, filter a column on the Address chip :id."
+          ]
+        }
+      },
+      "doc": "adresse-et-parametres"
+    }
+  ]
+}
