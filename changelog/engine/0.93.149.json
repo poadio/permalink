@@ -32,8 +32,14 @@
           "en": "The same field did not see the same things depending on the screen: inconsistent and blocking."
         },
         "how": {
-          "fr": "Rien à faire : ouvrez le défaut d’un champ et tapez {{ pour voir toute la page. En code, user a maintenant tous ses champs et le code généré n’est plus jamais souligné en rouge.",
-          "en": "Nothing to do: open a field default and type {{ to see the whole page. In code, user now has all its fields and generated code is never underlined in red."
+          "fr": [
+            "Ouvre le défaut d’un champ de store.",
+            "Tape {{ : toute la page est proposée (stores, route, variables, utilisateur…)."
+          ],
+          "en": [
+            "Open a store field default.",
+            "Type {{: the whole page is offered (stores, route, variables, user…)."
+          ]
         }
       }
     },
@@ -64,8 +70,16 @@
           "en": "A one-way trip to confirm held people back; the Logic panel already goes back and forth freely."
         },
         "how": {
-          "fr": "Ouvrez les évènements d’un composant et cliquez sur Code, puis Actions. L’assistant suit : room_to_actions ramène un salon aux actions.",
-          "en": "Open a component’s events and click Code, then Actions. The assistant follows: room_to_actions brings a room back to actions."
+          "fr": [
+            "Ouvre les évènements d’un composant.",
+            "Clique sur Code, modifie, puis reviens sur Actions.",
+            "Le ↶ à côté des onglets annule le passage."
+          ],
+          "en": [
+            "Open a component’s events.",
+            "Click Code, edit, then go back to Actions.",
+            "The ↶ next to the tabs undoes the switch."
+          ]
         }
       }
     }
