@@ -1,0 +1,52 @@
+{
+  "version": "0.93.139",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Équipe : équipes, branches protégées et droits de mise en ligne",
+    "en": "Team: teams, protected branches and release rights"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "slug": "equipe-branches-protegees",
+      "title": {
+        "fr": "Équipes, branches protégées, Intégrateurs",
+        "en": "Teams, protected branches, Integrators"
+      },
+      "text": {
+        "fr": "Une organisation Équipe regroupe ses membres en équipes qui portent un rôle sur des projets. Une branche protégée refuse le push direct : on pousse sa branche et on propose la fusion. Deux droits par projet, Intégrateur et Responsable des mises en ligne, disent qui valide une fusion et qui met en ligne.",
+        "en": "A Team organization groups its members into teams that hold a role on projects. A protected branch refuses direct pushes: you push your branch and propose the merge. Two rights per project, Integrator and Release manager, say who approves a merge and who releases."
+      },
+      "page": {
+        "what": {
+          "fr": "Une personne a le rôle le plus fort entre son rôle direct et ceux de ses équipes. Par défaut, la branche de la production et celles des environnements durables sont protégées ; un push direct y est refusé avec un message qui explique quoi faire. La fusion faite par poad.io (bouton Envoyer d’un Intégrateur, poad merge, MCP) passe et déploie comme un push. L’Intégrateur valide les fusions ; le Responsable des mises en ligne approuve, planifie, annule ou revient en arrière. Par défaut, Mainteneurs et Admins ont les deux droits ; une exception par environnement est possible.",
+          "en": "A person gets the strongest role between their direct role and their teams’ roles. By default the production branch and long-lived environment branches are protected; a direct push is refused with a message that says what to do. A merge done by poad.io (an Integrator’s Send button, poad merge, MCP) goes through and deploys like a push. The Integrator approves merges; the Release manager approves, schedules, cancels or rolls back. By default Maintainers and Admins hold both rights; an exception per environment is possible."
+        },
+        "why": {
+          "fr": "À plusieurs, la production ne doit changer que par une fusion relue, et les mises en ligne par des personnes nommées.",
+          "en": "When several people work together, production should only change through a reviewed merge, and releases by named people."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Organisations › Équipes, crée une équipe et donne-lui un rôle sur tes projets.",
+            "Dans la console du projet, ouvre Git › Dépôt › Branches protégées pour vérifier ou ajuster la liste.",
+            "Dans Git › Dépôt › Droits, nomme les Intégrateurs et les Responsables des mises en ligne.",
+            "Pousse ta branche, puis Git › Fusionner › Proposer ; un Intégrateur accepte."
+          ],
+          "en": [
+            "Open Organizations › Teams, create a team and give it a role on your projects.",
+            "In the project console, open Git › Repository › Protected branches to check or adjust the list.",
+            "In Git › Repository › Rights, name the Integrators and Release managers.",
+            "Push your branch, then Git › Merge › Propose; an Integrator accepts."
+          ]
+        }
+      },
+      "doc": "equipe"
+    }
+  ]
+}
