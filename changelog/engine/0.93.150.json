@@ -1,0 +1,159 @@
+{
+  "version": "0.93.150",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Gestionnaire d’erreurs global, formulaire fidèle, événements lisibles",
+    "en": "Global error handler, faithful forms, readable events"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "gestionnaire-erreurs-global",
+      "doc": "erreurs",
+      "title": {
+        "fr": "Un vrai gestionnaire d’erreurs global",
+        "en": "A true global error handler"
+      },
+      "text": {
+        "fr": "Toutes les erreurs d’une application passent par composant → page → application ; sans gestionnaire, un message au vouvoiement s’affiche et la page reste vivante.",
+        "en": "Every error of an application goes component → page → application; without a handler, a message is shown and the page stays alive."
+      },
+      "page": {
+        "what": {
+          "fr": "Erreurs d’affichage, de code, de store, d’actions, erreurs JavaScript et promesses non gérées : toutes arrivent à l’événement « Erreur » du composant, puis de la page, puis de l’application, jusqu’au premier qui la traite. event.error dit sa nature, le composant et le store en cause, et le numéro de la demande. Sans gestionnaire, un message discret s’affiche, le composant fautif montre son erreur dans son cadre et le reste de la page fonctionne. Chaque erreur va au puits de logs, même traitée.",
+          "en": "Rendering, code, store and action errors, JavaScript errors and unhandled promises: all reach the “Error” event of the component, then the page, then the application, up to the first one that handles it. event.error gives its kind, the component and store involved, and the request id. Without a handler, a discreet message is shown, the faulty component shows its error in its frame and the rest of the page keeps working. Every error goes to the log sink, even when handled."
+        },
+        "why": {
+          "fr": "Une erreur d’un seul composant pouvait faire tomber toute la page.",
+          "en": "One component’s error could bring the whole page down."
+        },
+        "how": {
+          "fr": [
+            "Sélectionne l’application dans le designer.",
+            "Ouvre son événement « Erreur » : c’est le gestionnaire global, en actions ou en code."
+          ],
+          "en": [
+            "Select the application in the designer.",
+            "Open its “Error” event: it is the global handler, in actions or code."
+          ]
+        }
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "formulaire-fidele",
+      "doc": "formulaires",
+      "title": {
+        "fr": "Formulaires : le designer montre le front",
+        "en": "Forms: the designer shows the front"
+      },
+      "text": {
+        "fr": "Un formulaire prend la hauteur de ses champs et pousse ce qui est dessous, au designer comme dans le front ; une saisie sans fiche crée une fiche au lieu de planter.",
+        "en": "A form takes the height of its fields and pushes what is below, in the designer as in the front; typing without a record creates one instead of crashing."
+      },
+      "page": {
+        "what": {
+          "fr": "Le designer applique exactement la mise en page du front publié : un formulaire existant trop court s’y voit en entier, seul son bas pousse, rien ne déborde ni ne se colle. Sans fiche ouverte, la première saisie ouvre une fiche nouvelle et Enregistrer l’insère. Le type de champ vient de la colonne : mot de passe masqué et jamais lu (« Laissez vide pour ne pas changer »), e-mail et téléphone typés, liste de choix pour une clé vers une autre table. Un store sur auth.users est signalé par un avertissement qui propose une autre table.",
+          "en": "The designer applies exactly the layout of the published front: an existing too-short form shows in full, only its bottom pushes, nothing overflows or touches. Without an open record, the first input opens a new one and Save inserts it. The field type comes from the column: password masked and never read (“Leave empty to keep it”), typed email and phone, a choice list for a key to another table. A store on auth.users gets a warning offering another table."
+        },
+        "why": {
+          "fr": "Le designer coupait les formulaires et une saisie dans une table vide faisait tomber la page.",
+          "en": "The designer clipped forms and typing into an empty table brought the page down."
+        },
+        "how": {
+          "fr": [
+            "Ouvre une page avec un formulaire : il s’affiche comme dans le front.",
+            "Tape dans un formulaire vide, puis Enregistrer : la fiche est créée."
+          ],
+          "en": [
+            "Open a page with a form: it shows as in the front.",
+            "Type into an empty form, then Save: the record is created."
+          ]
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "console"
+      ],
+      "slug": "noms-des-evenements",
+      "doc": "evenements-applications",
+      "title": {
+        "fr": "Des noms d’événements courts, avec leur clé",
+        "en": "Short event names, with their key"
+      },
+      "text": {
+        "fr": "Chaque événement a un nom court dans la langue de la console, sa clé de code en gris et une aide au survol ; « Erreur » remplace « Quand une erreur survient ».",
+        "en": "Each event has a short name in the console language, its code key in grey and help on hover; “Error” replaces “When an error occurs”."
+      },
+      "page": {
+        "what": {
+          "fr": "Un nom quand l’utilisateur agit (Clic, Double-clic), un participe quand quelque chose arrive (Affiché, Valeur changée, Avant suppression). La clé (dblClick, beforeDelete) s’affiche à droite quand elle apporte quelque chose, et la recherche trouve les deux. Les groupes sont nets : Avant, Après, Fiche, Erreurs, Temps réel, Salon pour un store ; Affichage, Souris et clavier, Erreur pour un composant. Une seule table de noms sert le designer, l’assistant et la doc.",
+          "en": "A noun when the user acts (Click, Double-click), a participle when something happens (Shown, Value changed, Before delete). The key (dblClick, beforeDelete) shows on the right when it adds something, and search finds both. Groups are clear: Before, After, Record, Errors, Realtime, Room for a store; Display, Mouse and keyboard, Error for a component. One table of names serves the designer, the assistant and the docs."
+        },
+        "why": {
+          "fr": "Certains événements s’affichaient avec leur clé brute, d’autres avec des phrases, et une même notion portait plusieurs noms.",
+          "en": "Some events showed their raw key, others whole sentences, and one notion had several names."
+        },
+        "how": {
+          "fr": [
+            "Sélectionne un composant, onglet Événements.",
+            "Survole un événement pour son aide ; cherche « dbl » ou « double »."
+          ],
+          "en": [
+            "Select a component, Events tab.",
+            "Hover an event for its help; search “dbl” or “double”."
+          ]
+        }
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "code-toute-la-page",
+      "doc": "valeurs-a-formules",
+      "title": {
+        "fr": "En code, toute la page est là",
+        "en": "In code, the whole page is there"
+      },
+      "text": {
+        "fr": "Dans l’onglet Code, vars, route, query, auth et les flows sont proposés et s’ajoutent seuls à la signature ; vars. propose les variables publiques du projet.",
+        "en": "In the Code tab, vars, route, query, auth and flows are offered and added to the signature on their own; vars. offers the project’s public variables."
+      },
+      "page": {
+        "what": {
+          "fr": "La complétion propose toutes les valeurs de la page, même absentes de la signature ; choisir l’une d’elles l’y ajoute, et l’enregistrement complète la signature avec tout ce que le corps utilise. Chaque variable PUBLIC_ est typée avec sa valeur. Un code en cours de frappe n’est plus une erreur : « Code incomplet, pas encore enregistré », sans message rouge.",
+          "en": "Completion offers every value of the page, even when missing from the signature; picking one adds it, and saving completes the signature with everything the body uses. Each PUBLIC_ variable is typed with its value. Code being typed is no longer an error: “Incomplete code, not saved yet”, without a red message."
+        },
+        "why": {
+          "fr": "vars existait en code mais restait invisible, et chaque frappe affichait une erreur.",
+          "en": "vars existed in code but stayed invisible, and each keystroke showed an error."
+        },
+        "how": {
+          "fr": [
+            "Ouvre un événement, onglet Code.",
+            "Tape va : vars est proposé ; puis vars. pour tes variables PUBLIC_."
+          ],
+          "en": [
+            "Open an event, Code tab.",
+            "Type va: vars is offered; then vars. for your PUBLIC_ variables."
+          ]
+        }
+      }
+    }
+  ]
+}
