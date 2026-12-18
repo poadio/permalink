@@ -1,0 +1,52 @@
+{
+  "version": "0.93.142",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Store « Salon » : une page reliée à un salon, en direct",
+    "en": "“Room” store: a page linked to a room, live"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "realtime"
+      ],
+      "slug": "store-salon",
+      "title": {
+        "fr": "Store « Salon »",
+        "en": "“Room” store"
+      },
+      "text": {
+        "fr": "Un store peut se relier à un salon : la page voit l’état partagé en direct et envoie ses coups par une action, sans code.",
+        "en": "A store can link to a room: the page sees the shared state live and sends its moves through an action, without code."
+      },
+      "page": {
+        "what": {
+          "fr": "Nouvelle source « Salon » pour les stores. On choisit le salon et la partie, par exemple la clé {{ route.params.id }}. Les champs de l’état du salon deviennent des champs du store, à jour dès qu’un autre joueur joue. Une action « Envoyer au salon » transmet un événement (type et données), que le serveur du salon valide. Les tables en temps réel restent disponibles comme avant.",
+          "en": "New “Room” source for stores. You pick the room and the instance, for example the key {{ route.params.id }}. The fields of the room state become store fields, updated as soon as another player plays. A “Send to room” action sends an event (type and data), validated by the room server. Realtime tables are still available as before."
+        },
+        "why": {
+          "fr": "Un jeu ou un tableau partagé doit se brancher sur un salon depuis le designer, comme une table.",
+          "en": "A game or shared board should plug into a room from the designer, like a table."
+        },
+        "how": {
+          "fr": [
+            "Ajoute un store à la page et choisis la source Salon.",
+            "Choisis le salon et la clé, par exemple l’adresse :id.",
+            "Lie tes composants aux champs de l’état.",
+            "Sur un bouton, ajoute l’action Envoyer au salon avec le type de l’événement."
+          ],
+          "en": [
+            "Add a store to the page and pick the Room source.",
+            "Pick the room and the key, for example the address :id.",
+            "Bind your components to the state fields.",
+            "On a button, add the Send to room action with the event type."
+          ]
+        }
+      },
+      "doc": "salons"
+    }
+  ]
+}
