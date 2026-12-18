@@ -1,0 +1,69 @@
+{
+  "version": "0.93.140",
+  "date": "2026-12-18",
+  "title": {
+    "fr": "Équipe : SSO par SAML 2.0 et casquettes Product Owner / Scrum Master",
+    "en": "Team: SAML 2.0 SSO and Product Owner / Scrum Master hats"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "auth"
+      ],
+      "slug": "equipe-sso-saml",
+      "title": {
+        "fr": "SSO d'entreprise par SAML 2.0",
+        "en": "Company SSO with SAML 2.0"
+      },
+      "text": {
+        "fr": "Ton fournisseur ne parle que SAML (ADFS, Shibboleth, un ancien Okta…) ? Le SSO d'une organisation Équipe accepte maintenant SAML 2.0 à côté d'OpenID Connect, avec les mêmes règles : domaine vérifié, SSO exigé, départ qui coupe l'accès.",
+        "en": "Your provider only speaks SAML (ADFS, Shibboleth, an older Okta…)? A Team organization's SSO now accepts SAML 2.0 next to OpenID Connect, with the same rules: verified domain, required SSO, leaving cuts access."
+      },
+      "page": {
+        "what": {
+          "fr": "Dans SSO › Connexion, choisis SAML 2.0. poad.io affiche son adresse ACS et son Entity ID (qui est aussi l’adresse de ses métadonnées) ; tu donnes l’URL des métadonnées de ton fournisseur ou tu colles leur XML. Les assertions signées en RSA-SHA256 sont vérifiées ; une assertion rejouée, falsifiée ou d’un domaine non vérifié est refusée. La connexion part toujours du bouton de poad.io : une connexion lancée depuis le portail de l’entreprise est refusée pour l’instant.",
+          "en": "In SSO › Connection, choose SAML 2.0. poad.io shows its ACS address and its Entity ID (also the address of its metadata); you give your provider’s metadata URL or paste its XML. Assertions signed with RSA-SHA256 are verified; a replayed or forged assertion, or one from an unverified domain, is refused. Sign-in always starts from poad.io’s button: a sign-in started from the company portal is refused for now."
+        },
+        "why": {
+          "fr": "Beaucoup d’annuaires d’entreprise et d’établissements publics ne proposent que SAML.",
+          "en": "Many company and public-sector directories only offer SAML."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Réglages › SSO de ton organisation Équipe, domaine déjà vérifié.",
+            "Dans Connexion, choisis SAML 2.0 et copie l’adresse ACS et l’Entity ID chez ton fournisseur.",
+            "Donne l’URL des métadonnées de ton fournisseur (ou colle le XML), puis Tester.",
+            "Active le SSO."
+          ],
+          "en": [
+            "Open your Team organization’s Settings › SSO, with the domain already verified.",
+            "In Connection, choose SAML 2.0 and copy the ACS address and Entity ID into your provider.",
+            "Give your provider’s metadata URL (or paste the XML), then Test.",
+            "Turn SSO on."
+          ]
+        }
+      },
+      "doc": "equipe/sso-entreprise"
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Casquettes Product Owner et Scrum Master",
+        "en": "Product Owner and Scrum Master hats"
+      },
+      "text": {
+        "fr": "Une casquette s’ajoute au rôle d’une personne sur un projet, sans droit technique. L’OK du Product Owner peut être exigé avant une mise en ligne, pour tout le projet ou par environnement : il clique Accepter sur le déploiement en attente, puis le Responsable des mises en ligne donne le GO.",
+        "en": "A hat adds to a person’s role on a project, with no technical rights. The Product Owner’s OK can be required before a release, for the whole project or per environment: they click Accept on the pending deployment, then the Release manager gives the GO."
+      },
+      "doc": "equipe"
+    }
+  ]
+}
