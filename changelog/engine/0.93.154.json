@@ -1,0 +1,87 @@
+{
+  "version": "0.93.154",
+  "date": "2026-12-19",
+  "title": {
+    "fr": "Les API externes ont leur menu, les cartes lourdes s’affichent",
+    "en": "External APIs get their own menu, heavy maps now display"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["functions", "console", "mcp", "cli"],
+      "slug": "api-externes",
+      "title": {
+        "fr": "API externes : une API du web devient une fonction de ton projet",
+        "en": "External APIs: a web API becomes a function of your project"
+      },
+      "text": {
+        "fr": "Déclare une API externe dans un seul fichier (adresse, méthode, sécurité, espace de noms) et appelle-la par `call('meteo.previsions', { q: 'Lyon' })`, depuis un front comme depuis une fonction. La clé reste sur le serveur, jamais dans le navigateur.",
+        "en": "Declare an external API in a single file (URL, method, security, name) and call it with `call('meteo.previsions', { q: 'Lyon' })`, from a front end or a function. The key stays on the server, never in the browser."
+      },
+      "page": {
+        "what": {
+          "fr": "Un nouveau menu « API externes » dans Projet. Chaque espace est un fichier `poad/apis/<espace>.ts` écrit avec le helper `api({ … })` : l’adresse de base, la sécurité (`bearer`, en-tête, clé dans la requête…) et les fonctions (`get`, `post`, `put`, `delete`) avec leurs paramètres typés. L’écran permet de tester un appel, de voir le code et la façon d’appeler. Chaque appel arrive au puits de logs, filtrable par `api=` et `api_function=`.",
+          "en": "A new “External APIs” menu under Project. Each space is a `poad/apis/<space>.ts` file written with the `api({ … })` helper: the base URL, the security (`bearer`, header, key in the query…) and the functions (`get`, `post`, `put`, `delete`) with typed parameters. The screen lets you test a call, see the code and how to call it. Every call reaches the log sink, filterable with `api=` and `api_function=`."
+        },
+        "why": {
+          "fr": "Appeler une API du web depuis une application obligeait à écrire un `fetch` et à cacher une clé : poad s’en charge, comme les fonctions appelables.",
+          "en": "Calling a web API from an app meant writing a `fetch` and hiding a key: poad now handles it, like callable functions."
+        },
+        "how": {
+          "fr": [
+            "Ouvre Projet › API externes et crée un espace, ou écris le fichier `poad/apis/<espace>.ts`.",
+            "Range la clé dans les secrets de l’espace, puis teste une fonction dans l’onglet Tester.",
+            "Appelle-la par `call('<espace>.<fonction>', { … })`."
+          ],
+          "en": [
+            "Open Project › External APIs and create a space, or write the `poad/apis/<space>.ts` file.",
+            "Store the key in the space secrets, then test a function in the Test tab.",
+            "Call it with `call('<space>.<function>', { … })`."
+          ]
+        },
+        "doc": "api-externes"
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "« Annuler » ne garde plus rien", "en": "“Cancel” no longer keeps anything" },
+      "text": {
+        "fr": "Dans l’éditeur de valeur, Annuler, la croix, Échap et le clic à côté remettent toujours la valeur d’avant, même quand la saisie avait retiré les `{{ }}`. Seul « Appliquer » enregistre.",
+        "en": "In the value editor, Cancel, the close button, Escape and clicking outside always restore the previous value, even when the input had removed the `{{ }}`. Only “Apply” saves."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "data", "logs"],
+      "title": { "fr": "Les couches de carte lourdes s’affichent", "en": "Heavy map layers now display" },
+      "text": {
+        "fr": "Les lignes et polygones sont simplifiés selon le zoom, côté serveur : 101 départements passent de 4,9 Mo refusés à 74 Ko. Une couche encore refusée est marquée « ! » dans la légende et arrive dans `poad logs app`.",
+        "en": "Lines and polygons are simplified for the zoom level, on the server: 101 French departments go from a refused 4.9 MB to 74 KB. A layer still refused gets a “!” in the legend and reaches `poad logs app`."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Plus d’exemple sur un composant lié", "en": "No example on a bound component" },
+      "text": {
+        "fr": "Une valeur d’exemple ne s’affiche plus sur un composant lié à des données, même dans le designer : un indicateur lié n’affiche plus de comparaison inventée.",
+        "en": "An example value no longer shows on a data-bound component, even in the designer: a bound KPI no longer shows a made-up comparison."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": { "fr": "L’inspection de page voit les cartes", "en": "Page inspection sees maps" },
+      "text": {
+        "fr": "`front_inspect_page` charge maintenant les couches de carte et les fonds de carte de la plateforme, et attend la carte avant la capture.",
+        "en": "`front_inspect_page` now loads map layers and the platform base maps, and waits for the map before the screenshot."
+      }
+    }
+  ]
+}
