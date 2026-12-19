@@ -1,0 +1,40 @@
+{
+  "version": "0.93.155",
+  "date": "2026-12-20",
+  "title": {
+    "fr": "Les erreurs de carte se voient sur l’Accueil",
+    "en": "Map errors show on the Home screen"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer", "logs"],
+      "title": { "fr": "Une couche refusée compte sur l’Accueil", "en": "A refused layer counts on the Home screen" },
+      "text": {
+        "fr": "Une couche de carte non chargée compte maintenant dans les erreurs d’affichage de l’Accueil de l’application, et sa ligne dans `poad logs app` mène à la lecture refusée par son `request_id`.",
+        "en": "A map layer that did not load now counts in the display errors of the app’s Home, and its line in `poad logs app` leads to the refused read through its `request_id`."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Une carte lue au zoom du premier coup", "en": "A map read at its zoom right away" },
+      "text": {
+        "fr": "Une couche de lignes ou de polygones part directement au zoom de la carte : plus de première lecture refusée puis relancée. Si elle reste trop lourde, le conseil tient compte du zoom déjà envoyé.",
+        "en": "A line or polygon layer is read straight away at the map zoom: no more first read refused then retried. If it is still too heavy, the advice takes the zoom already sent into account."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": { "fr": "L’inspection attend les couches", "en": "Inspection waits for the layers" },
+      "text": {
+        "fr": "La capture de `front_inspect_page` attend que chaque couche de carte ait fini, chargée ou en erreur : le « ! » d’une couche refusée apparaît sur l’image.",
+        "en": "The `front_inspect_page` screenshot waits until each map layer has finished, loaded or failed: the “!” of a refused layer shows on the image."
+      }
+    }
+  ]
+}
