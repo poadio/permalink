@@ -1,0 +1,105 @@
+{
+  "version": "0.93.153",
+  "date": "2026-12-19",
+  "title": {
+    "fr": "Un éditeur qui ne se trompe plus, des applications plus légères, une doc pour démarrer",
+    "en": "An editor that no longer cries wolf, lighter apps, docs to get started"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "slug": "reglages-modifies-seulement",
+      "title": {
+        "fr": "Le designer n’écrit que ce que tu as réglé",
+        "en": "The designer only writes what you changed"
+      },
+      "text": {
+        "fr": "Poser un composant n’écrit plus ses 80 réglages par défaut : seulement ce que tu changes. Les applications existantes sont allégées, sans changer d’apparence.",
+        "en": "Placing a component no longer writes its 80 default settings: only what you change. Existing apps are slimmed down without any visual change."
+      },
+      "page": {
+        "what": {
+          "fr": "Un réglage absent vaut sa valeur par défaut. Poser un tableau n’écrit plus que son identité ; remettre un réglage à sa valeur par défaut le retire du fichier ; une application déjà enregistrée est allégée à sa prochaine sauvegarde, avec exactement le même rendu. Les valeurs d’exemple (comme la comparaison d’un indicateur neuf) ne servent qu’à l’affichage dans le designer et ne sont plus jamais écrites : un indicateur neuf n’affiche plus « −99,9 % vs mois dernier ».",
+          "en": "A missing setting means its default. Placing a table now only writes its identity; resetting a setting to its default removes it from the file; an already saved app is slimmed down at its next save, with exactly the same rendering. Example values (such as a new KPI's comparison) only show in the designer and are never written: a new KPI no longer shows “−99.9 % vs last month”."
+        },
+        "why": {
+          "fr": "Les fichiers devenaient illisibles dans git, et un défaut amélioré dans une version ne profitait pas aux composants déjà posés.",
+          "en": "Files had become unreadable in git, and an improved default in a new version did not reach components already placed."
+        },
+        "how": {
+          "fr": [
+            "Rien à faire : ouvre ton application dans le designer et enregistre-la.",
+            "Pour revenir au défaut d’un réglage, utilise « Revenir à la valeur par défaut » dans l’inspecteur."
+          ],
+          "en": [
+            "Nothing to do: open your app in the designer and save it.",
+            "To go back to a setting's default, use “Reset to default” in the inspector."
+          ]
+        },
+        "doc": "applications"
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Plus de fausses erreurs dans l’éditeur", "en": "No more false errors in the editor" },
+      "text": {
+        "fr": "Une formule juste n’est plus déclarée « racine inconnue » ; `find()` et les stores sur une vue ou une fonction SQL sont typés ; « Tous les événements » montre aussi les panneaux latéraux et les dialogues.",
+        "en": "A correct formula is no longer flagged “unknown root”; `find()` and stores on a SQL view or function are typed; “All events” also lists side panels and dialogs."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Le designer, plus juste", "en": "A more accurate designer" },
+      "text": {
+        "fr": "Une formule n’est enregistrée qu’à « Appliquer » ; la recherche de propriétés masque les blocs sans réponse ; le nombre de lignes par page affiché est le vrai ; l’inspecteur ne cache plus un panneau latéral ; le plan se recentre après la suppression d’une page.",
+        "en": "A formula is saved only on “Apply”; property search hides blocks with no match; the rows-per-page shown is the real one; the inspector no longer hides a side panel; the canvas recentres after deleting a page."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Rien n’est coupé en silence", "en": "Nothing is cut silently" },
+      "text": {
+        "fr": "L’export CSV « tout » lit toutes les pages d’un store sur une fonction ; une icône SVG bloquée devient le rond de la couche, sur la carte comme dans la légende ; une couche cochée se charge aussitôt ; la colonne géométrie est trouvée seule ; un nom d’icône inconnu est signalé avec les noms proches.",
+        "en": "“Export all” to CSV reads every page of a store on a function; a blocked SVG icon falls back to the layer dot, on the map and in the legend; a checked layer loads at once; the geometry column is found on its own; an unknown icon name is flagged with close names."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["hosting", "api"],
+      "title": { "fr": "Un délai dépassé se lit enfin", "en": "A timeout is finally readable" },
+      "text": {
+        "fr": "Un délai dépassé répond 500 avec le code `upstream_timeout`, lisible par ton application ; plusieurs pages ouvertes ensemble ne donnent plus de 503 : la limite passe à 100 requêtes par seconde et par adresse, avec un 429 clair et une ligne dans `poad logs ingress`.",
+        "en": "A timeout answers 500 with the `upstream_timeout` code, readable by your app; several pages opened together no longer get 503s: the limit goes up to 100 requests per second per address, with a clear 429 and a line in `poad logs ingress`."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["database", "mcp"],
+      "title": { "fr": "Requêtes nommées et MCP plus sûrs", "en": "Safer named queries and MCP" },
+      "text": {
+        "fr": "Une requête en `select *` liste ses colonnes dans la fonction créée, une colonne mal tapée propose la plus proche, une écriture est signalée ; `front_save` crée une application avec sa définition.",
+        "en": "A `select *` query lists its columns in the created function, a mistyped column suggests the closest one, a write is flagged; `front_save` creates an app with its definition."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["console"],
+      "title": { "fr": "Une doc pour démarrer", "en": "Docs to get started" },
+      "text": {
+        "fr": "Sur docs.poad.io : « Ma première application » pas à pas, la page Applications, l’installation d’abord, un menu en cinq groupes et une recherche qui trouve.",
+        "en": "On docs.poad.io: “My first application” step by step, the Applications page, installation first, a menu in five groups and a search that finds."
+      }
+    }
+  ]
+}
