@@ -1,0 +1,150 @@
+{
+  "version": "0.93.151",
+  "date": "2026-12-19",
+  "title": {
+    "fr": "Applications publiées joignables, carte à plusieurs couches, fonctions isolées",
+    "en": "Reachable published apps, multi-layer maps, isolated functions"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "designer",
+        "mcp",
+        "cli"
+      ],
+      "title": {
+        "fr": "Une application publiée a toujours son adresse",
+        "en": "A published app always has its address"
+      },
+      "text": {
+        "fr": "Publier depuis un assistant ou le CLI donne une adresse qui répond, comme depuis la console ; si l’adresse ne peut pas être posée, la réponse le dit au lieu d’en donner une morte.",
+        "en": "Publishing from an assistant or the CLI gives an address that answers, as from the console; if the address cannot be set, the answer says so instead of giving a dead one."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Publier dit ce qui reste privé",
+        "en": "Publishing tells what stays private"
+      },
+      "text": {
+        "fr": "Une page ajoutée par un assistant est ouverte à tous, comme dans la console ; après publication, tu vois ce qui reste privé, pourquoi, et comment l’ouvrir.",
+        "en": "A page added by an assistant is open to everyone, as in the console; after publishing, you see what stays private, why, and how to open it."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "carte-plusieurs-couches",
+      "title": {
+        "fr": "Une carte, plusieurs couches",
+        "en": "One map, several layers"
+      },
+      "text": {
+        "fr": "Superpose autant de stores que tu veux sur une carte, chacun avec son style, avec légende à cases, info-bulle au survol et dessin sur la carte.",
+        "en": "Stack as many stores as you like on a map, each with its own style, with a checkbox legend, hover tooltip and drawing on the map."
+      },
+      "page": {
+        "what": {
+          "fr": "La liaison de la carte est sa première couche ; la propriété Couches en ajoute une par ligne, chacune avec son store, sa couleur (fixe ou par valeur, dans l’ordre que tu imposes), son trait (plein, tirets, points, double), son info-bulle et ses niveaux de zoom. La légende liste les couches avec une case à cocher. Les lignes et polygones ne disparaissent plus dans les groupes de points. La propriété Dessin pose une barre pour tracer point, ligne, polygone ou rectangle sur la carte même.",
+          "en": "The map’s binding is its first layer; the Layers property adds one per line, each with its store, colour (fixed or by value, in the order you set), stroke (solid, dashed, dotted, double), tooltip and zoom levels. The legend lists the layers with a checkbox. Lines and polygons no longer vanish into point clusters. The Drawing property puts a toolbar to draw a point, line, polygon or rectangle on the map itself."
+        },
+        "how": {
+          "fr": [
+            "Sélectionne la carte dans le designer.",
+            "Dans Couches, ajoute une ligne par couche : store|Nom|color=#c70d52|line=tirets.",
+            "Coche Dessin et branche l’événement « Dessin » pour récupérer event.geometry."
+          ],
+          "en": [
+            "Select the map in the designer.",
+            "In Layers, add one line per layer: store|Name|color=#c70d52|line=dash.",
+            "Tick Drawing and wire the “Drawing” event to get event.geometry."
+          ]
+        },
+        "why": {
+          "fr": "Il fallait fondre toutes les couches dans une seule requête pour les voir ensemble.",
+          "en": "You had to merge every layer into a single query to see them together."
+        },
+        "doc": "base-de-donnees/charger-une-carte"
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "functions"
+      ],
+      "slug": "fonctions-memoire-isolee",
+      "title": {
+        "fr": "Une fonction gourmande ne coupe plus les autres",
+        "en": "A greedy function no longer stops the others"
+      },
+      "text": {
+        "fr": "Chaque fonction a sa propre mémoire : celle qui la dépasse est arrêtée seule, avec une erreur qui la nomme, et repart d’elle-même.",
+        "en": "Each function has its own memory: the one that exceeds it is stopped alone, with an error that names it, and restarts by itself."
+      },
+      "page": {
+        "what": {
+          "fr": "Chaque fonction tourne dans son propre processus, avec une limite de mémoire tirée de la taille du projet. Si elle la dépasse, seul son appel échoue (503 function_memory_limit, avec son nom et sa limite) ; les autres fonctions et leurs appels continuent. Un dossier qui n’a que function.json est « sans code », plus en erreur.",
+          "en": "Each function runs in its own process, with a memory limit drawn from the project size. If it exceeds it, only its call fails (503 function_memory_limit, with its name and limit); the other functions and their calls keep running. A folder with only function.json is “no code”, no longer in error."
+        },
+        "how": {
+          "fr": [
+            "Lis les grosses réponses par morceaux (response.body) plutôt que response.json() d’un bloc.",
+            "Suis les dépassements avec poad logs functions."
+          ],
+          "en": [
+            "Read large responses in pieces (response.body) rather than response.json() in one go.",
+            "Follow overruns with poad logs functions."
+          ]
+        },
+        "why": {
+          "fr": "Une seule fonction trop gourmande arrêtait toutes celles du projet.",
+          "en": "A single greedy function used to stop every function of the project."
+        },
+        "doc": "fonctions"
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "Assistants : réponses plus courtes, erreurs plus justes",
+        "en": "Assistants: shorter answers, truer errors"
+      },
+      "text": {
+        "fr": "Le catalogue dit exactement ce que l’enregistrement accepte, les limites de taille sont annoncées, un script coupé rend ce qu’il a déjà fait et une erreur de fonction garde son vrai code.",
+        "en": "The catalogue says exactly what saving accepts, size limits are stated, a script cut short returns what it already did and a function error keeps its real code."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "cli"
+      ],
+      "title": {
+        "fr": "Petites corrections",
+        "en": "Small fixes"
+      },
+      "text": {
+        "fr": "Une fiche de fonction reçoit ses arguments écrits en expression ; les appels sortants gardent les réponses DNS en mémoire ; poad logs app montre bien le service app.",
+        "en": "A function record gets its arguments written as expressions; outgoing calls keep DNS answers in memory; poad logs app shows the app service."
+      }
+    }
+  ]
+}
