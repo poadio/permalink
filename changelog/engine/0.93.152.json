@@ -1,0 +1,159 @@
+{
+  "version": "0.93.152",
+  "date": "2026-12-19",
+  "title": {
+    "fr": "Éditeur de couches, icônes sur la carte, applications lisibles sur téléphone",
+    "en": "Layer editor, icons on the map, apps readable on phones"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "slug": "editeur-couches-carte",
+      "title": {
+        "fr": "Les couches d’une carte se règlent en cases",
+        "en": "Map layers are set with fields"
+      },
+      "text": {
+        "fr": "Une carte par couche dans l’inspecteur : store, couleur, trait, icône, info-bulle ; « + Couche » et un glisser pour l’ordre.",
+        "en": "One card per layer in the inspector: store, colour, line, icon, tooltip; “+ Layer” and drag to reorder."
+      },
+      "page": {
+        "what": {
+          "fr": "Couches n’est plus une ligne à taper : chaque couche a sa carte, avec son store, son nom, sa couleur fixe ou par valeur, son trait (plein, tirets, points, double), son icône, son info-bulle et les cases Masquée et Bulles. La couche du haut de la liste est dessinée au-dessus, comme dans la légende. Le mode Texte reste là pour qui le préfère, et une couche trop longue est signalée au lieu d’être perdue.",
+          "en": "Layers is no longer a line to type: each layer has its card, with its store, name, fixed or per-value colour, line (solid, dashed, dotted, double), icon, tooltip and the Hidden and Bubbles switches. The layer at the top of the list is drawn on top, as in the legend. The Text mode stays for those who prefer it, and a layer that is too long is flagged instead of being lost."
+        },
+        "how": {
+          "fr": [
+            "Sélectionne la carte dans le designer.",
+            "Dans Couches, clique « + Couche » et choisis son store.",
+            "Règle sa couleur, son trait et son icône, puis glisse les cartes pour l’ordre."
+          ],
+          "en": [
+            "Select the map in the designer.",
+            "In Layers, click “+ Layer” and pick its store.",
+            "Set its colour, line and icon, then drag the cards to reorder."
+          ]
+        },
+        "why": {
+          "fr": "Une faute de frappe dans la ligne suffisait à faire disparaître une couche.",
+          "en": "A single typo in the line was enough to make a layer disappear."
+        },
+        "doc": "base-de-donnees/charger-une-carte"
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Des icônes sur la carte",
+        "en": "Icons on the map"
+      },
+      "text": {
+        "fr": "Chaque couche peut avoir son icône, de la bibliothèque ou une image SVG du projet, et une icône par valeur ; la légende les montre. Les bulles prennent la couleur de leur couche.",
+        "en": "Each layer can have its icon, from the library or an SVG image of the project, and one icon per value; the legend shows them. Bubbles take the colour of their layer."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "database"
+      ],
+      "title": {
+        "fr": "Une carte liée à une fonction montre tout",
+        "en": "A map bound to a function shows everything"
+      },
+      "text": {
+        "fr": "Une couche liée à une fonction SQL dessine tous ses objets, pas seulement les 20 premiers. Les couches décochées ne sont lues qu’au moment où tu les coches, et dessiner sur une bulle ne fait plus zoomer.",
+        "en": "A layer bound to an SQL function draws all its objects, not just the first 20. Unchecked layers are read only when you check them, and drawing on a bubble no longer zooms."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Les applications restent lisibles sur téléphone",
+        "en": "Apps stay readable on phones"
+      },
+      "text": {
+        "fr": "Sur un petit écran, chaque carte garde son contenu et son titre, et un graphique se resserre à sa taille. Les titres de panneau calculent leurs valeurs, et un indicateur sans comparaison n’affiche plus « vs mois dernier ».",
+        "en": "On a small screen, each card keeps its content and title, and a chart fits its size. Panel titles compute their values, and an indicator without comparison no longer shows “vs last month”."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "auth"
+      ],
+      "title": {
+        "fr": "Un paramètre « code » reste dans l’adresse",
+        "en": "A “code” parameter stays in the address"
+      },
+      "text": {
+        "fr": "Une page ouverte avec ?code=44 garde son paramètre : seul un vrai retour de connexion est lu et retiré. Une valeur par défaut qui combine deux paramètres de l’adresse fonctionne.",
+        "en": "A page opened with ?code=44 keeps its parameter: only a real sign-in return is read and removed. A default value combining two address parameters works."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "api",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Un délai dépassé se dit comme tel",
+        "en": "A timeout says it is one"
+      },
+      "text": {
+        "fr": "Une lecture trop longue répond avec le délai appliqué et la ressource, et le navigateur ne l’annonce plus comme un blocage de sécurité.",
+        "en": "A read that takes too long answers with the applied timeout and the resource, and the browser no longer reports it as a security block."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database",
+        "console"
+      ],
+      "title": {
+        "fr": "Fonctions SQL plus claires",
+        "en": "Clearer SQL functions"
+      },
+      "text": {
+        "fr": "La grille montre le retour sous la description, une colonne par ligne. La création dit pourquoi elle attend (« Nom requis ») et prévient quand l’essai prend un appelant que la fonction refusera.",
+        "en": "The grid shows the return under the description, one column per line. Creating a function says why it waits (“Name required”) and warns when the trial uses a caller the function will refuse."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "mcp",
+        "functions"
+      ],
+      "title": {
+        "fr": "Des réponses justes pour les assistants",
+        "en": "Accurate answers for assistants"
+      },
+      "text": {
+        "fr": "Une fonction qui plante au démarrage est dite en erreur, avec la cause ; un script qui ne fait que lire n’est plus dit « en échec après écriture » ; une colonne comme passages_niveau n’est plus masquée comme un secret.",
+        "en": "A function that crashes on start is reported in error, with the cause; a script that only reads is no longer reported as “failed after writing”; a column like passages_niveau is no longer masked as a secret."
+      }
+    }
+  ]
+}
