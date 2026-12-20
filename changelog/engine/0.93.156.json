@@ -1,0 +1,44 @@
+{
+  "version": "0.93.156",
+  "date": "2026-12-20",
+  "title": {
+    "fr": "Une application supprimée le reste, des cartes plus fines",
+    "en": "A deleted app stays deleted, finer maps"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["console", "mcp", "hosting"],
+      "title": { "fr": "Une application supprimée ne revient plus", "en": "A deleted app no longer comes back" },
+      "text": {
+        "fr": "Supprimer une application retire aussi son dossier dans `poad/fronts` et libère son adresse, depuis la console, le MCP ou l’API : elle ne réapparaît plus à la synchronisation suivante. Depuis la console, la suppression est commitée « Application … : supprimée ».",
+        "en": "Deleting an app now also removes its folder in `poad/fronts` and frees its address, from the console, the MCP or the API: it no longer reappears at the next sync. From the console, the deletion is committed as “App … : deleted”."
+      },
+      "action": {
+        "fr": "Une application supprimée qui était revenue : supprime-la de nouveau, elle partira pour de bon.",
+        "en": "An app you deleted that came back: delete it again, it will go for good."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Des contours de carte fins, lus une seule fois", "en": "Fine map outlines, read once" },
+      "text": {
+        "fr": "Les lignes et polygones sont simplifiés à un demi-pixel près, quatre fois plus finement qu’avant : les écarts entre départements voisins ne se voient presque plus. Une carte qui se cadre sur ses données ne lit ses formes qu’une fois à l’ouverture, et une table en Lambert 93 se charge en 2,5 s au lieu d’échouer.",
+        "en": "Lines and polygons are simplified to half a pixel, four times finer than before: gaps between neighbouring regions are barely visible. A map that fits its data reads its shapes only once when it opens, and a Lambert 93 table loads in 2.5 s instead of failing."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["console", "mcp"],
+      "title": { "fr": "Un seul état pour une application", "en": "One state for an app" },
+      "text": {
+        "fr": "« En ligne », « Privée » ou « Jamais publiée » : l’Accueil, Publications, la liste et le MCP disent la même chose, et une application jamais publiée n’a plus d’adresse d’aperçu.",
+        "en": "“Live”, “Private” or “Never published”: Home, Releases, the list and the MCP now say the same thing, and a never-published app no longer has a preview address."
+      }
+    }
+  ]
+}
