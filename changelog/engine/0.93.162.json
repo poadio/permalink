@@ -1,0 +1,86 @@
+{
+  "version": "0.93.162",
+  "date": "2026-12-21",
+  "title": {
+    "fr": "Des conditions par fonction SQL, des utilisateurs nommés",
+    "en": "Conditions by SQL function, users by name"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Accès d’une page par une fonction SQL",
+        "en": "Page access by a SQL function"
+      },
+      "text": {
+        "fr": "= est_gestionnaire() réserve une page ou une entrée du menu : le panneau Logique propose, vérifie et accepte les fonctions SQL booléennes du projet (GRANT EXECUTE à authenticated), en vue Formule et dans la recherche des fonctions. Le serveur l’évalue sous la session du visiteur ; un « = » tapé en tête est ignoré.",
+        "en": "= est_gestionnaire() restricts a page or a menu entry: the Logic panel offers, checks and accepts the project’s boolean SQL functions (GRANT EXECUTE to authenticated), in Formula view and in the function search. The server evaluates it under the visitor’s session; a leading “=” is ignored."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "database"
+      ],
+      "title": {
+        "fr": "Des utilisateurs nommés dans les listes",
+        "en": "Users by name in lists"
+      },
+      "text": {
+        "fr": "Une colonne liée à auth.users montre le nom tiré de la table de profils (display_name, full_name, nom, name…, e-mail en dernier), lu sous le RLS ; sinon « Utilisateur 8b80aa3a ». Jamais un uuid brut, jamais auth.users.",
+        "en": "A column linked to auth.users shows the name from the profiles table (display_name, full_name, nom, name…, e-mail last), read under RLS; otherwise “User 8b80aa3a”. Never a raw uuid, never auth.users."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "La mise en forme du store vaut partout",
+        "en": "Store formatting applies everywhere"
+      },
+      "text": {
+        "fr": "Un format déclaré dans un store vaut pour toute liaison qui n’en donne pas : la liste liée d’une fiche se met en forme comme la Liste.",
+        "en": "A format declared in a store applies to every binding that gives none: a record’s related list is formatted like the List."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Journaux sans bruit des visiteurs",
+        "en": "Logs without visitor noise"
+      },
+      "text": {
+        "fr": "Un visiteur sans session face à une fonction fermée à anon : condition fausse sans appel, une ligne info (not_signed_in) au lieu d’un avertissement à chaque visite. L’aperçu d’un brouillon qui appelle une fonction pas encore publiée écrit aussi une ligne info.",
+        "en": "A visitor without a session facing a function closed to anon: false without any call, one info line (not_signed_in) instead of a warning on every visit. The preview of a draft calling a function not yet published also writes an info line."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Menu et accès plus clairs",
+        "en": "Clearer menu and access"
+      },
+      "text": {
+        "fr": "Dans l’éditeur du menu, la pastille Condition devient une icône avec sa bulle, et une ligne ne déborde plus. Dans une application Privée, la bulle de l’accès Tous dit que seul le lien d’aperçu ouvre la page.",
+        "en": "In the menu editor, the Condition badge becomes an icon with its tooltip, and a row no longer overflows. In a Private application, the tooltip of All access says only the preview link opens the page."
+      }
+    }
+  ]
+}
