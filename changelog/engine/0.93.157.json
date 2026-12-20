@@ -1,0 +1,51 @@
+{
+  "version": "0.93.157",
+  "date": "2026-12-20",
+  "title": {
+    "fr": "Ce que fait l’API arrive dans git",
+    "en": "What the API does lands in git"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["api", "mcp", "console"],
+      "title": { "fr": "Les changements faits par l’API sont commités", "en": "Changes made through the API are committed" },
+      "text": {
+        "fr": "Créer, modifier ou supprimer une application, une fonction ou un flow par l’API est maintenant commité comme depuis la console, et les journaux disent d’où vient le geste : console, MCP ou API.",
+        "en": "Creating, changing or deleting an app, a function or a flow through the API is now committed just like from the console, and the logs say where the change came from: console, MCP or API."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Une couche trop lourde abandonne plus vite", "en": "A too-heavy layer gives up faster" },
+      "text": {
+        "fr": "Quand la zone visible contient déjà toutes les données d’une couche refusée, la carte ne la relit plus pour rien ; l’erreur dans `poad logs app` porte le vrai motif, `geo_too_large`.",
+        "en": "When the visible area already holds all the data of a refused layer, the map no longer reads it again for nothing; the error in `poad logs app` carries the real reason, `geo_too_large`."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["console"],
+      "title": { "fr": "L’état des pages d’une application privée", "en": "Page states of a private app" },
+      "text": {
+        "fr": "Dans l’Accueil d’une application privée, chaque page dit si elle est publiée, modifiée ou nouvelle, au lieu d’un « En ligne » trompeur.",
+        "en": "On a private app’s Home, each page now says whether it is published, changed or new, instead of a misleading “Live”."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": ["cli"],
+      "title": { "fr": "Le moteur de capture redémarre toujours", "en": "The screenshot engine always restarts" },
+      "text": {
+        "fr": "Avec le CLI 2.81.91, le moteur de capture du poste repart même si le projet qui l’avait lancé a été arrêté.",
+        "en": "With CLI 2.81.91, the machine’s screenshot engine starts again even if the project that launched it was stopped."
+      },
+      "action": { "fr": "Mets ton CLI à jour.", "en": "Update your CLI." }
+    }
+  ]
+}
