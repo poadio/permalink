@@ -1,0 +1,90 @@
+{
+  "version": "0.93.158",
+  "date": "2026-12-20",
+  "title": {
+    "fr": "Formulaires fiables, droits plus sûrs",
+    "en": "Reliable forms, safer permissions"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["database", "console"],
+      "title": { "fr": "Annuler une condition ne rouvre plus une table", "en": "Cancelling a condition never opens a table again" },
+      "text": {
+        "fr": "Dans les droits par rôle, Annuler, Échap ou un clic à côté remettent la case comme avant. Une condition peut aussi appeler une de tes fonctions SQL qui rend vrai ou faux, et « Ses lignes » est proposé pour une colonne qui pointe vers une table de profils.",
+        "en": "In role permissions, Cancel, Escape or a click outside put the box back as it was. A condition can also call one of your SQL functions that returns true or false, and “Own rows” is offered for a column pointing to a profiles table."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["database", "api"],
+      "title": { "fr": "Des messages justes pour les contraintes", "en": "Accurate messages for constraints" },
+      "text": {
+        "fr": "Un chevauchement de période a sa propre erreur (`overlap`), une vérification entre deux colonnes se dit en clair, et le message de chaque contrainte se règle dans l’écran Contraintes ou par `poad.set_message`, qui devient une migration.",
+        "en": "An overlapping period has its own error (`overlap`), a check between two columns is said in plain words, and each constraint’s message is set in the Constraints screen or with `poad.set_message`, which becomes a migration."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Une application privée reste privée", "en": "A private app stays private" },
+      "text": {
+        "fr": "Une application réglée sur Privée le reste à sa première publication ; celle dont la visibilité n’a jamais été réglée s’ouvre, comme avant.",
+        "en": "An app set to Private stays private on its first publish; one whose visibility was never set opens, as before."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Des formulaires qui enregistrent vraiment", "en": "Forms that really save" },
+      "text": {
+        "fr": "Le gabarit Formulaire relié à une table crée la ligne sans réglage, un Enregistrer qui n’écrit rien arrête l’action et le dit, chaque erreur s’affiche sous son champ et un refus ne s’affiche qu’une fois.",
+        "en": "The Form template bound to a table creates the row with no setting, a Save that writes nothing stops the action and says so, each error shows under its field and a refusal shows only once."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer", "data"],
+      "title": { "fr": "Relations, filtres et recherche", "en": "Relations, filters and search" },
+      "text": {
+        "fr": "Les champs d’une relation incluse (`materiel.nom`) sont proposés dans les liaisons, les filtres et les formules ; un libellé lié se filtre ; une règle sur un champ déjà relié ne vide plus le composant ; une vue peut passer en temps réel ; la recherche ignore les accents.",
+        "en": "Fields of an included relation (`materiel.nom`) are offered in bindings, filters and formulas; a linked label can be filtered; a rule on an already bound field no longer empties the component; a view can go live; search ignores accents."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["designer"],
+      "title": { "fr": "Kanban et calendrier", "en": "Kanban and calendar" },
+      "text": {
+        "fr": "Les colonnes du kanban sont déclarées, préremplies depuis la base et visibles même vides ; le calendrier se navigue avec ‹ Aujourd’hui › ; les comptages sont gradués en nombres entiers.",
+        "en": "Kanban columns are declared, prefilled from the database and shown even when empty; the calendar is browsed with ‹ Today ›; counts use whole-number ticks."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["flows", "console"],
+      "title": { "fr": "Flows et Modifications", "en": "Flows and Changes" },
+      "text": {
+        "fr": "On peut de nouveau cliquer dans la requête SQL d’une étape, Échap ferme le panneau Logique, renommer une étape met à jour ses références, et une page supprimée apparaît dans Objets supprimés.",
+        "en": "You can click into a step’s SQL query again, Escape closes the Logic panel, renaming a step updates its references, and a deleted page shows in Deleted objects."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["data"],
+      "title": { "fr": "Des cartes sans trous entre voisins", "en": "Maps without gaps between neighbours" },
+      "text": {
+        "fr": "Postgres embarque une bibliothèque de géométrie plus récente : les contours voisins simplifiés gardent leurs bords communs.",
+        "en": "Postgres ships a newer geometry library: simplified neighbouring outlines keep their shared edges."
+      }
+    }
+  ]
+}
