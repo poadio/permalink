@@ -1,0 +1,116 @@
+{
+  "version": "0.93.161",
+  "date": "2026-12-20",
+  "title": {
+    "fr": "Des droits plus rapides, un menu rangé",
+    "en": "Faster rights, a tidier menu"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Le menu de la console en 9 groupes",
+        "en": "The console menu in 9 groups"
+      },
+      "text": {
+        "fr": "Deux groupes de plus : API (Routes, Consommateurs, Usage, Accès, GraphQL, API externes, MCP) et Stockage (Fichiers, Emplacement). Filtrer trouve aussi les anciens noms ; les adresses des écrans ne changent pas.",
+        "en": "Two more groups: API (Routes, Consumers, Usage, Access, GraphQL, External APIs, MCP) and Storage (Files, Location). Filter also finds former names; screen addresses do not change."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Droits : une fonction calculée une fois par requête",
+        "en": "Rights: a function computed once per query"
+      },
+      "text": {
+        "fr": "est_gestionnaire(), appelée sans colonne de la ligne, n’est plus évaluée pour chaque ligne : « gestionnaire ou ses lignes » passe de 847 ms à quelques ms sur 50 000 lignes. Une fonction qui reçoit une colonne reste par ligne : préfère une colonne indexée.",
+        "en": "est_gestionnaire(), called with no column of the row, is no longer evaluated for every row: “manager or own rows” goes from 847 ms to a few ms on 50,000 rows. A function that receives a column stays per row: prefer an indexed column."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Inspecteur et panneau Logique",
+        "en": "Inspector and Logic panel"
+      },
+      "text": {
+        "fr": "L’inspecteur montre aussi les stores de l’application (badge Application), même sur une page refusée, et « Voir comme » ne montre plus de fausse alerte de moteur. Échap dans le panneau Logique avec des modifications demande « Abandonner les modifications ? ».",
+        "en": "The inspector also shows the app stores (App badge), even on a denied page, and “View as” no longer shows a false engine alert. Esc in the Logic panel with changes asks “Discard the changes?”."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer",
+        "database"
+      ],
+      "title": {
+        "fr": "Libellés lisibles partout",
+        "en": "Readable labels everywhere"
+      },
+      "text": {
+        "fr": "Une règle pour formulaires, listes, fiches, listes liées et messages des contraintes : materiel_id → « Matériel », created_at → « Créé le », choix en clair (« En panne », « Demandée »).",
+        "en": "One rule for forms, lists, records, related lists and constraint messages: materiel_id → “Matériel”, created_at → “Created”, choices in clear (“En panne”, “Demandée”)."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Colonnes remplies par la base jamais à saisir",
+        "en": "Database-filled columns never to enter"
+      },
+      "text": {
+        "fr": "now(), auth.uid(), identité et colonnes générées ne sont plus des champs, dans les gabarits comme dans « Depuis une table ». Une liste obligatoire montre son astérisque.",
+        "en": "now(), auth.uid(), identity and generated columns are no longer fields, in templates as in “From a table”. A required list shows its asterisk."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Journaux : listes gardées, gabarits complets",
+        "en": "Logs: lists kept, templates complete"
+      },
+      "text": {
+        "fr": "Les attributs en liste d’une ligne d’application (champs en erreur) sont gardés (20 éléments, 120 caractères). front_template_applied ne se perd plus et dit examples_cleared et examples_removed.",
+        "en": "List attributes of an app line (fields in error) are kept (20 items, 120 characters). front_template_applied is no longer lost and gives examples_cleared and examples_removed."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Variables : où ranger une clé",
+        "en": "Variables: where to put a key"
+      },
+      "text": {
+        "fr": "Le bandeau le dit en une phrase : service au catalogue → une Connexion (Automatisation › Services externes), sinon une variable Secrète.",
+        "en": "The banner says it in one sentence: a service in the catalog → a Connection (Automation › External services), otherwise a Secret variable."
+      }
+    }
+  ]
+}
