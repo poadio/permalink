@@ -1,0 +1,18 @@
+{
+  "version": "0.93.167",
+  "date": "2026-12-21",
+  "title": { "fr": "Les refus, d’une seule recherche", "en": "Refusals, in one search" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["logs", "cli", "database"],
+      "title": { "fr": "Refus retrouvés dans poad logs", "en": "Refusals found in poad logs" },
+      "text": {
+        "fr": "Chaque lecture refusée du coffre a sa ligne, la même partout (poad logs event=secret_read_refused, avec la surface : éditeur SQL, éditeur de données, migration, import, flow, test). Tous les refus de fusion se retrouvent avec poad logs event=git_merge_refused, et la ligne dit qui a fusionné (CLI, console, IA).",
+        "en": "Every refused vault read has its line, the same everywhere (poad logs event=secret_read_refused, with the surface: SQL editor, data editor, migration, import, flow, test). All merge refusals are found with poad logs event=git_merge_refused, and the line says who merged (CLI, console, AI)."
+      },
+      "action": { "fr": "Mets la CLI à jour : npm i -g poad@latest (2.81.98).", "en": "Update the CLI: npm i -g poad@latest (2.81.98)." }
+    }
+  ]
+}
