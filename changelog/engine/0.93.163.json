@@ -1,0 +1,124 @@
+{
+  "version": "0.93.163",
+  "date": "2026-12-21",
+  "title": {
+    "fr": "Le travail en équipe sécurisé",
+    "en": "Safer team work"
+  },
+  "entries": [
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": [
+        "database",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Les secrets ne se relisent plus",
+        "en": "Secrets can no longer be read back"
+      },
+      "text": {
+        "fr": "L’éditeur SQL, le serveur MCP et l’assistant travaillent avec le rôle poad_sql, propriétaire de tes objets mais pas superutilisateur : une valeur secrète (variables, connexions) n’est jamais relue, et l’essai est refusé (secret_read_refused) et noté au journal. Tes fonctions SECURITY DEFINER et tes vues gardent leurs droits.",
+        "en": "The SQL editor, the MCP server and the assistant work with the poad_sql role, owner of your objects but not a superuser: a secret value (variables, connections) is never read back, and the attempt is refused (secret_read_refused) and logged. Your SECURITY DEFINER functions and views keep their rights."
+      },
+      "action": {
+        "fr": "Installe les extensions non trusted (PostGIS…), les triggers sur auth.users et les politiques sur storage.objects par une migration.",
+        "en": "Install untrusted extensions (PostGIS…), triggers on auth.users and policies on storage.objects through a migration."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": [
+        "console",
+        "mcp",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Fusion protégée, même par le MCP",
+        "en": "Protected merge, even from MCP"
+      },
+      "text": {
+        "fr": "Une fusion vers une branche protégée exige un Intégrateur, depuis la console, l’API ou le MCP : le MCP agit avec les droits de la personne qui a créé son jeton, et une action sans compte est refusée.",
+        "en": "A merge into a protected branch requires an Integrator, from the console, the API or MCP: MCP acts with the rights of the person who created its token, and an action without an account is refused."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "Un jeton par branche",
+        "en": "One token per branch"
+      },
+      "text": {
+        "fr": "Un jeton de session ne vaut que pour la branche qui l’a émis (401 token_other_branch ailleurs). Les clients poad renouvellent la session une fois, sinon déconnectent proprement (raison other_branch).",
+        "en": "A session token only works for the branch that issued it (401 token_other_branch elsewhere). poad clients renew the session once, otherwise sign out cleanly (reason other_branch)."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database",
+        "cli"
+      ],
+      "title": {
+        "fr": "Migrations : une seule règle",
+        "en": "Migrations: one rule"
+      },
+      "text": {
+        "fr": "Sur ton poste comme sur poad.io : tout ou rien ; BEGIN/COMMIT dans une migration refusés avant d’écrire (migration_transaction_control) ; un fichier modifié après application refusé (migration_changed) ; une migration renumérotée à la fusion n’est pas rejouée. Après un échec, poad dit exactement ce qui est appliqué.",
+        "en": "On your machine as on poad.io: all or nothing; BEGIN/COMMIT in a migration refused before writing (migration_transaction_control); a file changed after being applied refused (migration_changed); a migration renumbered by a merge is not replayed. After a failure, poad says exactly what is applied."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Conflits de schéma",
+        "en": "Schema conflicts"
+      },
+      "text": {
+        "fr": "Deux branches qui changent la même colonne s’arrêtent sur un conflit, comme pour une page : Ta version, Version de la cible ou Les deux. Aussi dans le MCP et par poad merge --keep <id>=mine|theirs|both.",
+        "en": "Two branches changing the same column stop on a conflict, as for a page: Your version, Target version or Both. Also in MCP and through poad merge --keep <id>=mine|theirs|both."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "cli"
+      ],
+      "title": {
+        "fr": "Restaurer la base d’avant un déploiement",
+        "en": "Restore the database from before a deployment"
+      },
+      "text": {
+        "fr": "Livraison › Git › Restaurer remet la base telle qu’elle était avant un déploiement, puis le code d’avant ; l’état actuel est d’abord sauvegardé. En local, poad migrate sauvegarde avant d’appliquer et poad restore la remet. Les fichiers du Stockage ne sont pas dans la sauvegarde.",
+        "en": "Delivery › Git › Restore puts the database back as it was before a deployment, then the previous code; the current state is saved first. Locally, poad migrate saves before applying and poad restore puts it back. Storage files are not in the backup."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "designer"
+      ],
+      "title": {
+        "fr": "Conditions d’accès plus sûres",
+        "en": "Safer access conditions"
+      },
+      "text": {
+        "fr": "En vue Étapes, la carte Fonction SQL montre la fonction, ses arguments et sa valeur pour l’utilisateur regardé ; une condition invalide n’est jamais publiée, et les colonnes utilisateur affichent un nom partout, même sur les pages déjà générées.",
+        "en": "In Steps view, the SQL function card shows the function, its arguments and its value for the user being viewed; an invalid condition is never published, and user columns show a name everywhere, even on pages already generated."
+      }
+    }
+  ]
+}
