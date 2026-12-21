@@ -1,0 +1,57 @@
+{
+  "version": "0.93.166",
+  "date": "2026-12-21",
+  "title": { "fr": "Qui a accès, et des secrets jamais au repos", "en": "Who has access, and secrets never at rest" },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": ["console", "mcp", "hosting"],
+      "title": { "fr": "Réglages › Membres", "en": "Settings › Members" },
+      "text": {
+        "fr": "Dans la console d’un projet d’une organisation Équipe : qui a accès, avec quel rôle et d’où il vient (accès direct, équipe, organisation), et qui est Intégrateur ou Responsable des mises en ligne. Un Admin y change un rôle ou ouvre le projet à un membre ; l’IA le fait aussi (project_members_list, project_member_role_set).",
+        "en": "In the console of a project in a Team organization: who has access, with which role and where it comes from (direct access, team, organization), and who is Integrator or Release manager. An Admin changes a role or opens the project to a member there; the AI does it too (project_members_list, project_member_role_set)."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": ["flows", "functions", "logs"],
+      "title": { "fr": "Secrets jamais écrits en clair", "en": "Secrets never written in clear" },
+      "text": {
+        "fr": "Une valeur venue de {{ vars.X }} secrète est masquée (•••) avant d’être écrite : historique des flows, journaux d’une fonction, puits. L’étape suivante reçoit toujours la vraie valeur ; après un redémarrage, une étape qui en aurait besoin s’arrête avec un message clair au lieu de recevoir •••. Les anciennes lignes sont nettoyées à la montée.",
+        "en": "A value coming from a secret {{ vars.X }} is masked (•••) before being written: flow history, function logs, log sink. The next step still receives the real value; after a restart, a step that would need it stops with a clear message instead of receiving •••. Old rows are cleaned on upgrade."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["database", "flows", "console"],
+      "title": { "fr": "Variables à renseigner, un seul refus", "en": "Variables to fill in, one refusal" },
+      "text": {
+        "fr": "Une variable vide d’une branche s’affiche « À renseigner » et le flow qui s’en sert le dit. Une lecture du coffre refusée porte le même code partout (secret_read_refused), avec un message propre à l’éditeur, à l’import, à la migration ou au flow.",
+        "en": "An empty variable of a branch shows “To fill in” and the flow that uses it says so. A refused vault read has the same code everywhere (secret_read_refused), with a message specific to the editor, the import, the migration or the flow."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["cli", "console", "mcp"],
+      "title": { "fr": "Fusions et restaurations", "en": "Merges and restores" },
+      "text": {
+        "fr": "Une fusion garde les types de la branche cible et refuse une cible ouverte dans un autre dossier ; ses refus sont dans poad logs. poad restore --undo retire une migration défaite sans nouvelle restauration, et poad upgrade sauvegarde avant chaque montée (CLI 2.81.97). Les types ne sont plus réécrits sans raison au changement de branche.",
+        "en": "A merge keeps the types of the target branch and refuses a target open in another folder; its refusals are in poad logs. poad restore --undo removes an undone migration without a new restore, and poad upgrade backs up before every upgrade (CLI 2.81.97). Types are no longer rewritten for nothing when switching branches."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": ["auth"],
+      "title": { "fr": "SSO : message plus clair", "en": "SSO: clearer message" },
+      "text": {
+        "fr": "Quand ton fournisseur d’identité renvoie une adresse hors des domaines de l’organisation, le message dit quel domaine il a renvoyé et lesquels sont attendus.",
+        "en": "When your identity provider returns an address outside the organization’s domains, the message says which domain it returned and which ones are expected."
+      }
+    }
+  ]
+}
