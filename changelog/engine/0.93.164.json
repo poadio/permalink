@@ -1,0 +1,57 @@
+{
+  "version": "0.93.164",
+  "date": "2026-12-21",
+  "title": { "fr": "Tous tes secrets au même endroit", "en": "All your secrets in one place" },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["auth", "flows", "console", "cli"],
+      "title": { "fr": "Un seul endroit pour les secrets", "en": "One place for secrets" },
+      "text": {
+        "fr": "Hooks, CAPTCHA et fournisseurs de connexion lisent tes variables secrètes ({{ vars.NOM }}) ; à la montée, les anciens secrets de l’auth y sont rangés tout seuls (AUTH_HOOK_SECRET, AUTH_CAPTCHA_SECRET…). Un secret en clair est refusé, la console propose « Ranger ». Les jetons des flows sont masqués dans l’historique (•••). Le CLI ne prend plus de mot de passe en argument : SMTP demandé masqué ou --smtp-pass-stdin, clés d’IA dans une Connexion par poad ai login.",
+        "en": "Hooks, CAPTCHA and sign-in providers read your secret variables ({{ vars.NAME }}); on upgrade, the old auth secrets are moved there automatically (AUTH_HOOK_SECRET, AUTH_CAPTCHA_SECRET…). A plain secret is refused, the console offers “Store”. Flow tokens are masked in the history (•••). The CLI no longer takes a password as an argument: SMTP asked masked or --smtp-pass-stdin, AI keys in a Connection through poad ai login."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": ["api"],
+      "title": { "fr": "En-têtes des API externes", "en": "External API headers" },
+      "text": {
+        "fr": "API › API externes : un éditeur d’en-têtes nom/valeur, la valeur pouvant être {{ vars.X }} ; un secret en clair est refusé.",
+        "en": "API › External APIs: a name/value header editor, the value can be {{ vars.X }}; a plain secret is refused."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "both",
+      "areas": ["mcp"],
+      "title": { "fr": "Appels du MCP signés", "en": "Signed MCP calls" },
+      "text": {
+        "fr": "Le serveur MCP signe chacun de ses appels avec un secret propre à l’engine : la clé service_role ne suffit plus pour agir au nom de la personne qui a créé un jeton MCP (401 mcp_signature_invalid, noté au journal). Les résultats des outils masquent les valeurs secrètes, jamais les identifiants.",
+        "en": "The MCP server signs each of its calls with a secret specific to the engine: the service_role key is no longer enough to act on behalf of the person who created an MCP token (401 mcp_signature_invalid, logged). Tool results mask secret values, never identifiers."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": ["realtime", "functions", "flows", "api"],
+      "title": { "fr": "Changement de branche partout", "en": "Branch switch everywhere" },
+      "text": {
+        "fr": "Les salons, les flows, l’API publiée et les appelables répondent token_other_branch à un jeton d’une autre branche ; poad.rooms renouvelle la session une fois puis se reconnecte.",
+        "en": "Rooms, flows, the published API and callables answer token_other_branch to a token from another branch; poad.rooms renews the session once then reconnects."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["logs", "flows", "console"],
+      "title": { "fr": "Journaux et petits correctifs", "en": "Logs and small fixes" },
+      "text": {
+        "fr": "Chaque ligne écrite pendant une requête porte son request_id ; grep= cherche aussi dans l’événement et les attributs ; un attribut code (code d’erreur) n’est plus masqué, un ?code= OAuth le reste. Un flow lancé juste après la création d’une variable la trouve. Les boutons de « Restaurer la sauvegarde » sont dans le pied de la fenêtre.",
+        "en": "Every line written during a request carries its request_id; grep= also searches the event and attributes; a code attribute (error code) is no longer masked, an OAuth ?code= still is. A flow started right after a variable is created finds it. The “Restore the backup” buttons are in the dialog footer."
+      }
+    }
+  ]
+}
