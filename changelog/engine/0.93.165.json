@@ -1,0 +1,116 @@
+{
+  "version": "0.93.165",
+  "date": "2026-12-21",
+  "title": {
+    "fr": "Tes secrets restent à leur place",
+    "en": "Your secrets stay where they belong"
+  },
+  "entries": [
+    {
+      "type": "security",
+      "breaking": true,
+      "scope": "both",
+      "areas": [
+        "database",
+        "flows",
+        "auth"
+      ],
+      "title": {
+        "fr": "Ton code ne lit plus tes secrets",
+        "en": "Your code no longer reads your secrets"
+      },
+      "text": {
+        "fr": "Déclencheurs, migrations, import SQL, tests, éditeur de données et étapes SQL des flows tournent sans accès au coffre ; chaque refus est dans poad logs. Les migrations installent toujours PostGIS, vector ou pg_cron, posent un déclencheur sur auth.users et une politique sur storage.objects. Dans un déclencheur, current_user est désormais le rôle du projet et le RLS ne s’y applique pas.",
+        "en": "Triggers, migrations, SQL import, tests, the data editor and flow SQL steps run without access to the vault; every refusal is in poad logs. Migrations still install PostGIS, vector or pg_cron, add a trigger on auth.users and a policy on storage.objects. Inside a trigger, current_user is now the project role and RLS does not apply there."
+      },
+      "action": {
+        "fr": "Si une fonction SECURITY DEFINER lisait le coffre, lis la variable avec {{ vars.NOM }} dans une fonction ou un flow ; l’avertissement de la montée nomme les fonctions concernées.",
+        "en": "If a SECURITY DEFINER function read the vault, read the variable with {{ vars.NAME }} in a function or a flow; the upgrade warning names the functions involved."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "database",
+        "hosting",
+        "cli",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Secrets et branches",
+        "en": "Secrets and branches"
+      },
+      "text": {
+        "fr": "En local, une branche récupérée garde tes secrets, ta configuration IA et ton MCP : tout marche tout de suite (--without-secrets pour partir sans). Sur poad.io, un nouvel environnement part sans les secrets de la production, avec des clés de signature neuves ; « Recopier les secrets » reste possible pour un Mainteneur.",
+        "en": "Locally, a branch you check out keeps your secrets, AI settings and MCP: everything works right away (--without-secrets to start without). On poad.io, a new environment starts without the production secrets, with fresh signing keys; “Copy secrets” stays available to a Maintainer."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "database",
+        "console",
+        "cli",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Après une restauration",
+        "en": "After a restore"
+      },
+      "text": {
+        "fr": "Une migration défaite par une restauration n’est plus rejouée au déploiement suivant : poad propose de la retirer du code (« Défaire la fusion » ou « Supprimer les fichiers »), et --replay-restored la rejoue quand même. Les types régénérés sont commités à part.",
+        "en": "A migration undone by a restore is no longer replayed on the next deploy: poad offers to remove it from the code (“Undo the merge” or “Delete the files”), and --replay-restored replays it anyway. Regenerated types are committed separately."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "cli",
+        "database"
+      ],
+      "title": {
+        "fr": "Sauvegarde avant chaque montée",
+        "en": "Backup before every upgrade"
+      },
+      "text": {
+        "fr": "À partir de cette version, chaque montée d’engine sauvegarde d’abord la base ; poad restore --before-upgrade revient en arrière en une commande.",
+        "en": "From this version on, every engine upgrade backs up the database first; poad restore --before-upgrade goes back in one command."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console",
+        "cli",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Fusions plus sûres",
+        "en": "Safer merges"
+      },
+      "text": {
+        "fr": "poad merge --local fusionne sans poad.io, deux choix contraires sont refusés avant tout changement, et la carte d’un conflit de schéma montre la valeur finale.",
+        "en": "poad merge --local merges without poad.io, two contradictory choices are refused before any change, and a schema conflict card shows the final value."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "flows"
+      ],
+      "title": {
+        "fr": "Étape connecteur sur la base du projet",
+        "en": "Connector step on the project database"
+      },
+      "text": {
+        "fr": "Une étape connecteur sur la base du projet, sans rôle choisi, fonctionne de nouveau.",
+        "en": "A connector step on the project database, with no role chosen, works again."
+      }
+    }
+  ]
+}
