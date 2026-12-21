@@ -1,0 +1,113 @@
+{
+  "version": "0.93.170",
+  "date": "2026-12-21",
+  "title": {
+    "fr": "Un menu plus clair, une production qui s’explique",
+    "en": "A clearer menu, a production that explains itself"
+  },
+  "entries": [
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Le menu de la console réorganisé",
+        "en": "The console menu reorganized"
+      },
+      "text": {
+        "fr": "Un groupe Projet en tête rassemble Variables, Services externes, IA et MCP. Canaux et Salons ont leur groupe Temps réel, GraphQL rejoint Base de données, et Réglages ne montre plus que l’hébergement, sur poad.io seulement. Une croix vide le filtre du menu.",
+        "en": "A Project group at the top gathers Variables, External services, AI and MCP. Channels and Rooms get their own Realtime group, GraphQL joins Database, and Settings only shows hosting, on poad.io only. A cross clears the menu filter."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "database",
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Production protégée : expliquée et débrayable",
+        "en": "Protected production: explained and optional"
+      },
+      "text": {
+        "fr": "En production protégée, l’éditeur SQL dit pourquoi il ne fait que lire et propose de changer de branche. Un Admin peut retirer la protection dans Git › Dépôt, après confirmation ; un encart rouge le rappelle alors partout.",
+        "en": "On a protected production, the SQL editor says why it only reads and offers to switch branch. An Admin can remove the protection in Git › Repository after a confirmation; a red notice then reminds everyone."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "auth"
+      ],
+      "title": {
+        "fr": "SSO d’entreprise : le bon compte",
+        "en": "Enterprise SSO: the right account"
+      },
+      "text": {
+        "fr": "poad.io transmet l’adresse saisie à ton fournisseur d’identité. S’il te connecte avec un autre compte, le refus le dit clairement : déconnecte-toi de ton fournisseur ou utilise une fenêtre privée.",
+        "en": "poad.io passes the address you entered to your identity provider. If it signs you in with another account, the refusal says so clearly: sign out of your provider or use a private window."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": [
+        "cli",
+        "logs"
+      ],
+      "title": {
+        "fr": "Journaux de montée plus justes",
+        "en": "More accurate upgrade logs"
+      },
+      "text": {
+        "fr": "Après la sauvegarde de la base, la montée ne dit plus « sans sauvegarde ». Les refus de lecture du coffre ont le même message dans un flow et dans les tests.",
+        "en": "After the database backup, an upgrade no longer says « without backup ». Refused vault reads have the same message in a flow and in tests."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "database",
+        "api",
+        "functions",
+        "flows",
+        "realtime"
+      ],
+      "title": {
+        "fr": "Tables créées par migration : droits rétablis",
+        "en": "Tables created by a migration: privileges restored"
+      },
+      "text": {
+        "fr": "Depuis la 0.93.165, une table créée par une migration sans GRANT n’était plus lisible par l’API, les fonctions ni les flows, et l’interrupteur Temps réel échouait. À la montée, ces tables retrouvent les droits par défaut du projet ; une table dont tu avais écrit les droits n’est pas touchée.",
+        "en": "Since 0.93.165, a table created by a migration without GRANT was no longer readable by the API, functions or flows, and the Realtime switch failed. On upgrade, these tables get the project’s default privileges back; a table whose privileges you wrote is left untouched."
+      },
+      "action": {
+        "fr": "Mets la CLI à jour (npm i -g poad@latest, 2.81.100) et monte tes projets en 0.93.170.",
+        "en": "Update the CLI (npm i -g poad@latest, 2.81.100) and upgrade your projects to 0.93.170."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": [
+        "cli",
+        "logs"
+      ],
+      "title": {
+        "fr": "poad logs api",
+        "en": "poad logs api"
+      },
+      "text": {
+        "fr": "poad logs api montre de nouveau les lignes du service api ; api=<espace> reste le filtre des API externes.",
+        "en": "poad logs api shows the api service lines again; api=<space> stays the external APIs filter."
+      }
+    }
+  ],
+  "since": "0.93.168"
+}
