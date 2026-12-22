@@ -1,0 +1,63 @@
+{
+  "version": "0.93.171",
+  "since": "0.93.171",
+  "date": "2026-12-22",
+  "title": {
+    "fr": "Bases externes : Oracle, SQL Server, SQLite et l’écriture",
+    "en": "External databases: Oracle, SQL Server, SQLite and writes"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Oracle, SQL Server et SQLite en tables liées",
+        "en": "Oracle, SQL Server and SQLite as linked tables"
+      },
+      "text": {
+        "fr": "Une base Oracle, SQL Server ou Azure SQL se déclare dans Services externes et ses tables se lisent dans poad comme des tables liées, géométries comprises. Un fichier SQLite déposé dans le Stockage se lit de la même façon. MySQL et MariaDB passent par le même chemin. « Plusieurs tables » crée plusieurs tables liées d’un coup, une migration chacune.",
+        "en": "An Oracle, SQL Server or Azure SQL database is declared in External services and its tables are read in poad as linked tables, geometries included. A SQLite file uploaded to Storage is read the same way. MySQL and MariaDB go the same way. “Several tables” creates several linked tables at once, one migration each."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "database",
+        "functions",
+        "flows",
+        "mcp"
+      ],
+      "title": {
+        "fr": "Écrire dans une base externe, sur autorisation",
+        "en": "Writing to an external database, when allowed"
+      },
+      "text": {
+        "fr": "Une connexion de base reste en lecture seule. Cocher « Autoriser l’écriture » permet une instruction INSERT, UPDATE, DELETE ou MERGE à la fois, depuis une fonction (db(\"nom\").query), l’étape « Base de données » d’un flow ou le MCP. Préfère un compte limité.",
+        "en": "A database connection stays read-only. Ticking “Allow writes” allows one INSERT, UPDATE, DELETE or MERGE statement at a time, from a function (db(\"name\").query), a flow’s “Database” step or the MCP. Prefer a limited account."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "local",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "poad connection test",
+        "en": "poad connection test"
+      },
+      "text": {
+        "fr": "Un essai qui ne passe pas par HTTP n’affiche plus « HTTP undefined ».",
+        "en": "A test that does not go through HTTP no longer shows “HTTP undefined”."
+      },
+      "action": {
+        "fr": "Mets la CLI à jour (npm i -g poad@latest, 2.81.101).",
+        "en": "Update the CLI (npm i -g poad@latest, 2.81.101)."
+      }
+    }
+  ]
+}
