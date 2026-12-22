@@ -1,0 +1,74 @@
+{
+  "version": "0.93.173",
+  "since": "0.93.173",
+  "date": "2026-12-22",
+  "title": {
+    "fr": "Planifier, et Bitbucket",
+    "en": "Planning, and Bitbucket"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Planifier : la gestion de projet agile dans la console",
+        "en": "Planning: agile project management in the console"
+      },
+      "text": {
+        "fr": "Un groupe Planifier rassemble tableau, epics, backlog, mêlée et suivi. Démarrer un élément crée sa branche et te l’assigne ; son statut suit git jusqu’à la fusion, sans ticket à mettre à jour à la main.",
+        "en": "A Planning group brings together board, epics, backlog, stand-up and tracking. Starting an item creates its branch and assigns it to you; its status follows git until the merge, with no ticket to update by hand."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "console",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Scrum ou Kanban, en équipe ou seul",
+        "en": "Scrum or Kanban, as a team or alone"
+      },
+      "text": {
+        "fr": "Chaque projet choisit Scrum (sprints, points facultatifs) ou Kanban. En Équipe : mêlée préremplie par git, obstacles, burndown, vélocité et rétro. En Pro : un tableau simple et des objectifs.",
+        "en": "Each project picks Scrum (sprints, optional points) or Kanban. On Team: a stand-up prefilled from git, impediments, burndown, velocity and retro. On Pro: a simple board and goals."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "cloud",
+      "areas": [
+        "hosting",
+        "console"
+      ],
+      "title": {
+        "fr": "Relie ton projet à Bitbucket",
+        "en": "Link your project to Bitbucket"
+      },
+      "text": {
+        "fr": "En plus de GitHub et GitLab, relie un dépôt bitbucket.org ou crées-en un : chaque push y déploie, et le statut s’affiche sur le commit.",
+        "en": "Besides GitHub and GitLab, link a bitbucket.org repository or create one: every push there deploys, and the status shows on the commit."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "« Programmer » un déploiement",
+        "en": "Deployment scheduling renamed in French"
+      },
+      "text": {
+        "fr": "Le bouton qui choisit la date d’un déploiement s’appelle désormais « Programmer », pour ne pas le confondre avec Planifier.",
+        "en": "In the French console, the button that picks a deployment date is now “Programmer”, so it is not confused with Planning (“Planifier”)."
+      }
+    }
+  ]
+}
