@@ -1,0 +1,14 @@
+{
+  "version": "0.93.172",
+  "since": "0.93.172",
+  "date": "2026-12-22",
+  "title": {"fr": "GitLab, comme GitHub", "en": "GitLab, like GitHub"},
+  "entries": [
+    {"type": "new", "scope": "cloud", "areas": ["hosting", "console"],
+     "title": {"fr": "Relie ton projet à GitLab", "en": "Link your project to GitLab"},
+     "text": {"fr": "Comme avec GitHub, ton projet hébergé se relie à un dépôt gitlab.com : choisis-en un où tu es Mainteneur, ou crée-le depuis la console. Chaque push y déploie et l’état du déploiement s’affiche sur le commit.", "en": "Like with GitHub, your hosted project links to a gitlab.com repository: pick one where you are Maintainer, or create it from the console. Every push there deploys and the deployment status shows on the commit."}},
+    {"type": "new", "scope": "cloud", "areas": ["hosting"],
+     "title": {"fr": "Ton propre GitLab, pour les organisations Équipe", "en": "Your own GitLab, for Team organizations"},
+     "text": {"fr": "Déclare une fois le GitLab de ton entreprise dans ton organisation (adresse, application, Tester) : tes projets s’y relient, et « Reconnecter » répare une liaison dont l’accès a été retiré. L’instance doit être joignable à une adresse publique.", "en": "Declare your company GitLab once in your organization (address, application, Test): your projects link to it, and “Reconnect” repairs a link whose access was withdrawn. The instance must be reachable at a public address."}}
+  ]
+}
