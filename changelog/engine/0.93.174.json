@@ -1,0 +1,46 @@
+{
+  "version": "0.93.174",
+  "since": "0.93.174",
+  "date": "2026-12-27",
+  "title": {
+    "fr": "Créer une table marche de nouveau partout",
+    "en": "Creating a table works everywhere again"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "cloud",
+      "areas": [
+        "database",
+        "console"
+      ],
+      "title": {
+        "fr": "Nouvelle table : plus de refus « must be owner of table »",
+        "en": "New table: no more “must be owner of table” refusal"
+      },
+      "text": {
+        "fr": "Avec l’option RLS automatique, la création d’une table depuis la console ou une migration était refusée. Elle passe de nouveau, et le RLS est toujours activé d’office.",
+        "en": "With the automatic RLS option on, creating a table from the console or a migration was refused. It works again, and RLS is still enabled automatically."
+      },
+      "action": {
+        "fr": "Mets ton projet à jour en 0.93.174.",
+        "en": "Update your project to 0.93.174."
+      }
+    },
+    {
+      "type": "security",
+      "scope": "cloud",
+      "areas": [
+        "database"
+      ],
+      "title": {
+        "fr": "Option RLS automatique durcie",
+        "en": "Automatic RLS option hardened"
+      },
+      "text": {
+        "fr": "Le réglage qui active le RLS sur tes nouvelles tables ne peut plus être modifié depuis l’éditeur SQL : il se change dans les Paramètres.",
+        "en": "The setting that enables RLS on your new tables can no longer be altered from the SQL editor: change it in Settings."
+      }
+    }
+  ]
+}
