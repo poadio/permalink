@@ -1,0 +1,104 @@
+{
+  "version": "0.94.0",
+  "since": "0.94.0",
+  "date": "2026-12-28",
+  "title": {
+    "fr": "Construire un test sans code, modifier un champ",
+    "en": "Build a test without code, change a field"
+  },
+  "entries": [
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "database"
+      ],
+      "title": {
+        "fr": "Tests en étapes",
+        "en": "Step tests"
+      },
+      "text": {
+        "fr": "Un test se construit comme un flow : préparer, faire, vérifier. Le départ « Droits d’une table » écrit le premier tout seul. Au lancement, chaque étape dit si elle a réussi, et les données du test sont retirées à la fin.",
+        "en": "A test is built like a flow: prepare, do, check. The “Table rights” start writes the first one on its own. When it runs, each step says whether it passed, and the test data is removed at the end."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "console",
+        "database"
+      ],
+      "title": {
+        "fr": "Modifier un champ d’une table",
+        "en": "Change a table field"
+      },
+      "text": {
+        "fr": "Type, obligatoire, unique, valeur par défaut, lien vers une table. Si des lignes empêchent le changement, tu les vois avant, et tu choisis de les corriger ou de les vider.",
+        "en": "Type, required, unique, default value, link to a table. If some rows prevent the change, you see them first, and choose to fix or empty them."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "mcp"
+      ],
+      "title": {
+        "fr": "L’assistant sait faire les deux",
+        "en": "The assistant can do both"
+      },
+      "text": {
+        "fr": "Ton assistant change un champ (il te montre d’abord ce qui bloque), et écrit des tests en étapes que tu relis sans code.",
+        "en": "Your assistant changes a field (it shows you what blocks first), and writes step tests you can review without code."
+      }
+    },
+    {
+      "type": "new",
+      "scope": "both",
+      "areas": [
+        "cli"
+      ],
+      "title": {
+        "fr": "poad test --kind steps",
+        "en": "poad test --kind steps"
+      },
+      "text": {
+        "fr": "Les tests en étapes se lancent aussi depuis le terminal et la CI, avec le CLI 2.81.104 ou plus récent.",
+        "en": "Step tests also run from the terminal and CI, with CLI 2.81.104 or later."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "both",
+      "areas": [
+        "console"
+      ],
+      "title": {
+        "fr": "Journaux rangé dans Projet",
+        "en": "Logs moved to Project"
+      },
+      "text": {
+        "fr": "L’écran Journaux est maintenant dans le groupe Projet du menu.",
+        "en": "The Logs screen is now in the Project group of the menu."
+      }
+    },
+    {
+      "type": "improved",
+      "scope": "cloud",
+      "areas": [
+        "mcp",
+        "hosting"
+      ],
+      "title": {
+        "fr": "Lecture de l’usage plus rapide par l’assistant",
+        "en": "Faster usage reading for the assistant"
+      },
+      "text": {
+        "fr": "Les informations d’hébergement se lisent en parallèle, avec un délai plus long : moins d’échecs quand poad.io répond lentement.",
+        "en": "Hosting information is read in parallel, with a longer time limit: fewer failures when poad.io is slow to answer."
+      }
+    }
+  ]
+}
