@@ -1,0 +1,62 @@
+{
+  "version": "0.94.1",
+  "since": "0.94.1",
+  "date": "2027-01-01",
+  "title": {
+    "fr": "Un flow peut de nouveau appeler une fonction au nom de l’utilisateur",
+    "en": "A flow can again call a function on behalf of the user"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "flows",
+        "functions"
+      ],
+      "title": {
+        "fr": "Étape Appelable refusée (token_other_branch)",
+        "en": "Callable step refused (token_other_branch)"
+      },
+      "text": {
+        "fr": "Quand un utilisateur connecté déclenchait un flow, l’étape qui appelle une fonction appelable était refusée. Elle passe de nouveau, avec les droits de cet utilisateur.",
+        "en": "When a signed-in user triggered a flow, the step that calls a callable function was refused. It works again, with that user’s rights."
+      },
+      "action": {
+        "fr": "Mets ton projet à jour en 0.94.1, puis relance les flows en échec.",
+        "en": "Update your project to 0.94.1, then run the failed flows again."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "data",
+        "database"
+      ],
+      "title": {
+        "fr": "API bloquée après un arrêt juste après le démarrage",
+        "en": "API down after a stop right after startup"
+      },
+      "text": {
+        "fr": "Peu après le démarrage, l’engine prépare les futures bases de branche. Un arrêt à ce moment pouvait laisser /rest/v1 sans accès à la base (erreur 58P01). Cette préparation ne touche plus aux réglages du serveur, et un projet resté bloqué est réparé à la mise à jour.",
+        "en": "Shortly after startup, the engine prepares future branch databases. Stopping it at that moment could leave /rest/v1 unable to reach the database (error 58P01). This step no longer touches server settings, and a project left in that state is repaired by the update."
+      }
+    },
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": [
+        "data"
+      ],
+      "title": {
+        "fr": "Délai de requête personnalisé conservé",
+        "en": "Custom query timeout kept"
+      },
+      "text": {
+        "fr": "Un statement_timeout posé sur les rôles de l’API pouvait revenir à sa valeur d’origine après une mise à jour de l’engine. Il est maintenant conservé.",
+        "en": "A statement_timeout set on the API roles could go back to its original value after an engine update. It is now kept."
+      }
+    }
+  ]
+}
