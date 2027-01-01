@@ -1,0 +1,24 @@
+{
+  "version": "0.94.3",
+  "since": "0.94.3",
+  "date": "2027-01-01",
+  "title": {
+    "fr": "Premier démarrage : plus aucun événement perdu",
+    "en": "First start: no event lost any more"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["flows", "database"],
+      "title": {
+        "fr": "Déclencheur sur une table posé sans attendre Valkey",
+        "en": "Table trigger set without waiting for Valkey"
+      },
+      "text": {
+        "fr": "La correction de la 0.94.2 était incomplète : tant que Valkey démarrait, une table neuve pouvait encore rester une à deux secondes sans surveillance, et une ligne écrite à ce moment ne lançait pas son flow. La table est maintenant surveillée aussitôt créée.",
+        "en": "The 0.94.2 fix was incomplete: while Valkey was starting, a new table could still go unwatched for one or two seconds, and a row written then did not start its flow. The table is now watched right after it is created."
+      }
+    }
+  ]
+}
