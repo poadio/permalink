@@ -1,0 +1,24 @@
+{
+  "version": "0.94.2",
+  "since": "0.94.2",
+  "date": "2027-01-01",
+  "title": {
+    "fr": "Un flow ne manque plus les premières lignes écrites",
+    "en": "A flow no longer misses the first rows written"
+  },
+  "entries": [
+    {
+      "type": "fixed",
+      "scope": "both",
+      "areas": ["flows", "database"],
+      "title": {
+        "fr": "Déclencheur sur une table actif dès sa création",
+        "en": "Table trigger active as soon as the table exists"
+      },
+      "text": {
+        "fr": "Au premier démarrage d’un projet, une ligne écrite avant que Valkey soit prêt ne lançait jamais le flow qui surveille la table. La table est maintenant surveillée dès sa création, et les événements attendent dans la base.",
+        "en": "On the first start of a project, a row written before Valkey was ready never started the flow watching the table. The table is now watched as soon as it exists, and events wait in the database."
+      }
+    }
+  ]
+}
